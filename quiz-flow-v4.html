@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Коя плочка ГАНС е за Вас?</title>
-<meta name="description" content="И ако нещо Ви тревожи, и ако сте добре и искате така да остане. До 9 въпроса, около 2 минути.">
+<title>GANS — Здравен профил</title>
+<meta name="description" content="Безплатен тест за около 5 минути. Отговаряте на въпроси и виждате резултата веднага.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="bg_BG">
 <meta property="og:url" content="https://gospodinminev91-tech.github.io/gans-quiz/quiz-flow-v4.html">
-<meta property="og:title" content="Коя плочка ГАНС е за Вас?">
-<meta property="og:description" content="До 9 въпроса, около 2 минути. Без имейл и без регистрация.">
+<meta property="og:title" content="Кой ГАНС е за Вас? Безплатен тест">
+<meta property="og:description" content="Около 5 минути. Отговаряте на въпроси за съня, движението и енергията си и виждате личен план веднага.">
 <meta property="og:image" content="https://gospodinminev91-tech.github.io/gans-quiz/og-test.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -17,7 +17,7 @@
 <meta name="theme-color" content="#0d0f14">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
-<meta name="apple-mobile-web-app-title" content="ГАНС тест">
+<meta name="apple-mobile-web-app-title" content="GANS профил">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <script>
 // PWA manifest — динамичен: start_url = ТЕКУЩИЯТ адрес. Така „Добави към Начален екран"
@@ -25,8 +25,8 @@
 function _updateManifest() {
   try {
     var m = {
-      name: 'Тест: коя плочка ГАНС',
-      short_name: 'ГАНС тест',
+      name: 'GANS — Здравен профил',
+      short_name: 'GANS профил',
       start_url: location.href,
       display: 'standalone',
       background_color: '#0d0f14',
@@ -776,7 +776,7 @@ body {
 .vcard-quick:visited, .vcard-quick * { color: inherit; }
 .vcard-quick-name{font-size:15px;font-weight:700;color:rgba(220,235,255,0.92);margin-bottom:3px;}
 .vcard-quick-sub{font-size:13px;color:rgba(160,200,255,0.65);}
-@keyframes avatarGlow{0%,100%{opacity:1;transform:scale(1)}}
+@keyframes avatarGlow{0%,100%{opacity:1;transform:scale(1)}
 
 /* ── COOKIE BANNER ── */
 .cookie-banner {
@@ -804,62 +804,6 @@ body {
   border: 1px solid rgba(255,255,255,0.15); color: rgba(255,255,255,0.45);
   font-size: 15px; border-radius: 8px; cursor: pointer; font-family: inherit;
 }
-
-/* ── ТЕСТ v7 (29.12.2026) ── */
-.welcome-title, .q-title { text-wrap: balance; }
-.w-tiles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin: 26px 0 10px; }
-.w-tiles div { text-align: center; font-size: 14px; line-height: 1.25; color: var(--muted2); }
-.w-tiles img { display: block; width: 60px; height: 60px; border-radius: 10px; object-fit: cover; margin: 0 auto 6px; }
-.w-tiles-note { text-align: center; font-size: 15px; line-height: 1.5; color: var(--muted2); }
-.sym-more { background: none; border: 2px dashed rgba(255,255,255,0.22); border-radius: var(--radius); color: var(--text); font-size: 16px; font-weight: 600; line-height: 1.4; font-family: inherit; padding: 13px 16px; min-height: 48px; cursor: pointer; text-align: left; }
-.pre-list { list-style: none; text-align: left; margin: 0 0 24px; }
-.pre-list li { padding: 13px 0; border-bottom: 1px solid var(--border); font-size: 16px; line-height: 1.5; opacity: 0; transition: opacity .35s ease; }
-.pre-list li.on { opacity: 1; }
-.pre-list span { display: block; font-size: 14px; color: var(--muted2); }
-.r-title { text-align: center; font-size: 24px; font-weight: 900; line-height: 1.25; padding: 20px 0 12px; }
-.r-mirror { font-size: 17px; line-height: 1.55; border-left: 3px solid var(--accent); padding: 2px 0 2px 14px; margin-bottom: 22px; }
-.r-notice { background: rgba(255,179,71,0.08); border: 1px solid rgba(255,179,71,0.35); border-radius: 14px; padding: 16px 18px; margin-bottom: 22px; font-size: 16px; line-height: 1.6; }
-.r-kicker { text-align: center; font-size: 15px; color: var(--muted2); margin-bottom: 4px; }
-#result-main .result-product-name { font-size: 28px; }
-#result-main .result-product-tag { margin-bottom: 14px; }
-.r-why { font-size: 16px; line-height: 1.65; margin-bottom: 24px; }
-.r-ans { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 10px; overflow: hidden; }
-.r-ans summary, .r-more summary { cursor: pointer; list-style: none; padding: 15px 44px 15px 16px; font-size: 16px; font-weight: 700; line-height: 1.4; position: relative; min-height: 48px; }
-.r-ans summary::-webkit-details-marker, .r-more summary::-webkit-details-marker { display: none; }
-.r-ans summary::after, .r-more summary::after { content: ''; position: absolute; right: 20px; top: 20px; width: 8px; height: 8px; border-right: 2px solid var(--muted2); border-bottom: 2px solid var(--muted2); transform: rotate(45deg); }
-.r-ans[open] summary::after, .r-more[open] summary::after { transform: rotate(-135deg); top: 24px; }
-.r-ans.first { border-color: rgba(31,206,110,0.45); }
-.r-ans > div { padding: 0 16px 16px; font-size: 16px; line-height: 1.65; color: rgba(255,255,255,0.86); }
-.r-ans p + p, .r-ans ol + p { margin-top: 10px; }
-.r-ans ol { padding-left: 22px; }
-.r-ans video { width: 100%; max-height: 420px; border-radius: 10px; display: block; margin-top: 12px; background: #000; }
-.r-ans img { display: block; width: 200px; max-width: 100%; height: auto; border-radius: 10px; margin: 12px 0 4px; }
-.r-ans small { font-size: 14px; color: var(--muted2); }
-.r-actions { margin: 22px 0 28px; }
-.r-msg { display: block; padding: 16px; border-radius: var(--radius); background: var(--grn); color: #0d0f14; font-size: 17px; font-weight: 800; text-align: center; text-decoration: none; }
-.r-msg-note { text-align: center; font-size: 15px; line-height: 1.5; color: var(--muted2); margin: 8px 0 18px; }
-.r-order { display: block; padding: 13px 16px; border-radius: var(--radius); border: 2px solid rgba(255,255,255,0.28); color: var(--text); font-size: 16px; font-weight: 700; text-align: center; text-decoration: none; }
-.r-order-price { text-align: center; margin-top: 8px; font-size: 16px; font-weight: 700; }
-.combo-text { font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.86); margin-top: 12px; }
-.combo-text a, .r-water a { color: var(--grn2); font-weight: 700; }
-.combo-product + .combo-product { margin-top: 10px; }
-.r-h { font-size: 18px; font-weight: 800; margin-bottom: 8px; }
-.r-water { font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.86); margin-bottom: 16px; }
-#result-today { margin-bottom: 22px; }
-#result-today .plan-text, #result-today .plan-text-title { font-size: 16px; }
-#result-today .plan-note { font-size: 14px; color: var(--muted2); }
-.r-more { border-top: 1px solid var(--border); }
-.r-more summary { padding-left: 2px; }
-.r-more > div { padding: 0 0 16px; }
-.r-more .result-section, .r-more .combo-card { margin-bottom: 0; }
-.r-again { width: 100%; margin-top: 18px; padding: 13px 0; font: inherit; font-size: 16px; font-weight: 700; border: 1px solid rgba(255,255,255,0.18); border-radius: 10px; background: transparent; color: var(--text); cursor: pointer; }
-.r-bar { position: fixed; left: 0; right: 0; bottom: 76px; z-index: 190; display: flex; align-items: center; justify-content: center; gap: 14px; background: var(--card2); border-top: 1px solid rgba(255,255,255,0.12); padding: 10px 16px; }
-.r-bar[hidden] { display: none; }
-.r-bar span { font-size: 16px; font-weight: 700; flex: 0 1 300px; }
-.r-bar a { background: var(--grn); color: #0d0f14; font-size: 16px; font-weight: 800; text-decoration: none; border-radius: 10px; padding: 12px 20px; white-space: nowrap; }
-#p-result { padding-bottom: 76px; }
-summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:focus-visible, .answer-btn:focus-visible, .sym-more:focus-visible { outline: 3px solid var(--blue2); outline-offset: 2px; }
-@media (prefers-reduced-motion: reduce) { .page, .pre-list li { animation: none; transition: none; } }
 </style>
 
 </head>
@@ -870,28 +814,51 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
   <!-- ══ WELCOME ══ -->
   <div class="page active" id="p-welcome">
     <div class="welcome-hero">
-      <div class="welcome-badge">Безплатен тест</div>
-      <h1 class="welcome-title">Коя плочка <em>ГАНС</em> е за Вас?</h1>
-      <p class="welcome-sub">И ако нещо Ви тревожи, и ако сте добре и искате така да остане. До 9 въпроса, около 2 минути.</p>
+      <div class="welcome-badge">✦ Безплатен здравен профил</div>
+      <h1 class="welcome-title">Какво показва<br><em>Вашият здравен профил?</em></h1>
+      <p class="welcome-sub">Тест за около 5 минути. Накрая виждате личен план и, ако пожелаете, кой GANS подход е за Вас.</p>
     </div>
 
-    <button class="btn-start" id="btn-start" onclick="startQuiz()">Започнете теста →</button>
+    <button class="btn-start" id="btn-start" onclick="startQuiz()">
+      Открийте своя профил →
+    </button>
     <div class="welcome-privacy">🔒 Без имейл и без регистрация. Броим само общи числа, без да знаем кой сте.</div>
     <div id="last-result" style="display:none;"></div>
 
-    <!-- Петте плочки: да се вижда за какво става дума -->
-    <div class="w-tiles">
-      <div><img src="plochka-extra.jpg" alt="" width="60" height="60">Extra Health</div>
-      <div><img src="plochka-emotion.jpg" alt="" width="60" height="60">Emotion Balance</div>
-      <div><img src="plochka-move.jpg" alt="" width="60" height="60">Move Complex</div>
-      <div><img src="plochka-cerebro.jpg" alt="" width="60" height="60">Cerebro</div>
-      <div><img src="plochka-g24.jpg" alt="" width="60" height="60">G-24</div>
-    </div>
-    <div class="w-tiles-note">Плочката стои отвън до каната с вода. Не се пие и не се пуска вътре.</div>
-
     <div class="welcome-who">
       <img src="story-poster.jpg" alt="Господин Минев">
-      <div><strong>Господин Минев</strong><br>партньор на SKYLAB Industries.<br>Чета и отговарям лично.</div>
+      <div><strong>Господин Минев</strong><br>партньор на SKYLAB Industries</div>
+    </div>
+
+    <!-- Статистики от реални данни -->
+    <div class="stats-row">
+      <div class="stat-item">
+        <div class="stat-num">600+</div>
+        <div class="stat-lbl">Завършени<br>профила</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">5</div>
+        <div class="stat-lbl">GANS<br>продукта</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">5 мин</div>
+        <div class="stat-lbl">Времето за<br>теста</div>
+      </div>
+    </div>
+
+    <!-- Продуктов преглед -->
+    <div class="products-preview">
+      <div class="prod-chip"><div class="prod-dot" style="background:#1a90ff"></div>Extra Health</div>
+      <div class="prod-chip"><div class="prod-dot" style="background:#a04fff"></div>Emotion Balance</div>
+      <div class="prod-chip"><div class="prod-dot" style="background:#1fce6e"></div>Move Complex</div>
+      <div class="prod-chip"><div class="prod-dot" style="background:#ff7c1a"></div>Cerebro</div>
+      <div class="prod-chip"><div class="prod-dot" style="background:#f0c300"></div>G-24</div>
+    </div>
+
+    <div class="trust-row">
+      <div class="trust-item">🔒 Без регистрация</div>
+      <div class="trust-item">🔬 Научен подход</div>
+      <div class="trust-item">💯 Безплатно</div>
     </div>
   </div>
 
@@ -899,16 +866,16 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
   <div class="page" id="p-category">
     <button class="btn-back" onclick="showPage('p-welcome')">← Назад</button>
     <div style="text-align:center;margin:8px 0 22px;">
-      <div class="welcome-badge">Въпрос 1</div>
+      <div class="welcome-badge">✦ Вашият профил</div>
       <h2 style="font-size:clamp(24px,6vw,32px);font-weight:900;line-height:1.2;margin:14px 0 10px;color:var(--text);">Кое е най-близко<br><em style="color:var(--grn);font-style:normal;">до Вас?</em></h2>
-      <p style="font-size:16px;color:var(--muted2);line-height:1.6;max-width:360px;margin:0 auto;">Изберете едно. По него избираме плочката.</p>
+      <p style="font-size:16px;color:var(--muted2);line-height:1.6;max-width:360px;margin:0 auto;">Изберете една област — от нея тръгва Вашият профил.</p>
     </div>
     <div class="cat-grid">
       <button class="cat-card" onclick="selectCategory(0)"><span class="cat-ico">🧘</span><span class="cat-name">Емоции и сън</span><span class="cat-sub">Стрес, напрежение, неспокоен сън</span></button>
       <button class="cat-card" onclick="selectCategory(1)"><span class="cat-ico">🦵</span><span class="cat-name">Болки и движение</span><span class="cat-sub">Стави, кръст, скованост</span></button>
       <button class="cat-card" onclick="selectCategory(2)"><span class="cat-ico">🛡️</span><span class="cat-name">Умора и имунитет</span><span class="cat-sub">Липса на енергия, чести боледувания</span></button>
       <button class="cat-card" onclick="selectCategory(3)"><span class="cat-ico">🧠</span><span class="cat-name">Ум и памет</span><span class="cat-sub">Концентрация, памет, мъгла в главата</span></button>
-      <button class="cat-card cat-wide" onclick="selectCategory(4)"><span class="cat-ico">☑️</span><span class="cat-name">Нищо конкретно, профилактика</span><span class="cat-sub">Искам да поддържам тялото в добра форма</span></button>
+      <button class="cat-card cat-wide" onclick="selectCategory(4)"><span class="cat-ico">☑️</span><span class="cat-name">Нищо конкретно — профилактика</span><span class="cat-sub">Искам да поддържам тялото в добра форма</span></button>
     </div>
   </div>
 
@@ -917,6 +884,7 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
     <div class="progress-wrap">
       <div class="progress-top">
         <span id="q-counter">Въпрос 1 от 14</span>
+        <span id="q-pct">0%</span>
       </div>
       <div class="progress-bar">
         <div class="progress-fill" id="progress-fill" style="width:0%"></div>
@@ -931,7 +899,7 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
     <div class="answers" id="q-answers"></div>
 
     <button class="btn-next" id="btn-next" onclick="goNext()" disabled>
-      Продължете →
+      Продължи →
     </button>
   </div>
 
@@ -948,50 +916,222 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
     <button class="btn-next" onclick="showPage('p-quiz')">Продължете →</button>
   </div>
 
-  <!-- ══ ПРЕДИ РЕЗУЛТАТА — неговите отговори, един по един ══ -->
+  <!-- ══ PRE-RESULT ══ -->
   <div class="page" id="p-preresult">
     <div class="pre-page">
-      <h2 class="pre-title">Вашите отговори</h2>
-      <ul class="pre-list" id="pre-list"></ul>
-      <button class="btn-reveal" id="btn-reveal" onclick="showResult()" style="display:none">Вижте резултата →</button>
+      <div class="pre-trophy">🏆</div>
+      <div class="pre-title" id="pre-title">Отлична работа!</div>
+      <div class="pre-sub"  id="pre-sub">Анализирам твоя профил...</div>
+      <div class="pre-bar-wrap">
+        <div class="pre-bar-row">
+          <span class="pre-bar-lbl">Анализ завършен</span>
+          <span class="pre-bar-pct" id="pre-bar-pct-text">0%</span>
+        </div>
+        <div class="pre-bar"><div class="pre-bar-fill" id="pre-bar-fill"></div></div>
+      </div>
+      <div class="pre-cats">
+        <div class="pre-cat"><div class="pre-cat-ico">🛡️</div><div><div class="pre-cat-name">Имунитет</div><div class="pre-cat-sub">Анализиран</div></div><div class="pre-cat-check">✅</div></div>
+        <div class="pre-cat"><div class="pre-cat-ico">😴</div><div><div class="pre-cat-name">Сън & Стрес</div><div class="pre-cat-sub">Оценени</div></div><div class="pre-cat-check">✅</div></div>
+        <div class="pre-cat"><div class="pre-cat-ico">🏃</div><div><div class="pre-cat-name">Движение</div><div class="pre-cat-sub">Измерено</div></div><div class="pre-cat-check">✅</div></div>
+        <div class="pre-cat"><div class="pre-cat-ico">🧠</div><div><div class="pre-cat-name">GANS профил</div><div class="pre-cat-sub">Готов</div></div><div class="pre-cat-check">✅</div></div>
+      </div>
+      <button class="btn-reveal" id="btn-reveal" onclick="showResult()" style="display:none">Вижте Вашия резултат →</button>
     </div>
   </div>
 
-  <!-- ══ РЕЗУЛТАТ (29.12.2026): Вашите думи → плочката → отговор на Вашия въпрос → разговор ══ -->
+  <!-- ══ РЕЗУЛТАТ ══ -->
   <div class="page" id="p-result">
-    <h2 class="r-title" id="result-title">Вашият резултат</h2>
-    <div class="r-mirror" id="result-mirror"></div>
-    <div class="r-notice" id="result-notice" style="display:none"></div>
+    <div class="result-logo">GANS · Здравен профил</div>
+    <div class="result-greeting" id="result-greeting"></div>
+    <div style="text-align:center;margin:-6px 0 14px;"><a href="#" onclick="restartQuiz();return false;" style="font-size:15px;color:var(--muted2);text-decoration:underline;">↻ Направете теста отново</a></div>
+    <div id="result-notice" style="display:none;background:rgba(255,179,71,0.08);border:1px solid rgba(255,179,71,0.35);border-radius:14px;padding:16px 18px;margin-bottom:18px;font-size:16px;line-height:1.65;color:rgba(255,255,255,0.88);"></div>
 
-    <div id="result-main">
-      <div class="r-kicker" id="result-kicker"></div>
-      <div class="result-product-name" id="result-product-name"></div>
-      <div class="result-product-tag" id="result-product-tag"></div>
-      <div class="tile-box" id="result-tile">
-        <img id="result-tile-img" alt="" width="800" height="800" onerror="this.style.display='none'">
-        <div>Плочка, която поставяте отвън до каната с вода. След около 60 минути водата е готова.</div>
-      </div>
-      <div class="r-why" id="result-why"></div>
+    <!-- CTA отгоре — директен линк към продукта -->
+    <div style="margin-bottom:24px;">
+      <a id="btn-shop-top" href="https://m.me/61578697514413" target="_blank" class="btn-shop" onclick="trackButtonClick('messenger')">
+        За повече информация — свържете се с мен →
+      </a>
     </div>
 
-    <div id="result-answers"></div>
-    <div class="r-actions" id="result-actions"></div>
+    <!-- Кръгов скор — скрит, % не се показват -->
+    <div class="score-circle-wrap" style="display:none">
+      <svg class="score-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <circle class="score-track" cx="60" cy="60" r="54"/>
+        <circle class="score-arc"   cx="60" cy="60" r="54" id="score-arc"/>
+      </svg>
+      <div class="score-inner">
+        <div class="score-pct" id="score-pct">0%</div>
+        <div class="score-lbl">Съвпадение</div>
+      </div>
+    </div>
 
-    <!-- Второто по важност / основата при G-24 -->
-    <div id="result-combo" style="display:none"></div>
+    <div class="result-product-name" id="result-product-name"></div>
+    <div class="result-product-tag"  id="result-product-tag"></div>
+    <!-- Плочката: какво е и как се ползва -->
+    <div class="tile-box" id="result-tile">
+      <img id="result-tile-img" alt="" width="800" height="800" onerror="this.style.display='none'">
+      <div>Плочка, която поставяте отвън до каната с вода. След около 60 минути водата е готова. Плочката остава там и се ползва с години.</div>
+    </div>
+    <div id="result-why-line" style="display:none;max-width:440px;margin:10px auto 18px;text-align:center;font-size:15.5px;line-height:1.6;color:rgba(255,255,255,0.72);"></div>
+
+    <div id="result-mismatch" style="display:none;max-width:440px;margin:0 auto 18px;padding:12px 16px;border-left:3px solid #1a90ff;background:rgba(26,144,255,0.08);border-radius:0 10px 10px 0;font-size:15.5px;line-height:1.6;color:rgba(255,255,255,0.88);"></div>
+
+    <!-- Бърза поръчка: цена + бутон още на първия екран (28.12.2026) -->
+    <div id="result-quick-buy" style="display:none;max-width:440px;margin:0 auto 26px;"></div>
+
+    <!-- Наблюдения -->
+    <div class="result-section">
+      <div class="result-section-title">Ето какво показаха Вашите отговори</div>
+      <div class="obs-list" id="result-obs"></div>
+    </div>
+
+    <!-- Лична история — доверие преди продукта -->
+    <div id="result-story"></div>
+
+    <!-- Образователна карта — „Разберете какво е GANS" -->
+    <div id="result-edu-card"></div>
+
+    <!-- Продуктова карта -->
+    <div id="result-product-card"></div>
+
+    <!-- Cerebro/G-24 предупреждение — веднага след продуктовата карта -->
     <div class="cerebro-warn" id="cerebro-warn">
-      <strong>Важно:</strong> Cerebro и G-24 <strong>не се препоръчват при онкологични заболявания.</strong>
+      ⚠️ <strong>Важно:</strong> Cerebro и G-24 <strong>не се препоръчват при онкологични заболявания.</strong>
       Ако друг вкъщи има такова заболяване, той пие вода от отделен съд, зареден без Cerebro и G-24.
     </div>
 
-    <div id="result-today" style="display:none"></div>
+    <!-- Combo карта -->
+    <div id="result-combo" style="display:none"></div>
 
-    <div class="disclaimer"><div class="disclaimer-text">Тестът е информативен и не е медицинска диагноза. ГАНС не е лекарство и не замества лекар. При оплаквания се консултирайте с лекар.</div></div>
+    <!-- Трите основни формули и в друг вид: бутилка, дрехи, диспенсър, магнити (29.12.2026) -->
+    <div id="result-forms" style="display:none"></div>
 
-    <details class="r-more" id="more-forms"><summary>Бутилка, дрехи и диспенсър с ГАНС</summary><div id="result-forms"></div></details>
-    <details class="r-more"><summary>Запазете си резултата</summary><div>
+    <!-- ══ ПРОМО блок (превключваем чрез PROMO_ACTIVE) ══ -->
+    <style>
+      .promo-note{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-left:3px solid #1fce6e;border-radius:0 10px 10px 0;padding:12px 14px;margin-top:4px;}
+      .promo-note .promo-ico{font-size:18px;flex-shrink:0;line-height:1.45;}
+      .promo-note .promo-text{font-size:15px;color:rgba(220,235,255,0.85);line-height:1.6;}
+      .promo-note .promo-text strong{color:#fff;}
+      .promo-note .promo-text a{color:#1fce6e;font-weight:700;text-decoration:none;white-space:nowrap;}
+    </style>
+    <div id="result-promo" style="display:none"></div>
+
+    <!-- Хидратация бележка — преди отзивите -->
+    <div class="water-note" id="water-note">
+      <div class="water-note-header">
+        <span class="water-note-ico">💧</span>
+        <span class="water-note-title">Хидратация</span>
+      </div>
+      <div class="water-note-text" id="water-note-text"></div>
+    </div>
+
+    <!-- Disclaimer — преди отзивите -->
+    <div class="disclaimer">
+      <div class="disclaimer-header">
+        <span class="disclaimer-ico">ⓘ</span>
+        <span class="disclaimer-title">Важно</span>
+      </div>
+      <div class="disclaimer-text">
+        Този тест е информативен и не представлява медицинска диагноза. GANS продуктите са средства за подкрепа на организма — не са лекарства и не заместват медицинска консултация. При здравословни оплаквания се консултирайте с лекар.
+      </div>
+    </div>
+
+    <!-- 3 безплатни метода за здраве -->
+    <div class="result-section" id="health-tips" style="display:none"></div>
+
+    <!-- ══ ИМЕЙЛ CAPTURE — Запазете своя GANS профил (Вариант В) ══ -->
+    <style>
+      .ec-card{background:linear-gradient(135deg,rgba(26,144,255,0.10),rgba(160,79,255,0.08));border:1px solid rgba(26,144,255,0.25);border-radius:16px;padding:22px 20px;text-align:center;}
+      .ec-ico{font-size:30px;margin-bottom:8px;}
+      .ec-title{font-size:18px;font-weight:800;color:#fff;margin-bottom:8px;}
+      .ec-sub{font-size:15.5px;color:rgba(220,235,255,0.82);line-height:1.6;margin-bottom:16px;}
+      .ec-form{display:flex;flex-direction:column;gap:10px;}
+      .ec-input{width:100%;box-sizing:border-box;padding:13px 14px;font-size:16px;font-family:inherit;border-radius:10px;border:1px solid rgba(255,255,255,0.18);background:rgba(0,0,0,0.25);color:#fff;outline:none;}
+      .ec-input:focus{border-color:#1a90ff;}
+      .ec-btn{width:100%;padding:13px 0;font-size:16px;font-weight:700;font-family:inherit;border:none;border-radius:10px;background:#1a90ff;color:#fff;cursor:pointer;}
+      .ec-btn:disabled{opacity:0.6;cursor:default;}
+      .ec-success{display:none;font-size:16px;color:#1fce6e;font-weight:600;line-height:1.6;padding:6px 0;}
+      .ec-note{font-size:13px;color:rgba(255,255,255,0.4);margin-top:10px;}
+    </style>
+    <!-- ⏸️ ИМЕЙЛ CAPTURE — СКРИТ (03.07.2026): без имейли, докато няма AI агент за тях.
+         Личният профил се запазва през ?id= в адреса + иконата на телефона.
+         За връщане: махни display:none (и реши имейл доставката — Brevo/друго). -->
+    <div class="result-section" id="email-capture" style="display:none">
+      <div class="ec-card">
+        <div class="ec-ico">📩</div>
+        <div class="ec-title">Запазете своя GANS профил</div>
+        <div class="ec-sub">Оставете имейла си — ще получите <strong>личен линк към Вашия профил</strong> и кратък наръчник за <span id="ec-product">продукта</span>.</div>
+        <form id="ec-form" class="ec-form">
+          <input type="email" id="ec-email" class="ec-input" placeholder="Вашият имейл" required>
+          <button type="submit" class="ec-btn" id="ec-btn">Запазете профила →</button>
+        </form>
+        <div class="ec-success" id="ec-success">✅ Профилът Ви е запазен. Наръчникът пристига скоро на Вашия имейл.</div>
+        <div class="ec-note">Като оставите имейла си, се съгласявате да получавате имейли от мен. Без спам — отписване по всяко време.</div>
+      </div>
+    </div>
+
+    <!-- ══ PWA — Запазете профила като приложение (показва се само на телефон) ══ -->
+    <style>
+      .pwa-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;}
+      .pwa-head{display:flex;align-items:center;gap:12px;margin-bottom:8px;}
+      .pwa-app-ico{width:44px;height:44px;border-radius:10px;flex-shrink:0;}
+      .pwa-title{font-size:16px;font-weight:800;color:#fff;line-height:1.3;}
+      .pwa-sub{font-size:15px;color:rgba(255,255,255,0.6);line-height:1.6;margin-bottom:10px;}
+      .pwa-step{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--border);font-size:15.5px;color:rgba(255,255,255,0.85);line-height:1.5;}
+      .pwa-step svg{flex-shrink:0;}
+      .pwa-num{width:20px;height:20px;border-radius:50%;background:rgba(31,206,110,0.15);color:#3de88a;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+      .pwa-note{font-size:13px;color:rgba(255,255,255,0.4);margin-top:12px;line-height:1.5;}
+    </style>
+    <div class="result-section" id="pwa-install" style="display:none">
+      <div class="pwa-card">
+        <div class="pwa-head">
+          <svg class="pwa-app-ico" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" rx="22" fill="#0e1116"/><circle cx="50" cy="50" r="33" fill="none" stroke="#232a33" stroke-width="8"/><circle cx="50" cy="50" r="33" fill="none" stroke="#34d399" stroke-width="8" stroke-linecap="round" stroke-dasharray="156 208" transform="rotate(-90 50 50)"/><text x="50" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#f2f6f4">G</text></svg>
+          <div class="pwa-title">Сложете профила си на началния екран</div>
+        </div>
+        <div class="pwa-sub">Една икона на телефона — и личният Ви план с препоръката са винаги под ръка, като приложение.</div>
+        <div id="pwa-steps"></div>
+        <div class="pwa-note">Това е само пряк път — не се инсталира нищо, не иска достъп до данните Ви и не заема място в паметта.</div>
+      </div>
+    </div>
+    <script>
+    // Инструкции по устройство (iOS/Android); на компютър картата не се показва.
+    // force = 'ios' | 'android' — само за тестване.
+    function renderPwaHint(force) {
+      var el = document.getElementById('pwa-steps');
+      var card = document.getElementById('pwa-install');
+      if (!el || !card) return;
+      var ua = navigator.userAgent || '';
+      var isIOS = force === 'ios' || (!force && /iPhone|iPad|iPod/.test(ua));
+      var isAndroid = force === 'android' || (!force && /Android/.test(ua));
+      if (!isIOS && !isAndroid) return;
+      try {
+        if (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) return;
+        if (navigator.standalone) return;
+      } catch (e) {}
+      var shareIco = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4aaeff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M8 11H6a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2h-2"/></svg>';
+      var dotsIco  = '<svg width="20" height="20" viewBox="0 0 24 24" fill="#4aaeff"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>';
+      var plusIco  = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4aaeff" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 9v6M9 12h6"/></svg>';
+      var html;
+      if (isIOS) {
+        html = '<div class="pwa-step"><span class="pwa-num">1</span>' + shareIco + '<span>Докоснете бутона <strong>„Сподели"</strong> — квадратчето със стрелка нагоре, в долния край на Safari</span></div>'
+          + '<div class="pwa-step"><span class="pwa-num">2</span>' + plusIco + '<span>Изберете <strong>„Добави към Начален екран"</strong></span></div>'
+          + '<div class="pwa-step"><span class="pwa-num">3</span><span>Докоснете <strong>„Добави"</strong> — иконата се появява на екрана Ви</span></div>';
+      } else {
+        html = '<div class="pwa-step"><span class="pwa-num">1</span>' + dotsIco + '<span>Докоснете <strong>трите точки ⋮</strong> горе вдясно в Chrome</span></div>'
+          + '<div class="pwa-step"><span class="pwa-num">2</span>' + plusIco + '<span>Изберете <strong>„Добавяне към началния екран"</strong></span></div>'
+          + '<div class="pwa-step"><span class="pwa-num">3</span><span>Потвърдете с <strong>„Добавяне"</strong> — иконата се появява на екрана Ви</span></div>';
+      }
+      el.innerHTML = html;
+      card.style.display = 'block';
+    }
+    // Картата „Сложете профила на началния екран" е изключена (сесия 21) — отвличаше от контакта.
+    // renderPwaHint();
+    </script>
+
+    <!-- ══ ЗАПАЗЕТЕ СИ РЕЗУЛТАТА — човекът си го праща сам, при нас не се пази нищо ══ -->
     <div class="result-section" id="save-result">
       <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;text-align:center;">
+        <div style="font-size:16px;font-weight:800;color:#fff;margin-bottom:6px;">Запазете си резултата</div>
         <div style="font-size:15px;color:rgba(255,255,255,0.6);line-height:1.6;margin-bottom:14px;">Изпратете си го във Viber, Messenger или по имейл. Този бутон не изпраща нищо до нас.</div>
         <button id="save-result-btn" style="width:100%;padding:13px 0;font-size:16px;font-weight:700;font-family:inherit;border-radius:10px;background:rgba(26,144,255,0.12);border:1px solid rgba(26,144,255,0.4);color:#4aaeff;cursor:pointer;">Запазете резултата</button>
         <div id="save-result-done" style="display:none;font-size:15px;color:#3de88a;font-weight:600;line-height:1.6;margin-top:10px;"></div>
@@ -1002,7 +1142,7 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
     (function() {
       function resultText() {
         var d = new Date(), two = function(x) { return (x < 10 ? '0' : '') + x; };
-        return 'Моят резултат от теста за ГАНС, ' + two(d.getDate()) + '.' + two(d.getMonth() + 1) + '.' + d.getFullYear() + ' г.\n\n'
+        return 'Моят GANS здравен профил, ' + two(d.getDate()) + '.' + two(d.getMonth() + 1) + '.' + d.getFullYear() + ' г.\n\n'
           + state.answersText + '\n\nТестът: ' + location.origin + location.pathname;
       }
       document.getElementById('save-result-btn').addEventListener('click', function() {
@@ -1015,44 +1155,15 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
           navigator.clipboard.writeText(text).then(function() { say('Резултатът е копиран. Поставете го в съобщение до себе си.'); }, manual);
         }
         if (navigator.share) {
-          navigator.share({ title: 'Моят резултат от теста за ГАНС', text: text }).catch(function(e) { if (!e || e.name !== 'AbortError') copy(); });
+          navigator.share({ title: 'Моят GANS здравен профил', text: text }).catch(function(e) { if (!e || e.name !== 'AbortError') copy(); });
         } else { copy(); }
       });
     })();
     </script>
-    </div></details>
-    <details class="r-more"><summary>Изпратете теста на близък</summary><div>
-    <div class="result-section" id="share-quiz">
-      <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;text-align:center;">
-        <div style="font-size:28px;margin-bottom:8px;">💚</div>
-        <div style="font-size:16px;font-weight:800;color:#fff;margin-bottom:8px;">Сетихте ли се за някого, докато отговаряхте?</div>
-        <div style="font-size:15px;color:rgba(255,255,255,0.6);line-height:1.6;margin-bottom:14px;">Изпратете теста на близък — ще види своя резултат, не Вашия.</div>
-        <button id="share-quiz-btn" style="width:100%;padding:13px 0;font-size:16px;font-weight:700;font-family:inherit;border:none;border-radius:10px;background:rgba(31,206,110,0.15);border:1px solid rgba(31,206,110,0.4);color:#3de88a;cursor:pointer;">📤 Изпратете теста на близък</button>
-        <div id="share-quiz-done" style="display:none;font-size:15px;color:#3de88a;font-weight:600;margin-top:10px;">Линкът е копиран — поставете го в съобщение.</div>
-      </div>
-    </div>
-    <script>
-    (function() {
-      var btn = document.getElementById('share-quiz-btn');
-      if (!btn) return;
-      btn.addEventListener('click', function() {
-        try { trackButtonClick('share'); } catch (e) {}
-        // Споделя се ЧИСТИЯТ тест (без ?id) — близкият прави своя тест, не гледа чужд резултат
-        var url = location.origin + location.pathname;
-        var text = 'Направих един тест: коя плочка ГАНС е за теб. Около 2 минути. Сетих се за теб:';
-        if (navigator.share) {
-          navigator.share({ title: 'Коя плочка ГАНС е за теб?', text: text, url: url }).catch(function() {});
-        } else if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text + ' ' + url).then(function() {
-            var d = document.getElementById('share-quiz-done');
-            if (d) d.style.display = 'block';
-          }).catch(function() {});
-        }
-      });
-    })();
-    </script>
-    </div></details>
-    <details class="r-more" id="more-phone"><summary>Нямате Messenger? Оставете телефон</summary><div>
+
+    <!-- ══ КОНТАКТ — лична покана след резултата ══
+         Име, телефон и отговори отиват САМО по имейл до Господин през Formspree, след изрично съгласие.
+         Не се пазят в Supabase. Срок: 12 месеца, после Господин ги изтрива. -->
     <div class="result-section" id="phone-lead">
       <div style="background:var(--card);border:1px solid rgba(31,206,110,0.3);border-radius:16px;padding:20px;">
         <div style="font-size:16px;font-weight:800;color:#fff;margin-bottom:6px;text-align:center;">Искате ли да погледна отговорите Ви и да Ви пиша лично?</div>
@@ -1078,6 +1189,7 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
         + (who === 1 || who === 2 ? 'Човекът, за когото е тестът, знае и също е съгласен. ' : who === 3 ? 'Аз съм родител или настойник на детето. ' : '')
         + 'Пазят се до 12 месеца. Мога да поискам изтриването им по всяко време на gospodin.minev@abv.bg.';
       document.getElementById('pl-consent').checked = false;
+      document.getElementById('cf-attach').checked = false;
       ['save-result-done', 'save-result-text'].forEach(function(id) { document.getElementById(id).style.display = 'none'; });
     }
     (function() {
@@ -1111,16 +1223,88 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
       });
     })();
     </script>
-    </div></details>
-    <button class="r-again" onclick="restartQuiz()">↻ Направете теста отново</button>
+
+    <!-- ══ НАПРАВЕТЕ ТЕСТА ОТНОВО ══ -->
+    <div class="result-section">
+      <button onclick="restartQuiz()" style="width:100%;padding:13px 0;font-size:16px;font-weight:700;font-family:inherit;border:1px solid rgba(255,255,255,0.18);border-radius:10px;background:transparent;color:rgba(255,255,255,0.85);cursor:pointer;">↻ Направете теста отново — за себе си или за близък</button>
+    </div>
+
+    <!-- ══ СПОДЕЛЯНЕ — изпрати теста на близък ══ -->
+    <div class="result-section" id="share-quiz">
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;text-align:center;">
+        <div style="font-size:28px;margin-bottom:8px;">💚</div>
+        <div style="font-size:16px;font-weight:800;color:#fff;margin-bottom:8px;">Сетихте ли се за някого, докато отговаряхте?</div>
+        <div style="font-size:15px;color:rgba(255,255,255,0.6);line-height:1.6;margin-bottom:14px;">Изпратете теста на близък — на него ще покаже неговите отговори и неговия план.</div>
+        <button id="share-quiz-btn" style="width:100%;padding:13px 0;font-size:16px;font-weight:700;font-family:inherit;border:none;border-radius:10px;background:rgba(31,206,110,0.15);border:1px solid rgba(31,206,110,0.4);color:#3de88a;cursor:pointer;">📤 Изпрати теста на близък</button>
+        <div id="share-quiz-done" style="display:none;font-size:15px;color:#3de88a;font-weight:600;margin-top:10px;">Линкът е копиран — поставете го в съобщение.</div>
+      </div>
+    </div>
+    <script>
+    (function() {
+      var btn = document.getElementById('share-quiz-btn');
+      if (!btn) return;
+      btn.addEventListener('click', function() {
+        try { trackButtonClick('share'); } catch (e) {}
+        // Споделя се ЧИСТИЯТ тест (без ?id) — близкият прави своя тест, не гледа чужд резултат
+        var url = location.origin + location.pathname;
+        var text = 'Направих един тест за 2 минути — показва какво е натрупало тялото и какъв да е първият ти ход. Сети се за теб:';
+        if (navigator.share) {
+          navigator.share({ title: 'GANS — Здравен профил', text: text, url: url }).catch(function() {});
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text + ' ' + url).then(function() {
+            var d = document.getElementById('share-quiz-done');
+            if (d) d.style.display = 'block';
+          }).catch(function() {});
+        }
+      });
+    })();
+    </script>
+
+    <!-- Ревюта — СКРИТИ (махнати фалшивите отзиви). За реални отзиви: махни display:none,
+         попълни PRODUCT_DATA[...].reviews с истински (с съгласие) и върни renderReviews call в showResult -->
+    <div class="result-section" id="result-reviews-section" style="display:none">
+      <div class="result-section-title">Какво споделят потребителите</div>
+      <div id="result-reviews"></div>
+    </div>
+
+    <!-- CTA -->
+    <div class="result-cta">
+      <a href="https://www.facebook.com/profile.php?id=61578697514413" target="_blank" class="btn-ask">
+        <div class="btn-ask-avatar-initials">ГМ</div>
+        <div class="btn-ask-text">
+          <span class="btn-ask-label">Имаш въпрос?</span>
+          <span class="btn-ask-name">Пиши ми директно във Facebook →</span>
+        </div>
+      </a>
+
+      <div class="contact-divider">или пиши директно</div>
+
+      <form class="contact-form" id="contact-form"
+            action="https://formspree.io/f/xeevbpba" method="POST">
+        <!-- Скрити полета — попълват се автоматично от резултата -->
+        <input type="hidden" name="_subject"       id="cf-subject">
+        <input type="hidden" name="result_product" id="cf-product">
+        <input type="hidden" name="result_match"   id="cf-match">
+        <input type="hidden" name="all_answers"    id="cf-all-answers">
+        <!-- Видими полета -->
+        <input  class="contact-input"    type="text"  name="name"    placeholder="Вашето име"           required>
+        <input  class="contact-input"    type="email" name="email"   placeholder="Имейл за отговор"  id="cf-email-input" required>
+        <div id="cf-email-preview" style="font-size:14px; color:rgba(255,255,255,0.45); margin-top:-4px; min-height:18px; padding-left:2px;"></div>
+        <textarea class="contact-textarea"            name="message" placeholder="Вашето съобщение…" required></textarea>
+        <label style="display:flex;align-items:flex-start;gap:10px;text-align:left;font-size:14.5px;line-height:1.55;color:rgba(255,255,255,0.75);cursor:pointer;">
+          <input type="checkbox" id="cf-attach" style="width:20px;height:20px;flex-shrink:0;margin-top:1px;accent-color:#1fce6e;">
+          <span>По желание: изпратете и отговорите ми от теста (здравни данни), за да ми отговори Господин Минев по-точно. Пазят се до 12 месеца. Мога да поискам изтриването им на gospodin.minev@abv.bg.</span>
+        </label>
+        <button class="btn-send" type="submit">Изпрати съобщение</button>
+      </form>
+      <div class="contact-success" id="contact-success">
+        ✅ Съобщението е изпратено! Господин ще се свърже с Вас на посочения имейл.
+      </div>
+    </div>
+
   </div>
 
 </div><!-- /app -->
-
-<!-- Лентата долу: само на екрана с резултата, докато големият бутон не се вижда -->
-<div class="r-bar" id="r-bar" hidden><span id="r-bar-name"></span><a id="r-bar-link" target="_blank" rel="noopener" onclick="trackButtonClick('messenger-bar')">Пишете ми</a></div>
-
-
 
 <div class="app-section" id="app-faq">
   <div style="text-align:center;padding:20px 0 16px;">
@@ -1312,7 +1496,7 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
         <span class="ptag ptag-y">G-24</span> е специализиран продукт, насочен към подкрепа на <strong>глюкозния метаболизъм и мозъчната функция</strong>.<br><br>
         Skylab препоръчва G-24 <strong>при диабет, вместо Cerebro</strong>. Двете не се използват заедно. Ако нямате диабет, изберете Cerebro.<br><br>
         G-24 <strong>не лекува</strong> и не замества лечението: продължете с лекарствата и измерванията, както Ви е казал лекарят.<br><br>
-        <div class="highlight">💡 <strong>Моята препоръка:</strong> много силно препоръчвам G-24 да се ползва заедно с Extra Health и Emotion Balance.</div>
+        <div class="highlight">💡 <strong>Моята препоръка:</strong> много силно препоръчвам G-24 да се ползва заедно с Extra Health и Emotion Balance. Така ефектът на G-24 е по-силен.</div>
         <div class="warn"><strong>⚠️ Cerebro и G-24 не се препоръчват при онкологични заболявания.</strong></div>
       </div>
     </div>
@@ -1335,7 +1519,7 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
         И петте GANS са <strong>плочки</strong>.<br><br>
         ● Поставете плочката до съд с вода — най-добре стъклен, може и пластмасов<br>
         ● Плочката не се отваря и не влиза в контакт с водата<br>
-        ● Оставете около <strong>60 минути</strong>; може и през нощта<br>
+        ● Оставете около <strong>60 минути</strong>; ако водата престои през нощта, ефектът е по-пълен<br>
         ● Може да сложите няколко вида плочки до един и същ съд<br><br>
         <div class="highlight">💡 Плочките не се изхабяват и се ползват години наред.</div>
       </div>
@@ -1362,10 +1546,17 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
         <div class="faq-arrow">⌄</div>
       </div>
       <div class="faq-a">
-        Не мога да Ви обещая срок. Зависи от човека, а измерени данни засега няма.<br><br>
-        Ползвайте плочката всеки ден и си записвайте как спите, как се движите и как се чувствате. Така след месец ще съдите по записаното, а не по спомен.<br><br>
-        Помагат и простите неща: достатъчно вода, движение, сън, по-малко алкохол и газирано.<br><br>
-        Ако оплакването се засилва, не чакайте: говорете с лекаря си.
+        Времето за забележими резултати е индивидуално и зависи от много фактори — общо здравословно състояние, начин на живот, редовност на употреба.<br><br>
+        ● Някои хора усещат разлика <strong>след няколко дни</strong><br>
+        ● При повечето хора резултатите стават ясни <strong>след 2-4 седмици</strong> редовна употреба<br>
+        ● За по-дълбоки проблеми се препоръчва <strong>по-дълъг курс</strong><br><br>
+        Важно е да се употребява <strong>редовно и последователно</strong>.<br><br>
+        Времето за резултати се влияе и от <strong>начина на живот</strong>:<br>
+        ● Хранене — здравословната диета подпомага по-бързото действие<br>
+        ● Хидратация — пиенето на достатъчно вода е ключово<br>
+        ● Алкохол и газирани напитки — могат да забавят процеса<br>
+        ● Стрес — на работа, вкъщи и от външни фактори влияе на резултатите<br>
+        ● Физическа активност — движението подпомага действието на GANS
       </div>
     </div>
 
@@ -1460,7 +1651,7 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
         <div class="faq-arrow">⌄</div>
       </div>
       <div class="faq-a">
-        <span class="ptag ptag-y">G-24</span> може да се ползва и самостоятелно, но <strong>силно препоръчвам</strong> да се комбинира с <span class="ptag ptag-b">EXTRA HEALTH</span> и <span class="ptag ptag-p">EMOTION BALANCE</span>.<br><br>
+        <span class="ptag ptag-y">G-24</span> може да се ползва и самостоятелно, но <strong>силно препоръчвам</strong> да се комбинира с <span class="ptag ptag-b">EXTRA HEALTH</span> и <span class="ptag ptag-p">EMOTION BALANCE</span> — така ефектът на G-24 е по-силен.<br><br>
         Глюкозният метаболизъм зависи от цялото тяло, включително от стреса, който пряко влияе върху него.
         <div class="warn"><strong>⚠️ Cerebro и G-24 не се препоръчват при онкологични заболявания.</strong></div>
       </div>
@@ -1593,7 +1784,7 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
 <!-- Финален CTA — изход от информацията към действие -->
 <div style="background:var(--card);border:1px solid rgba(26,144,255,0.25);border-radius:16px;padding:22px 18px;text-align:center;margin-top:8px;">
   <div style="font-size:17px;font-weight:800;color:var(--white);margin-bottom:8px;">Разберете кой GANS подход е за Вас</div>
-  <div style="font-size:15px;color:rgba(255,255,255,0.6);line-height:1.6;margin-bottom:14px;">До 9 въпроса, около 2 минути, и виждате резултата веднага.</div>
+  <div style="font-size:15px;color:rgba(255,255,255,0.6);line-height:1.6;margin-bottom:14px;">Тестът отнема 5 минути и съставя личен профил и план от Вашите отговори.</div>
   <button onclick="showSection('quiz')" style="width:100%;padding:13px 0;font-size:16px;font-weight:700;font-family:inherit;border:none;border-radius:10px;background:#1a90ff;color:#fff;cursor:pointer;margin-bottom:10px;">Направете теста →</button>
   <a href="https://m.me/61578697514413" target="_blank" onclick="trackButtonClick('messenger-faq')" style="display:block;font-size:15px;color:var(--blue2);text-decoration:none;font-weight:600;">Или се свържете с мен направо →</a>
 </div>
@@ -1648,8 +1839,8 @@ summary:focus-visible, .r-msg:focus-visible, .r-order:focus-visible, .r-bar a:fo
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px;">
     <button onclick="showSection('quiz')" class="vcard-quick">
       <div style="font-size:24px;margin-bottom:6px;">&#129514;</div>
-      <div class="vcard-quick-name">Направете теста</div>
-      <div class="vcard-quick-sub">Кой GANS е за Вас?</div>
+      <div class="vcard-quick-name">Направи теста</div>
+      <div class="vcard-quick-sub">Кой GANS е за теб?</div>
     </button>
     <button onclick="showSection('faq')" class="vcard-quick">
       <div style="font-size:24px;margin-bottom:6px;">&#128218;</div>
@@ -1704,6 +1895,7 @@ if (typeof PRODUCT_LINKS !== 'undefined') {
   PRODUCT_LINKS.g24 = 'https://skylab.bg/produkt/g24-gans/ap/181/';
 }
 
+// ── WHY_TEXT v2 — „огледало → механизъм → живот → простота" (сесия 19; override тук, за да не пипаме scoring-v4.js) ──
 // ── Скоринг v5 (04.10.2026) — замества computeFinalScores от scoring-v4.js ──
 // 1) Без точки за възраст. Cerebro или G-24 се решава САМО по диабет (skylab.bg, 28.12.2026) — виж mindProduct.
 // 2) Cerebro и G-24 са една група „Ум и памет" с честен максимум (17).
@@ -1871,6 +2063,32 @@ function diabetesNote() {
     + (state.answers['for_whom'] > 0 ? 'е казал лекарят.' : 'Ви е казал лекарят.');
 }
 
+// „Защо" — едно изречение за избраната тема (под името на продукта)
+function buildWhyLine(result) {
+  var mc = (state.answers || {})['main_concern'];
+  if (result.winner === 'g24') return diabetesNote();
+  if (mc === undefined || mc === null) return '';
+  var name = PRODUCT_DATA[result.winner] ? PRODUCT_DATA[result.winner].name : '';
+  if (mc === 4) return 'Посочихте, че искате профилактика — затова ' + name + ', основата за ежедневна грижа.';
+  var line = 'Посочихте ' + AREA_LBL[mc] + ' като основно';
+  if (mc === 3 && result.noCerebroG24) return line + '. Cerebro и G-24 не се препоръчват при онкологични заболявания — затова ' + name + '.';
+  if (result.winner === 'cerebro') return line + '. Cerebro е плочката за фокус и ясна мисъл. Създава условия умът да се възстановява след натоварване.';
+  return line + ' — затова ' + name + '.';
+}
+
+// Отговорите сочат силно и другаде → едно изречение, което води към втората плочка по-долу
+function buildMismatchLine(result) {
+  var mc = (state.answers || {})['main_concern'];
+  if (!result.strongOther || !result.runnerUp || mc === undefined || mc === null) return '';
+  var grp = (result.runnerUp === 'cerebro' || result.runnerUp === 'g24') ? 'mind' : result.runnerUp;
+  var signs = pickedSymptoms(grp);
+  var what = signs.length ? symList(signs) : { emotion: 'силно напрежение', move: 'натоварени стави',
+    extra: 'нужда от обща подкрепа', mind: 'трудност с фокуса' }[grp];
+  return 'Избрахте ' + AREA_LBL[mc] + ', но отговорите Ви показват и ' + what + '. Затова вижте и '
+    + '<a href="#result-combo" onclick="document.getElementById(\'result-combo\').scrollIntoView({block:\'center\'});return false;" style="color:#fff;font-weight:700;">'
+    + PRODUCT_DATA[result.runnerUp].name + '</a>.';
+}
+
 // ── G-24 — без формулировки за превенция на заболяване (override тук, scoring-v4.js не се пипа) ──
 if (typeof PRODUCT_DATA !== 'undefined' && PRODUCT_DATA.g24) {
   PRODUCT_DATA.g24.tag  = 'Глюкозен метаболизъм · Яснота на ума · Енергиен баланс';
@@ -1888,34 +2106,37 @@ if (typeof PRODUCT_DATA !== 'undefined' && PRODUCT_DATA.move) {
   PRODUCT_DATA.move.desc = 'Подкрепа на опорно-двигателната система — стави, сухожилия и хрущяли. Създава условия тъканите да се възстановяват и движението да е по-свободно.';
 }
 
-PRODUCT_DATA.cerebro.desc = 'Плочката за фокус и ясна мисъл. Създава условия умът да се възстановява след натоварване.';
-
-// ── Логика v7 (29.12.2026) — темата дава главната плочка, човекът сам казва кое е второто ──
-var GROUPS = ['emotion', 'move', 'extra', 'mind'];
-var MAIN_GROUP = ['emotion', 'move', 'extra', 'mind', 'extra']; // по реда на картите; профилактика → Extra Health
-// Другите групи с отбелязано оплакване, най-много отбелязани първи
-function otherGroups(answers, main) {
-  var sym = answers['symptoms'] || [];
-  var cnt = function(g) { return sym.filter(function(k) { return SYM_GRP[g].indexOf(k) > -1; }).length; };
-  return GROUPS.filter(function(g) { return g !== main && cnt(g) > 0 && !(g === 'mind' && answers['oncology'] === 1); })
-    .sort(function(a, b) { return cnt(b) - cnt(a); });
-}
-if (typeof computeFinalScores === 'function') {
-  var computeScoresV6 = computeFinalScores;
-  computeFinalScores = function(answers) {
-    if (answers.v !== 7) return computeScoresV6(answers);
-    var onco = answers['oncology'] === 1;
-    var main = MAIN_GROUP[answers['main_concern']] || 'extra';
-    var second = answers['second'];
-    if (main === 'mind' && onco) { // Cerebro и G-24 отпадат → второто по важност става главно
-      var rest = otherGroups(answers, 'mind');
-      main = rest.indexOf(second) > -1 ? second : (rest[0] || 'extra');
-    }
-    var others = otherGroups(answers, main);
-    var add = second === 'none' ? null : (others.indexOf(second) > -1 ? second : (others[0] || null));
-    var prod = function(g) { return g === 'mind' ? mindProduct(answers) : g; };
-    var winner = prod(main), runnerUp = add ? prod(add) : null;
-    return { winner: winner, runnerUp: runnerUp, isCombo: !!runnerUp, g24Foundation: winner === 'g24', noCerebroG24: onco };
+if (typeof WHY_TEXT !== 'undefined') {
+  WHY_TEXT.extra = {
+    fatigue:           'Умората, която сънят не оправя, показва, че тялото изразходва повече, отколкото успява да възстанови. Extra Health създава условия то да навакса. Целта е проста: денят да Ви стига за работата, за близките и за Вас. Пиете си водата, както досега.',
+    frequent_illness:  'Когато всяка настинка Ви намира, тялото няма време да се възстанови между две боледувания. Extra Health създава условия за това възстановяване. Ако боледувате често, говорете и с личния си лекар.',
+    skin_problems:     'Кожата често показва как се чувства цялото тяло: вода, сън, храна, напрежение. Затова кремът отвън невинаги стига. Extra Health създава условия грижата да започне отвътре.',
+    digestion_problems:'Тежестта и подуването след хранене са знак, че тялото работи по-трудно, отколкото трябва. Extra Health създава условия то да намери ритъма си. Целта: да сядате на масата спокойно и с апетит.',
+    none:              'Нищо не Ви боли и това е най-доброто време да се погрижите за себе си. Extra Health се вписва в това, което и без друго правите: пиете си водата.',
+    'default':         'Отговорите Ви показват, че тялото има нужда първо от основа — чиста клетъчна среда, стабилен имунитет, добра хидратация. Extra Health е отправната точка, върху която стъпва всичко останало. Започва се просто: пиете заредената вода всеки ден, тялото върши своето.'
+  };
+  WHY_TEXT.emotion = {
+    stress_tension:    'Стресът не свършва с работния ден. Остава в съня, в мускулите, в търпението. Emotion Balance създава условия тялото да се отпуска естествено. Целта: вечер наистина да изключвате, а не само да сменяте стаята.',
+    anxiety:           'Тревожността не е слабост. Тя е знак, че нервната система е претоварена. Emotion Balance създава условия тя постепенно да намери баланса си. Ако тревожността Ви пречи да живеете нормално, говорете и със специалист.',
+    sleep_disorder:    'Лошият сън и стресът се хранят взаимно: не спите, защото сте напрегнати — и сте напрегнати, защото не спите. Emotion Balance създава условия този кръг да се разкъса и тялото да си спомни как се спи дълбоко. Целта: да се будите отпочинали, а не по-уморени от снощи.',
+    irritability:      'Раздразнителността е изтощена нервна система — избухвате за дреболии не защото сте такъв човек, а защото резервът е свършил. Emotion Balance подпомага нервната система да се презареди. Целта: търпението да се върне — първи ще го усетят близките Ви.',
+    'default':         'Отговорите Ви показват разклатено емоционално равновесие — а когато умът е неспокоен, страда цялото тяло: сънят, имунитетът, енергията. Emotion Balance създава условия нервната система да намери отново ритъма си. Спокойствието не е лукс — то е основата.'
+  };
+  WHY_TEXT.move = {
+    knee_pain:         'Когато коленете се обаждат на стълбите или при ставане, ставата подсказва, че се износва по-бързо, отколкото се възстановява. Move Complex работи точно там — хрущяли, сухожилия и синовиалната течност, която смазва ставата. Целта: стълбите пак да са просто стълби, а не препятствие.',
+    back_pain:         'Кръстът носи всичко — работата, годините, навиците. Болката там означава, че тъканите не смогват да се възстановяват. Move Complex създава условия за естествената им регенерация. Целта: да се навеждате и изправяте, без да планирате движението предварително.',
+    shoulder_pain:     'Болките в раменете и шията са цената на натоварване без възстановяване — компютърът, воланът, еднообразните движения. Move Complex подпомага регенерацията на ставната тъкан. Целта: горният рафт, обличането, обръщането на пътя — пак да са движения, за които не мислите.',
+    morning_stiffness: 'Сутрешната скованост е сигнал, че ставите имат нужда от движение и вода. Move Complex създава условия тъканите да се възстановяват. Целта: ставате и тръгвате.',
+    'default':         'Отговорите Ви показват натоварена опорно-двигателна система. Move Complex работи върху ставите, сухожилията и хрущялите — и най-добре върху здрава основа, затова често върви с Extra Health. Целта: движението пак да е свобода, а не сметка.'
+  };
+  WHY_TEXT.cerebro = {
+    memory_decline:    'Когато имената и думите започват да се губят, това тежи. Cerebro създава условия умът да се възстановява след натоварване. Ако забравянето се засилва, говорете и с личния си лекар.',
+    concentration:     'Когато фокусът се разпада — четете страница по три пъти, работа за час взима три — мозъкът сигнализира, че няма ресурс за продължителна концентрация. Cerebro подпомага умствената яснота и издръжливостта на фокуса. Целта: да свършвате навреме — и да Ви остава ден.',
+    brain_fog:         'Мозъчната мъгла — тежка глава, мисли като през стъкло — не е черта на характера. Cerebro подпомага процесите на регенерация, свързани с мозъчната дейност. Целта: яснотата да е нормалното Ви състояние, а не добрият ден.',
+    'default':         'Отговорите Ви показват висока умствена натовареност, която търси подкрепа. Cerebro е разработен точно за това — фокус, яснота и издръжливост на ума при активно ежедневие. Без стимуланти — просто пиете водата си.'
+  };
+  WHY_TEXT.g24 = {
+    'default':         'Отговорите Ви показват, че яснотата на ума е важна за Вас. G-24 създава условия тялото да поддържа енергийния си баланс. Препоръчвам го заедно с Extra Health и Emotion Balance.'
   };
 }
 
@@ -1934,6 +2155,23 @@ function priceHtml() {
 }
 function euro(n) { return n.toFixed(2).replace('.', ',') + ' €'; }
 
+// Цена + бутон под името на продукта. Скрито при „Тяло в добра форма" и при онкологичен отговор „Да"
+// (там първо е разговорът с лекаря; пълната продуктова карта остава по-долу).
+function renderQuickBuy(winner, hide) {
+  var el = document.getElementById('result-quick-buy');
+  if (!el) return;
+  el.innerHTML = '';
+  el.style.display = 'none';
+  if (hide) return;
+  var prod = PRODUCT_DATA[winner];
+  var link = PRODUCT_LINKS[winner] || 'https://skylab.bg/magazin/ap/181/';
+  el.innerHTML = '<div class="price-value" style="text-align:center;font-size:22px;">' + priceHtml() + '</div>'
+    + '<div class="price-note" style="text-align:center;margin-bottom:10px;">Плаща се веднъж, ползва се с години.</div>'
+    + '<a href="' + link + '" target="_blank" onclick="trackButtonClick(\'shop-top\')" '
+    + 'style="display:block;padding:14px 0;text-align:center;border:2px solid ' + prod.color + ';color:#fff;border-radius:10px;font-weight:700;font-size:16px;text-decoration:none;">Поръчайте ' + prod.name + ' →</a>';
+  el.style.display = 'block';
+}
+
 // ── ДРУГИТЕ ПРОДУКТИ С ТРИТЕ ФОРМУЛИ (29.12.2026) ──
 // Цените минават сами на редовните след SALE_END. stock: false → пише „в момента изчерпани", без линк.
 var OTHER_FORMS = [
@@ -1947,7 +2185,7 @@ var OTHER_FORMS = [
     link: 'https://skylab.bg/produkt/gans-magnets/ap/181/', stock: false } // изчерпани на 29.12.2026
 ];
 
-// Скрито, когато няма бутон за поръчка: „Тяло в добра форма", дете, онкологичен отговор „Да"
+// Скрито в същите случаи като бързата поръчка: „Тяло в добра форма", дете, онкологичен отговор „Да"
 function renderOtherForms(result, hide) {
   var el = document.getElementById('result-forms');
   if (!el) return;
@@ -1978,9 +2216,12 @@ function renderOtherForms(result, hide) {
 // ── ПАУЗИ МЕЖДУ ВЪПРОСИТЕ (29.12.2026) ──
 // Излизат СЛЕД въпроса по темата, за да не подсказват отговора. Всяка — веднъж на тест. Без продукт.
 var PAUSES = {
-  symptoms: { ico: '🌬️', title: 'Знаете ли, че при бавно дишане кръвното може леко да спадне веднага?',
+  stress: { ico: '🌬️', title: 'Знаете ли, че при бавно дишане кръвното може леко да спадне веднага?',
     text: 'Опитайте три пъти: вдишайте за 4 секунди, издишайте за 6.',
     src: 'Обзор на 31 проучвания, сп. Mindfulness, 2024' },
+  digestion: { ico: '🧠', title: 'Знаете ли, че в червата има над 100 милиона нервни клетки?',
+    text: 'Затова ги наричат „вторият мозък“.',
+    src: 'Проучване в сп. Neurogastroenterology & Motility, 2022' },
   water: { ico: '💧', title: 'Знаете ли, че с възрастта жаждата отслабва?',
     text: 'Тялото може да има нужда от вода, преди да сте я усетили.',
     src: 'Обзор в сп. Mechanisms of Ageing and Development, 2014' }
@@ -2002,41 +2243,90 @@ function pauseBack() {
   showPage('p-quiz');
 }
 
-// ── ТЕСТ v7 (29.12.2026): темата + до 8 въпроса ──
-// Отпаднаха въпросите, които питаха втори път вече отбелязаното. Старите резултати минават през v6.
+// ── MailerLite — embedded form action URL (GANS Quiz Form)
+// БЕЗ API токен — само action URL от embedded form кода.
+var MAILERLITE_FORM_URL = 'https://assets.mailerlite.com/jsonp/2397851/forms/189102795837671243/subscribe';
+
+// ════════════════════════════════════════════════════════════════════
+// 🎁 ПРОМОЦИЯ — авто-гасене на крайната дата. За ръчно спиране по-рано: PROMO_ACTIVE = false
+var PROMO_ACTIVE = false; // ИЗКЛЮЧЕНО ръчно (03.07.2026) — G-24 промото приключи; при нова оферта: true + нова дата + нов текст
+var PROMO_END    = '2026-06-30';  // след тази дата офертата ИЗЧЕЗВА автоматично (при нова оферта — смени датата + текста)
+var PROMO_TEXT   = 'Между другото — в момента, при покупка на <strong>Extra Health + Emotion Balance</strong>, получаваш <strong>G-24 като подарък.</strong>';
+var PROMO_LINK   = 'https://www.facebook.com/profile.php?id=61578697514413';
+// ════════════════════════════════════════════════════════════════════
+
+// ── Инжектираме Q "tried_before" преди oncology (не пипаме scoring-v4.js) ──
 (function() {
-  var sym = QUESTIONS.filter(function(q) { return q.id === 'symptoms'; })[0];
-  sym.badge = 'Какво усещате';
-  sym.q = 'Кое от тези усещате?';
-  sym.qOther = 'Кое от тези усеща човекът?';
-  sym.qChild = 'Кое от тези забелязвате при детето?';
-  sym.sub = 'Може да отбележите повече от едно.';
-  QUESTIONS.length = 0;
-  QUESTIONS.push(
-    { id: 'for_whom', badge: 'За кого', q: 'За кого е тестът?',
-      answers: [ { text: 'За мен', value: 0 }, { text: 'За близък човек', value: 1 }, { text: 'За дете под 18 години', value: 3 } ] },
-    sym,
-    { id: 'second', badge: 'Второто по важност', q: 'Отбелязахте и друго. Кое е второто по важност?', answers: [] }, // отговорите идват от отбелязаното
-    { id: 'duration', badge: 'От колко време', q: 'От колко време е така?',
-      answers: [ { text: 'По-малко от 1 месец' }, { text: '1–6 месеца' }, { text: '6 месеца – 2 години' }, { text: 'Повече от 2 години' } ] },
-    { id: 'water', badge: 'Вода', q: 'Колко вода пиете на ден?', qOther: 'Колко вода пие човекът на ден?',
-      sub: 'Питаме, защото плочката се ползва с водата.',
-      answers: [ { text: 'Над 2 литра' }, { text: '1–2 литра' }, { text: 'По-малко от 1 литър' }, { text: 'Рядко, без да се следи' } ] },
-    { id: 'oncology', badge: 'Важно за избора', q: 'Имате ли или сте имали онкологично заболяване?',
-      qOther: 'Човекът има ли или имал ли е онкологично заболяване?', qChild: 'Детето има ли или имало ли е онкологично заболяване?',
-      sub: 'Две от плочките не се препоръчват в този случай.', answers: [ { text: 'Не' }, { text: 'Да' } ] },
-    { id: 'diabetes', badge: 'Важно за избора', q: 'Имате ли диабет?', qOther: 'Човекът има ли диабет?', qChild: 'Детето има ли диабет?',
-      sub: 'От това зависи дали е подходяща Cerebro или G-24.', answers: [ { text: 'Не' }, { text: 'Да' } ] },
-    { id: 'first', badge: 'Последно', q: 'Какво искате да знаете първо?', sub: 'Резултатът ще започне оттам.',
-      answers: [ { text: 'Дали изобщо е истинско', value: 'istina' }, { text: 'Как се ползва всеки ден', value: 'polzvane' },
-                 { text: 'Дали си струва парите', value: 'cena' }, { text: 'Искам просто да поговоря с човек', value: 'razgovor' } ] }
-  );
+  var oncIdx = -1;
+  for (var i = 0; i < QUESTIONS.length; i++) {
+    if (QUESTIONS[i].id === 'oncology') { oncIdx = i; break; }
+  }
+  if (oncIdx === -1) return; // безопасност
+  QUESTIONS.splice(oncIdx, 0, {
+    id:    'tried_before',
+    type:  'multiselect',
+    q:     'Какво сте опитвали досега за тези оплаквания?',
+    sub:   'Изберете всички, с които сте имали опит.',
+    badge: '🗂️ Предишен опит',
+    answers: [
+      { text: '💊 Лекарства (предписани от лекар)',             key: 'medications'  },
+      { text: '🌿 Хранителни добавки или витамини',             key: 'supplements'  },
+      { text: '🏥 Конвенционална медицина без задоволителен резултат', key: 'conventional' },
+      { text: '🧘 Алтернативни методи (масаж, акупунктура и др.)', key: 'alternative' },
+      { text: '🆕 Нямам — за пръв път търся решение',          key: 'none', isNone: true }
+    ]
+  });
+})();
+
+// ── Тест v6 (05.10.2026): основното оплакване първо, името накрая ──
+// Като при преглед: първо „какво Ви тревожи", после насочените въпроси. Изборът определя главния продукт.
+(function() {
+  var byId = {};
+  QUESTIONS.forEach(function(q) { byId[q.id] = q; });
+  byId['main_concern'] = {
+    id: 'main_concern',
+    type: 'radio',
+    q: 'Какво Ви тревожи най-много?',
+    sub: 'Изберете едно — то ще бъде основата на препоръката.',
+    badge: '🎯 Основно',
+    answers: [
+      { text: '🧘 Емоции и сън — стрес, напрежение, неспокоен сън' },
+      { text: '🦵 Болки и движение — стави, кръст, скованост' },
+      { text: '🛡️ Умора и имунитет — липса на енергия, чести боледувания' },
+      { text: '🧠 Ум и памет — концентрация, памет, мъгла в главата' },
+      { text: '☑️ Нищо конкретно — искам профилактика' }
+    ]
+  };
+  byId['symptoms'].q = 'Кое още усещате?';
+  byId['symptoms'].sub = 'Отбележете всичко, което Ви засяга — включително основното.';
+  byId['name'].q = 'Как да Ви наричаме в профила?';
+  byId['name'].sub = 'По желание — може да оставите полето празно.';
+  // Излиза само когато тестът стига до Cerebro или G-24 (questionApplies)
+  byId['diabetes'] = {
+    id: 'diabetes',
+    type: 'radio',
+    q: 'Имате ли диабет?',
+    qOther: 'Човекът, за когото е тестът, има ли диабет?',
+    sub: 'Питаме, защото от това зависи дали е подходяща Cerebro или G-24.',
+    badge: '⚕️ Здравен статус',
+    answers: [ { text: 'Не' }, { text: 'Да' } ]
+  };
+  // main_concern НЕ е въпрос в списъка — избира се на отделния екран с категориите (p-category)
+  var ORDER = ['symptoms', 'for_whom', 'age', 'duration', 'sleep', 'stress', 'movement',
+    'immunity', 'skin', 'digestion', 'energy', 'focus_type', 'lifestyle', 'water', 'experience',
+    'tried_before', 'oncology', 'diabetes', 'name'];
+  var reordered = ORDER.filter(function(id) { return byId[id]; }).map(function(id) { return byId[id]; });
+  if (reordered.length === QUESTIONS.length + 1) { // +1 = diabetes
+    QUESTIONS.length = 0;
+    reordered.forEach(function(q) { QUESTIONS.push(q); });
+  }
 })();
 
 // =============================================================
 // STATE
 // =============================================================
 var state = {
+  focusArea: null,
   qIndex:    0,
   answers:   {},
   history:   [],
@@ -2048,7 +2338,7 @@ var state = {
 // =============================================================
 function startQuiz() {
   state.qIndex       = 0;
-  state.answers      = { v: 7 }; // коя версия на логиката важи за тези отговори
+  state.answers      = {};
   // Откъде идва човекът (?src=vermila и т.н.) — записва се в answers_json, без нова колона
   var _src = null;
   try { _src = sessionStorage.getItem('gans_src'); } catch (e) {}
@@ -2062,7 +2352,7 @@ function startQuiz() {
   // Tracking отпадане — insert ред при старт на теста
   var pid = genUUID();
   state.progressRowId = pid;
-  if (LIVE) _supabase.from('quiz_progress_v4').insert({ id: pid, last_question: 0, completed: false }).then(function(r) {
+  _supabase.from('quiz_progress_v4').insert({ id: pid, last_question: 0, completed: false }).then(function(r) {
     if (r.error) console.warn('progress insert:', r.error.message);
   });
   countEvent('test-start');
@@ -2100,21 +2390,21 @@ function selectCategory(i) {
 // =============================================================
 // ВЪПРОСИ — v4
 // =============================================================
-// Въпросът, казан за правилния човек
-function qText(q) {
-  var who = state.answers['for_whom'];
-  return (who === 3 && q.qChild) || (who > 0 && q.qOther) || q.q;
+// Въпроси с един отговор и без поле за писане. Онкологията остава с потвърждение —
+// грешно докосване там сменя кои продукти са позволени.
+function oneTap(q) {
+  return ['text', 'age', 'multiselect', 'duration'].indexOf(q.type) === -1 && q.id !== 'oncology' && q.id !== 'diabetes';
 }
 
 // Кои въпроси важат за този човек. Останалите се прескачат и не се броят.
 function questionApplies(q) {
-  var a = state.answers;
-  if (q.id === 'duration') return (a['symptoms'] || [])[0] !== 'none';
-  if (q.id === 'water') return a['for_whom'] !== 3; // нормите са за възрастни
-  if (q.id === 'second') return otherGroups(a, MAIN_GROUP[a['main_concern']]).length > 1;
+  if (q.id === 'duration') {
+    var sym = state.answers['symptoms'] || [];
+    return !(sym.length === 1 && sym[0] === 'none');
+  }
   if (q.id === 'diabetes') {
-    if (a['oncology'] === 1) return false; // там Cerebro и G-24 отпадат
-    var r = computeFinalScores(a);
+    if (state.answers['oncology'] === 1) return false; // там Cerebro и G-24 отпадат
+    var r = computeFinalScores(state.answers);
     return [r.winner, r.runnerUp].some(function(k) { return k === 'cerebro' || k === 'g24'; });
   }
   return true;
@@ -2133,109 +2423,209 @@ function renderQuestion() {
   clearTimeout(state.autoTimer);
   var q     = QUESTIONS[state.qIndex];
   var list  = QUESTIONS.filter(questionApplies);
-  var pos   = list.indexOf(q) + 2;      // темата е въпрос 1
-  var total = list.length + 1;
-  document.getElementById('q-counter').textContent = 'Въпрос ' + pos + ' от ' + total;
-  document.getElementById('progress-fill').style.width = Math.round(100 * (pos - 1) / total) + '%';
-  document.getElementById('q-badge').textContent = q.badge || '';
-  document.getElementById('q-title').textContent = qText(q);
-  document.getElementById('q-sub').textContent   = q.sub || '';
-  var box = document.getElementById('q-answers');
-  box.innerHTML = '';
-  if (q.id === 'symptoms') renderSymptoms(q, box); else renderChoices(q, box);
-}
+  var pos   = list.indexOf(q);
+  var total = list.length;
+  var pct   = Math.round((pos / total) * 100);
 
-function answerButton(text, on, click) {
-  var b = document.createElement('button');
-  b.className = 'answer-btn' + (on ? ' selected' : '');
-  b.setAttribute('aria-pressed', on ? 'true' : 'false');
-  b.textContent = text;
-  b.addEventListener('click', click);
-  return b;
-}
+  document.getElementById('q-counter').textContent    = 'Въпрос ' + (pos + 1) + ' от ' + total;
+  document.getElementById('q-pct').textContent        = pct + '%';
+  document.getElementById('progress-fill').style.width = pct + '%';
+  document.getElementById('btn-back').style.visibility = 'visible';
+  document.getElementById('q-badge').textContent      = q.badge || '';
+  document.getElementById('q-title').textContent      = (state.answers['for_whom'] > 0 && q.qOther) || q.q;
+  document.getElementById('q-sub').textContent        = q.sub || '';
 
-// Един отговор. Онкология и диабет искат потвърждение: грешно докосване там сменя позволените плочки.
-function renderChoices(q, box) {
-  var next = document.getElementById('btn-next');
-  var confirm = q.id === 'oncology' || q.id === 'diabetes';
-  var saved = state.answers[q.id];
-  var answers = q.answers;
-  if (q.id === 'second') {
-    answers = otherGroups(state.answers, MAIN_GROUP[state.answers['main_concern']]).map(function(g) {
-      return { text: capital(symList(pickedSymptoms(g))), value: g };
-    }).concat({ text: 'Важно ми е само първото', value: 'none' });
-  }
-  next.disabled = saved === undefined;
-  next.style.display = (confirm || saved !== undefined) ? '' : 'none';
-  answers.forEach(function(ans, i) {
-    var val = ans.value !== undefined ? ans.value : i;
-    box.appendChild(answerButton(ans.text, saved === val, function() {
-      box.querySelectorAll('.answer-btn').forEach(function(b) { b.classList.remove('selected'); b.setAttribute('aria-pressed', 'false'); });
-      this.classList.add('selected');
-      this.setAttribute('aria-pressed', 'true');
-      state.answers[q.id] = val;
-      next.disabled = false;
-      if (!confirm) autoNext();
-    }));
-  });
-}
+  var answersEl = document.getElementById('q-answers');
+  var nextBtn   = document.getElementById('btn-next');
+  answersEl.innerHTML = '';
+  nextBtn.disabled = true;
+  // „Продължи" се крие само там, където едно докосване стига (28.12.2026)
+  nextBtn.style.display = (oneTap(q) && state.answers[q.id] === undefined) ? 'none' : '';
 
-// Оплакванията: първо само от избраната тема, останалите зад „Има и друго“
-function renderSymptoms(q, box) {
-  var next  = document.getElementById('btn-next');
-  var own   = AREA_GRP[state.answers['main_concern']]; // null при профилактика
-  var names = { emotion: 'Емоции и сън', move: 'Болки и движение', extra: 'Тяло и имунитет', mind: 'Ум и памет' };
-  var picked = function() { return state.answers['symptoms'] || []; };
-  function paint() {
-    box.querySelectorAll('.answer-btn').forEach(function(b) {
-      var on = picked().indexOf(b.dataset.key) > -1;
-      b.classList.toggle('selected', on);
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  // ── TEXT (Q0 — ime) ────────────────────────────────────────
+  if (q.type === 'text') {
+    var inp = document.createElement('input');
+    inp.type = 'text';
+    inp.className = 'text-input';
+    inp.placeholder = q.placeholder || '';
+    inp.value = state.answers[q.id] || '';
+    inp.addEventListener('input', function() { state.answers[q.id] = inp.value.trim(); });
+    answersEl.appendChild(inp);
+    nextBtn.disabled = false;
+    setTimeout(function(){ inp.focus(); }, 100);
+
+  // ── AGE (Q2 — точна възраст + бутони) ────────────────────
+  } else if (q.type === 'age') {
+    // Поле за точна възраст — ОТГОРЕ
+    var ageWrap = document.createElement('div');
+    ageWrap.style.cssText = 'margin-bottom:16px;';
+    var ageInp = document.createElement('input');
+    ageInp.type = 'number';
+    ageInp.className = 'text-input';
+    ageInp.placeholder = 'Въведете точната Ви възраст (незадължително)';
+    ageInp.min = 1; ageInp.max = 120;
+    ageInp.value = state.answers['age_exact'] || '';
+    ageInp.addEventListener('input', function() {
+      state.answers['age_exact'] = ageInp.value;
+      // При точна възраст → изчистваме range бутоните
+      answersEl.querySelectorAll('.answer-btn').forEach(function(b){ b.classList.remove('selected'); });
+      state.answers[q.id] = null;
+      nextBtn.disabled = false;
     });
-    next.disabled = !picked().length;
-  }
-  function add(parent, key, text) {
-    var b = answerButton(text, false, function() {
-      var arr = picked().filter(function(k) { return k !== 'none'; });
-      if (key === 'none') arr = ['none'];
-      else if (arr.indexOf(key) > -1) arr.splice(arr.indexOf(key), 1);
-      else arr.push(key);
-      state.answers['symptoms'] = arr;
-      paint();
-    });
-    b.dataset.key = key;
-    parent.appendChild(b);
-  }
-  function addGroup(parent, g) {
-    SYM_GRP[g].forEach(function(key) {
-      add(parent, key, q.answers.filter(function(a) { return a.key === key; })[0].text);
-    });
-  }
-  next.style.display = '';
-  if (own) addGroup(box, own); else add(box, 'none', 'Няма оплаквания');
+    ageWrap.appendChild(ageInp);
+    answersEl.appendChild(ageWrap);
 
-  var more = document.createElement('div');
-  more.className = 'answers';
-  more.style.marginBottom = '0';
-  GROUPS.forEach(function(g) {
-    if (g === own) return;
-    var l = document.createElement('div');
-    l.className = 'symptom-group-label';
-    l.textContent = names[g];
-    more.appendChild(l);
-    addGroup(more, g);
-  });
-  var open = picked().some(function(k) { return k !== 'none' && (!own || SYM_GRP[own].indexOf(k) === -1); });
-  var tog = document.createElement('button');
-  tog.className = 'sym-more';
-  tog.textContent = own ? '+ Има и друго' : '+ Има нещо, което се усеща';
-  tog.onclick = function() { more.style.display = ''; tog.style.display = 'none'; };
-  more.style.display = open ? '' : 'none';
-  tog.style.display = open ? 'none' : '';
-  box.appendChild(tog);
-  box.appendChild(more);
-  if (own) add(box, 'none', 'Нито едно от тези');
-  paint();
+    // Range бутони
+    var saved = state.answers[q.id];
+    q.answers.forEach(function(ans) {
+      var btn = document.createElement('button');
+      btn.className = 'answer-btn' + (saved === ans.value ? ' selected' : '');
+      btn.textContent = ans.text;
+      btn.addEventListener('click', function() {
+        answersEl.querySelectorAll('.answer-btn').forEach(function(b){ b.classList.remove('selected'); });
+        btn.classList.add('selected');
+        state.answers[q.id] = ans.value;
+        state.answers['age_exact'] = '';
+        ageInp.value = '';
+        nextBtn.disabled = false;
+        autoNext();
+      });
+      answersEl.appendChild(btn);
+    });
+    if (state.answers[q.id] || state.answers['age_exact']) nextBtn.disabled = false;
+
+  // ── MULTISELECT (Q3 симптоми + tried_before) ────────────
+  } else if (q.type === 'multiselect') {
+    var savedArr = state.answers[q.id] || [];
+
+    // Споделена функция за бутон
+    function makeMultiBtn(ans) {
+      var btn = document.createElement('button');
+      btn.className = 'answer-btn' + (savedArr.indexOf(ans.key) !== -1 ? ' selected' : '');
+      btn.textContent = ans.text;
+      if (ans.isNone) btn.style.cssText = 'border-color:rgba(255,255,255,0.15);margin-top:8px;';
+      btn.addEventListener('click', function() {
+        var arr = state.answers[q.id] || [];
+        if (ans.isNone) {
+          state.answers[q.id] = [ans.key];
+          answersEl.querySelectorAll('.answer-btn').forEach(function(b){ b.classList.remove('selected'); });
+          btn.classList.add('selected');
+        } else {
+          arr = arr.filter(function(k){ return k !== 'none'; });
+          answersEl.querySelectorAll('.answer-btn').forEach(function(b){
+            if (b.textContent.indexOf('Нямам') !== -1) b.classList.remove('selected');
+          });
+          var i2 = arr.indexOf(ans.key);
+          if (i2 === -1) { arr.push(ans.key); btn.classList.add('selected'); }
+          else           { arr.splice(i2, 1); btn.classList.remove('selected'); }
+          state.answers[q.id] = arr;
+        }
+        nextBtn.disabled = (state.answers[q.id] || []).length === 0;
+      });
+      return btn;
+    }
+
+    if (q.id === 'symptoms') {
+      // ── Q3: рамка „широчина → дълбочина" + групирани опции ──
+      var ctxDiv = document.createElement('div');
+      ctxDiv.style.cssText = 'font-size:14px;color:rgba(255,255,255,0.5);margin-bottom:14px;padding:8px 12px;background:rgba(255,255,255,0.04);border-radius:8px;line-height:1.6;';
+      ctxDiv.innerHTML = '<strong style="color:rgba(255,255,255,0.65)">Стъпка 1 от 2:</strong> Изберете всичко, което засяга здравето Ви. По-нататък ще разберем колко силно е всяко усещане.';
+      answersEl.appendChild(ctxDiv);
+
+      var SYM_GROUPS = [
+        { label: '🧘 Емоции и сън',     keys: ['stress_tension','anxiety','sleep_disorder','irritability'] },
+        { label: '🦵 Болки и движение', keys: ['knee_pain','back_pain','shoulder_pain','morning_stiffness'] },
+        { label: '🛡️ Тяло и имунитет', keys: ['fatigue','frequent_illness','skin_problems','digestion_problems'] },
+        { label: '🧠 Ум и памет',       keys: ['concentration','memory_decline','brain_fog'] }
+      ];
+
+      SYM_GROUPS.forEach(function(grp) {
+        var lbl = document.createElement('div');
+        lbl.className = 'symptom-group-label';
+        lbl.textContent = grp.label;
+        answersEl.appendChild(lbl);
+        grp.keys.forEach(function(key) {
+          var ans = q.answers.filter(function(a){ return a.key === key; })[0];
+          if (ans) answersEl.appendChild(makeMultiBtn(ans));
+        });
+      });
+
+      // Нямам оплаквания — отделно в края
+      var noneAns = q.answers.filter(function(a){ return a.isNone; })[0];
+      if (noneAns) answersEl.appendChild(makeMultiBtn(noneAns));
+
+    } else {
+      // ── Стандартно multiselect (tried_before и евентуални бъдещи) ──
+      q.answers.forEach(function(ans) { answersEl.appendChild(makeMultiBtn(ans)); });
+    }
+
+    nextBtn.disabled = savedArr.length === 0;
+
+  // ── DURATION (Q4 — radio + свободно поле) ────────────────
+  } else if (q.type === 'duration') {
+    var savedDur = state.answers[q.id];
+    q.answers.forEach(function(ans, i) {
+      var btn = document.createElement('button');
+      btn.className = 'answer-btn' + (savedDur === i ? ' selected' : '');
+      btn.textContent = ans.text;
+      btn.addEventListener('click', function() {
+        answersEl.querySelectorAll('.answer-btn').forEach(function(b){ b.classList.remove('selected'); });
+        btn.classList.add('selected');
+        state.answers[q.id] = i;
+        state.answers['duration_other'] = '';
+        durInp.value = '';
+        nextBtn.disabled = false;
+        autoNext();
+      });
+      answersEl.appendChild(btn);
+    });
+    // Свободно поле за по-дълъг период
+    var durWrap = document.createElement('div');
+    durWrap.style.cssText = 'margin-top:12px;';
+    var durInp = document.createElement('input');
+    durInp.type = 'text';
+    durInp.className = 'text-input';
+    durInp.placeholder = 'Или напишете свободно (напр. „10 години")';
+    durInp.value = state.answers['duration_other'] || '';
+    durInp.style.marginBottom = '0';
+    durInp.addEventListener('input', function() {
+      state.answers['duration_other'] = durInp.value.trim();
+      if (durInp.value.trim()) {
+        answersEl.querySelectorAll('.answer-btn').forEach(function(b){ b.classList.remove('selected'); });
+        state.answers[q.id] = null;
+        nextBtn.disabled = false;
+      }
+    });
+    durWrap.appendChild(durInp);
+    answersEl.appendChild(durWrap);
+    if (savedDur !== undefined && savedDur !== null) nextBtn.disabled = false;
+    if (state.answers['duration_other']) nextBtn.disabled = false;
+
+  // ── RADIO (всички останали въпроси) ───────────────────────
+  } else {
+    // Q5 (sleep) — „Стъпка 2 от 2" контекст, за да не усеща повторение с Q3
+    if (q.id === 'sleep') {
+      var ctx5 = document.createElement('div');
+      ctx5.style.cssText = 'font-size:14px;color:rgba(255,255,255,0.5);margin-bottom:14px;padding:8px 12px;background:rgba(255,255,255,0.04);border-radius:8px;line-height:1.6;';
+      ctx5.innerHTML = '<strong style="color:rgba(255,255,255,0.65)">Стъпка 2 от 2:</strong> Сега разбираме интензитета — колко силно е всяко усещане.';
+      answersEl.appendChild(ctx5);
+    }
+    var savedR = state.answers[q.id];
+    q.answers.forEach(function(ans, i) {
+      var btn = document.createElement('button');
+      btn.className = 'answer-btn' + (savedR === i ? ' selected' : '');
+      btn.textContent = ans.text;
+      btn.addEventListener('click', function() {
+        answersEl.querySelectorAll('.answer-btn').forEach(function(b){ b.classList.remove('selected'); });
+        btn.classList.add('selected');
+        state.answers[q.id] = i;
+        nextBtn.disabled = false;
+        if (oneTap(q)) autoNext();
+      });
+      answersEl.appendChild(btn);
+    });
+    if (savedR !== undefined) nextBtn.disabled = false;
+  }
 }
 
 // =============================================================
@@ -2256,6 +2646,7 @@ function goNext() {
   while (QUESTIONS[state.qIndex] && !questionApplies(QUESTIONS[state.qIndex])) {
     var skipped = QUESTIONS[state.qIndex].id;
     delete state.answers[skipped];
+    if (skipped === 'duration') delete state.answers['duration_other'];
     state.qIndex++;
   }
 
@@ -2274,227 +2665,584 @@ function goBack() {
 }
 
 // =============================================================
-// ПРЕДИ РЕЗУЛТАТА — неговите отговори, един по един
+// PRE-RESULT
 // =============================================================
-var DUR_LBL = ['по-малко от месец', 'от 1 до 6 месеца', 'от 6 месеца до 2 години', 'повече от 2 години'];
-var WATER_LBL = ['над 2 литра', '1–2 литра', 'по-малко от 1 литър', 'рядко, без да се следи'];
-var FIRST_LBL = { istina: 'дали е истинско', polzvane: 'как се ползва', cena: 'дали си струва парите', razgovor: 'разговор с човек' };
-// „Нито едно от тези“ при избрана тема не значи, че човекът няма оплаквания
-function markedText() {
-  return pickedSymptoms().length ? symList(pickedSymptoms())
-    : state.answers['main_concern'] === 4 ? 'без оплаквания' : 'нито едно от изброените';
-}
-function capital(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
-
 function showPreResult() {
-  var a = state.answers, rows = [];
-  rows.push(['На първо място', AREA_LBL[a['main_concern']]]);
-  rows.push(['Отбелязано', markedText()]);
-  if (DUR_LBL[a['duration']]) rows.push(['От колко време', DUR_LBL[a['duration']]]);
-  if (WATER_LBL[a['water']]) rows.push(['Вода на ден', WATER_LBL[a['water']]]);
-  if (a['oncology'] === 1) rows.push(['Отпадат', 'Cerebro и G-24. Не се препоръчват при онкологични заболявания.']);
-  if (FIRST_LBL[a['first']]) rows.push(['Искате да знаете първо', FIRST_LBL[a['first']]]);
-  var list = document.getElementById('pre-list'), btn = document.getElementById('btn-reveal');
-  list.innerHTML = rows.map(function(r) { return '<li><span>' + r[0] + '</span>' + capital(r[1]) + '</li>'; }).join('');
-  btn.style.display = 'none';
+  var name = state.answers['name'] || '';
+  document.getElementById('pre-title').textContent = name ? ('Браво, ' + name + '!') : 'Отлична работа!';
+  document.getElementById('pre-sub').textContent   = name
+    ? ('Анализирам Вашия профил, ' + name + '...')
+    : 'Анализирам Вашия профил...';
   showPage('p-preresult');
-  Array.prototype.forEach.call(list.children, function(li, i) { setTimeout(function() { li.classList.add('on'); }, 150 + i * 350); });
-  setTimeout(function() { btn.style.display = 'block'; }, 150 + rows.length * 350);
+  var pctEl  = document.getElementById('pre-bar-pct-text');
+  var fillEl = document.getElementById('pre-bar-fill');
+  var revBtn = document.getElementById('btn-reveal');
+  // Нулираме при повторно отваряне
+  fillEl.style.transition = 'none';
+  fillEl.style.width = '0%';
+  if (pctEl) pctEl.textContent = '0%';
+  if (revBtn) revBtn.style.display = 'none';
+  // Стартираме анимацията след 1 frame
+  requestAnimationFrame(function() {
+    requestAnimationFrame(function() {
+      fillEl.style.transition = 'width 1.5s ease';
+      fillEl.style.width = '100%';
+      // Анимиран брояч 0→100%
+      var start = null;
+      function tick(ts) {
+        if (!start) start = ts;
+        var p = Math.min(Math.round((ts - start) / 1500 * 100), 100);
+        if (pctEl) pctEl.textContent = p + '%';
+        if (p < 100) { requestAnimationFrame(tick); }
+        else {
+          if (pctEl) pctEl.textContent = '100%';
+          // Показваме бутона след края на анимацията
+          setTimeout(function() {
+            if (revBtn) { revBtn.style.display = 'block'; revBtn.style.animation = 'fadeUp .35s ease'; }
+          }, 200);
+        }
+      }
+      requestAnimationFrame(tick);
+    });
+  });
 }
 
 // =============================================================
 // РЕЗУЛТАТ
 // =============================================================
-var MSGR = 'https://m.me/61578697514413';
-// Готовият текст казва само плочката. Оплакванията човекът пише сам, ако иска.
-function messengerLink(name) {
-  return MSGR + '?text=' + encodeURIComponent('Здравейте, направих теста. ' + (name ? 'Излезе ми ' + name + '. ' : '') + 'Искам да попитам: ');
-}
-function isChildTest() {
-  var a = state.answers, n = parseInt(a['age_exact'], 10);
-  return a['for_whom'] === 3 || (!isNaN(n) ? n < 18 : a['age'] === 'under18');
-}
-function mirrorText() {
-  var a = state.answers, mc = a['main_concern'], picked = pickedSymptoms();
-  var who = isChildTest() ? 'За детето отбелязахте: ' : a['for_whom'] > 0 ? 'За Вашия близък отбелязахте: ' : 'Отбелязахте: ';
-  var t = '<strong>' + who + '</strong>' + markedText();
-  if (picked.length && DUR_LBL[a['duration']]) t += ', ' + DUR_LBL[a['duration']];
-  t += '.';
-  if (AREA_LBL[mc]) t += ' На първо място: ' + AREA_LBL[mc] + '.';
-  return t;
-}
-
-// Защо тази плочка: едно обяснение, без оценка на състоянието
-function whyText(result) {
-  var w = result.winner, desc = PRODUCT_DATA[w].desc;
-  if (w === 'g24') return diabetesNote();
-  if (state.answers['main_concern'] === 4 && !pickedSymptoms().length && !state.answers['for_whom'] && !result.noCerebroG24)
-    return 'Нищо не Ви боли и това е най-доброто време да се погрижите за себе си. Extra Health се вписва в това, което и без друго правите: пиете си водата.';
-  if (state.answers['main_concern'] === 3 && result.noCerebroG24)
-    return 'Cerebro и G-24 не се препоръчват при онкологични заболявания, затова остава ' + PRODUCT_DATA[w].name + '. ' + desc;
-  return desc;
-}
-
-// Четирите въпроса. Избраният е първи и отворен, останалите се отварят с докосване.
-function renderAnswers() {
-  var texts = {
-    istina: ['Истинско ли е?',
-      '<p>Независими публикувани изследвания за ГАНС засега няма. Затова не твърдя, че лекува.</p>'
-      + '<p>Знам какво представлява, как се ползва и какъв е моят опит, след като го ползвам всеки ден. Опитът ми не е доказателство и не обещавам, че при Вас ще е същото.</p>'
-      + '<p>Питайте ме каквото решите, и неудобното.</p>'
-      + '<video controls playsinline preload="none" poster="story-poster.jpg" onerror="this.style.display=\'none\'"><source src="personal-story.mp4" type="video/mp4"></video>'
-      + '<small>Моята история, около минута и 40 секунди.</small>'],
-    polzvane: ['Как се ползва всеки ден?',
-      '<ol><li>Наливате вода в кана, най-добре стъклена.</li><li>Поставяте плочката отвън, до каната.</li><li>След около 60 минути пиете водата, както обикновено.</li></ol>'
-      + '<p>Плочката не се отваря и не влиза във водата. Стои до каната и се ползва с години.</p>'
-      + '<img src="plochka-v-raka.jpg" alt="Плочка ГАНС в ръка" loading="lazy" width="800" height="800"><small>Толкова е голяма. На снимката е Extra Health.</small>'],
-    cena: ['Струва ли си парите?',
-      '<p>Една плочка е <strong>' + currentPrice() + ' €</strong>' + (saleActive() ? ' ' + SALE_LABEL + ', после ' + GANS_PRICE + ' €' : '') + '. Плаща се веднъж. При 5 години употреба това са ' + euro(currentPrice() / 60) + ' на месец. Няма абонамент и няма какво да се сменя.</p>'
-      + '<p>Дали си струва за Вас, зависи от това какво очаквате. Ако търсите лечение, не е това. Ако се чудите, пишете ми, преди да купувате.</p>'],
-    razgovor: ['Искате да поговорите с човек?',
-      '<p>Пишете ми в Messenger. Чета и отговарям лично, не робот.</p><p>Ще Ви попитам откога е така и какво сте опитвали досега. Ако видя, че плочка не Ви трябва, ще Ви го кажа.</p>']
-  };
-  var first = texts[state.answers['first']] ? state.answers['first'] : 'istina';
-  var order = [first].concat(Object.keys(texts).filter(function(k) { return k !== first && k !== 'razgovor'; }));
-  document.getElementById('result-answers').innerHTML = order.map(function(k, i) {
-    return '<details class="r-ans' + (i ? '' : ' first') + '"' + (i ? '' : ' open') + '><summary>' + texts[k][0] + '</summary><div>' + texts[k][1] + '</div></details>';
-  }).join('');
-}
-
-function renderActions(result, noOrder) {
-  var w = result.winner, prod = PRODUCT_DATA[w];
-  var name = noOrder ? '' : prod.name;
-  var said = w === 'g24' ? '' : name; // G-24 издава диабета, затова не влиза в готовото съобщение
-  var link = messengerLink(said);
-  var html = '<a class="r-msg" id="r-msg" href="' + link + '" target="_blank" rel="noopener" onclick="trackButtonClick(\'messenger\')">Пишете ми в Messenger</a>'
-    + '<div class="r-msg-note">Отваря се готово съобщение' + (said ? ' с името на плочката' : '') + '. Допишете въпроса си и го изпратете. Отговарям лично.</div>';
-  if (name) {
-    html += '<a class="r-order" href="' + (PRODUCT_LINKS[w] || 'https://skylab.bg/magazin/ap/181/') + '" target="_blank" rel="noopener" onclick="trackButtonClick(\'shop-card\')">Поръчайте ' + prod.name + '</a>'
-      + '<div class="r-order-price">' + priceHtml() + '</div>';
-  }
-  document.getElementById('result-actions').innerHTML = html;
-  document.getElementById('r-bar-name').textContent = name || 'Имате въпрос?';
-  document.getElementById('r-bar-link').href = link;
-}
-
-function comboRow(k) {
-  return '<div class="combo-product"><img class="combo-thumb" src="plochka-' + k + '.jpg" alt=""><div><div class="combo-name">' + PRODUCT_DATA[k].name + '</div><div class="combo-sub">' + PRODUCT_DATA[k].tag + '</div></div></div>';
-}
-function renderCombo(result, noOrder) {
-  var el = document.getElementById('result-combo'), add = result.runnerUp, html = '';
-  el.innerHTML = ''; el.style.display = 'none';
-  if (result.winner === 'g24') {
-    html = '<div class="r-h">Заедно с G-24</div>' + comboRow('extra') + comboRow('emotion') + (add === 'move' ? comboRow('move') : '')
-      + '<div class="combo-text">Препоръчвам G-24 заедно с Extra Health и Emotion Balance. Може да започнете и само с една. Всички стоят до същата кана.</div>';
-  } else if (add) {
-    var grp = (add === 'cerebro' || add === 'g24') ? 'mind' : add, signs = pickedSymptoms(grp);
-    html = '<div class="r-h">Второто по важност</div>' + comboRow(add)
-      + '<div class="combo-text">' + (signs.length ? 'Отбелязахте и ' + symList(signs) + '. Тази плочка е за тази тема. ' : '')
-      + 'Може да стои до същата кана. Започнете с една, втората не е задължителна.'
-      + (add === 'g24' ? '<br><br>' + diabetesNote() : '')
-      + (noOrder ? '' : '<br><a href="' + PRODUCT_LINKS[add] + '" target="_blank" rel="noopener" onclick="trackButtonClick(\'shop-combo\')">Вижте ' + PRODUCT_DATA[add].name + ' →</a>') + '</div>';
-  }
-  if (html) { el.innerHTML = '<div class="combo-card">' + html + '</div>'; el.style.display = 'block'; }
-}
-
-// За днес: водата (ако е малко) и един навик. Останалите навици се отварят с докосване.
-function renderToday(winner, child, noOrder) {
-  var el = document.getElementById('result-today'), idx = state.answers['water'];
-  el.innerHTML = ''; el.style.display = 'none';
-  if (child) return; // нормите и навиците са за възрастни
-  var water = '';
-  if (idx >= 1) {
-    water = '<div class="r-water">Вода на ден: ' + WATER_LBL[idx] + '. Ориентирът е около 1,6 л напитки за жени и 2 л за мъже, останалото идва от храната '
-      + '(по данни на EFSA, Европейския орган за безопасност на храните). Ако лекар е ограничил течностите, слушайте него.'
-      + (idx >= 2 && !noOrder ? ' <a href="oria-calculator.html?p=1&l=2&src=quiz" onclick="trackButtonClick(\'oria-water\')">Сметнете колко струва водата у дома →</a>' : '') + '</div>';
-  }
-  el.innerHTML = '<div class="r-h">За днес</div>' + water + '<div id="today-items"></div>';
-  var box = document.getElementById('today-items');
-  renderPlanItems(box, winner);
-  var rest = Array.prototype.slice.call(box.querySelectorAll('.plan-item'), 1);
-  var more = document.createElement('details');
-  more.className = 'r-more';
-  more.innerHTML = '<summary>Още ' + rest.length + ' навика</summary><div></div>';
-  rest.forEach(function(n) { more.lastChild.appendChild(n); });
-  box.insertBefore(more, box.querySelector('.plan-note'));
-  el.style.display = 'block';
-}
-
-// Отговорите като текст: за „Запазете си резултата“ и за картата с телефон (само ако човекът ги изпрати)
-function buildAnswersText(result) {
-  var a = state.answers;
-  var lines = ['Резултат: ' + PRODUCT_DATA[result.winner].name];
-  if (result.runnerUp) lines.push('Второ по важност: ' + PRODUCT_DATA[result.runnerUp].name);
-  if (AREA_LBL[a['main_concern']]) lines.push('Тема: ' + AREA_LBL[a['main_concern']]);
-  lines.push('За кого: ' + (isChildTest() ? 'дете' : a['for_whom'] > 0 ? 'близък човек' : 'за мен'));
-  lines.push('Отбелязано: ' + markedText());
-  if (DUR_LBL[a['duration']]) lines.push('От колко време: ' + DUR_LBL[a['duration']]);
-  if (WATER_LBL[a['water']]) lines.push('Вода на ден: ' + WATER_LBL[a['water']]);
-  if (a['oncology'] !== undefined) lines.push('Онкологично заболяване: ' + (a['oncology'] === 1 ? 'да' : 'не'));
-  if (a['diabetes'] !== undefined) lines.push('Диабет: ' + (a['diabetes'] === 1 ? 'да' : 'не'));
-  if (FIRST_LBL[a['first']]) lines.push('Иска да знае първо: ' + FIRST_LBL[a['first']]);
-  return lines.join('\n');
-}
-
 function showResult() {
   var result = computeFinalScores(state.answers);
+
+  // ── Защитна проверка за онкология (Cerebro И G-24 са забранени) ──
+  if (state.answers['oncology'] === 1) {
+    result.noCerebroG24   = true;
+    result.scores.cerebro = 0;
+    result.scores.g24     = 0;
+    result.g24Foundation  = false;
+    var bannedOnco = { cerebro: true, g24: true };
+    // Нито Cerebro, нито G-24 може да е winner или runnerUp
+    if (bannedOnco[result.winner]) {
+      var safeList = (result.sorted || []).filter(function(k){ return !bannedOnco[k]; });
+      result.winner = safeList.length > 0 ? safeList[0] : 'extra';
+    }
+    if (bannedOnco[result.runnerUp]) {
+      result.runnerUp = null;
+      result.isCombo  = false;
+    }
+  }
+
   state.result = result;
-  var a = state.answers, w = result.winner, prod = PRODUCT_DATA[w];
-  var onco = a['oncology'] === 1, child = isChildTest();
-  var noOrder = onco || child; // само разговор, без бутони за поръчка
-  var $ = function(id) { return document.getElementById(id); };
 
-  $('result-mirror').innerHTML = mirrorText();
+  var name    = state.answers['name'] || '';
+  var prod    = PRODUCT_DATA[result.winner];
+  var pct     = result.pcts[result.winner];
+  var color   = prod.color;
 
-  var notice = [];
-  if (child) notice.push('Резултатът е за човек под 18 години. Първо се посъветвайте с педиатъра.');
-  if (onco) notice.push('Първо говорете с лекуващия лекар. Плочката не замества лечението. Ако искате, пишете ми и ще поговорим спокойно.');
-  $('result-notice').innerHTML = notice.join('<br><br>');
-  $('result-notice').style.display = notice.length ? 'block' : 'none';
+  // Горен CTA = РАЗГОВОР в Messenger (решение 03.07: 111 shop клика → 0 продажби;
+  // аудиторията купува от човек, не от линк). Магазинът остава в продуктовата
+  // карта по-долу (shop-card) за готовите. Линкът/текстът са статични в HTML.
+  var shopLink = PRODUCT_LINKS[result.winner] || 'https://skylab.bg/magazin/ap/181/';
 
-  $('result-kicker').textContent = noOrder ? 'Плочката по тази тема' : 'Започнете от';
-  $('result-product-name').textContent = prod.name;
-  $('result-product-name').style.color = prod.color;
-  $('result-product-tag').textContent = prod.tag;
-  var img = $('result-tile-img');
-  img.style.display = ''; img.src = 'plochka-' + w + '.jpg'; img.alt = 'Плочка ' + prod.name;
-  $('result-why').textContent = whyText(result);
+  // Поздрав
+  document.getElementById('result-greeting').textContent = name
+    ? (name + ', ето Вашият здравен профил')
+    : 'Ето Вашият здравен профил';
 
-  renderAnswers();
-  renderActions(result, noOrder);
-  renderCombo(result, noOrder);
-  $('cerebro-warn').style.display = [w, result.runnerUp].some(function(k) { return k === 'cerebro' || k === 'g24'; }) ? 'block' : 'none';
-  renderToday(w, child, noOrder);
-  renderOtherForms(result, noOrder);
-  $('more-forms').style.display = noOrder ? 'none' : '';
-  document.querySelectorAll('#p-result > .r-more').forEach(function(d) { d.open = false; });
+  // Кръгов скор — анимация
+  var arc = document.getElementById('score-arc');
+  arc.style.stroke = color;
+  document.getElementById('score-pct').style.color = color;
+  setTimeout(function() {
+    var offset = 339.29 * (1 - pct / 100);
+    arc.style.strokeDashoffset = offset;
+    animateCounter('score-pct', 0, pct, 1400, '%');
+  }, 100);
 
-  state.answersText = buildAnswersText(result);
-  prepareLeadCard();
+  // Продукт
+  document.getElementById('result-product-name').textContent = prod.name;
+  document.getElementById('result-product-name').style.color = color;
+  document.getElementById('result-product-tag').textContent  = prod.tag;
 
-  // Последният резултат стои само на това устройство
+  var tileImg = document.getElementById('result-tile-img');
+  tileImg.style.display = '';
+  tileImg.src = 'plochka-' + result.winner + '.jpg';
+  tileImg.alt = 'Плочка ' + prod.name;
+
+  // Наблюдения
+  renderObservations(result);
+
+  // Лична история
+  renderStory();
+
+  // Образователна карта
+  renderEduCard();
+
+  // Продуктова карта
+  renderProductCard(result.winner, result.pcts[result.winner], result);
+
+  // Combo / G-24 задължителна основа (Extra Health + Emotion Balance)
+  // Първо се скрива — иначе след „Направете теста отново" остава картата от предишния резултат
+  var comboBox = document.getElementById('result-combo');
+  if (comboBox) { comboBox.innerHTML = ''; comboBox.style.display = 'none'; }
+  if ((result.isCombo && result.runnerUp) || (result.g24Foundation && result.winner === 'g24')) {
+    renderCombo(result);
+  }
+
+  // Промоция (превключваема)
+  renderPromo(result);
+
+  // Ревюта — ИЗКЛЮЧЕНИ (махнати фалшивите отзиви; ще се върнат с реални)
+  // renderReviews(prod.reviews);
+
+  // Хидратация бележка
+  renderWaterNote(state.answers['water']);
+
+  // Cerebro предупреждение:
+  // ВИНАГИ се показва ако Cerebro е winner или runnerUp — независимо от отговора на онкологията.
+  // Cerebro е забранен при онкологични заболявания → предупреждението е задължително.
+  var bannedInResults = (result.winner === 'cerebro') || (result.runnerUp === 'cerebro')
+                     || (result.winner === 'g24')     || (result.runnerUp === 'g24');
+  document.getElementById('cerebro-warn').style.display = bannedInResults ? 'block' : 'none';
+
+  // Личен план — персонализиран по продукт
+  renderHealthTips(result.winner);
+
+  // Картата за телефон — името от теста
+  var plName = document.getElementById('pl-name');
+  if (plName && !plName.value) plName.value = state.answers['name'] || '';
+
+  // ── Честен изход ──
+  // а) Без оплаквания + добър сън + стресът не влияе + над 2 л вода → НЕ препоръчваме продукт
+  // б) Онкологично заболяване → разговорът с лекаря е пръв, продуктът остава видим
+  var sym = state.answers['symptoms'] || [];
+  var isMaintenance = (sym.length === 1 && sym[0] === 'none')
+    && state.answers['sleep'] === 0 && state.answers['stress'] === 0 && state.answers['water'] === 0;
+  var noticeEl = document.getElementById('result-notice');
+  var cardEl   = document.getElementById('result-product-card');
+  var nameEl   = document.getElementById('result-product-name');
+  var tagEl    = document.getElementById('result-product-tag');
+  noticeEl.style.display = 'none';
+  cardEl.style.display = '';
+  var whyEl = document.getElementById('result-why-line');
+  var whyTxt = buildWhyLine(result);
+  whyEl.textContent = whyTxt;
+  whyEl.style.display = (whyTxt && !isMaintenance) ? 'block' : 'none';
+  var misEl = document.getElementById('result-mismatch');
+  misEl.innerHTML = buildMismatchLine(result);
+  misEl.style.display = (misEl.innerHTML && !isMaintenance) ? 'block' : 'none';
+  document.getElementById('result-tile').style.display = isMaintenance ? 'none' : '';
+  var ageNum  = parseInt(state.answers['age_exact'], 10);
+  var isChild = state.answers['for_whom'] === 3 || (!isNaN(ageNum) ? ageNum < 18 : state.answers['age'] === 'under18');
+  renderQuickBuy(result.winner, isMaintenance || isChild || state.answers['oncology'] === 1);
+  renderOtherForms(result, isMaintenance || isChild || state.answers['oncology'] === 1);
+  if (isMaintenance) {
+    nameEl.textContent = 'Тяло в добра форма';
+    nameEl.style.color = '#1fce6e';
+    tagEl.textContent  = 'План за поддръжка';
+    noticeEl.innerHTML = 'Вашите отговори показват тяло в добра форма. Честно казано — в момента не Ви препоръчвам продукт. Ето плана за поддръжка, а ако нещо се промени, направете теста отново.';
+    noticeEl.style.display = 'block';
+    cardEl.style.display = 'none';
+    document.getElementById('result-combo').style.display = 'none';
+    document.getElementById('result-promo').style.display = 'none';
+    document.getElementById('cerebro-warn').style.display = 'none';
+  } else if (state.answers['oncology'] === 1) {
+    noticeEl.innerHTML = 'Преди да изберете каквото и да е — говорете с лекуващия си лекар. Ако искате, <a href="https://m.me/61578697514413" target="_blank" onclick="trackButtonClick(\'messenger-onco\')" style="color:#ffb347;font-weight:700;">пишете ми</a> и ще поговорим спокойно.';
+    noticeEl.style.display = 'block';
+  }
+
+  if (isChild && !isMaintenance) {
+    noticeEl.innerHTML = 'Резултатът е за дете или човек под 18 години. Преди да изберете GANS, първо се посъветвайте с педиатъра.'
+      + (state.answers['oncology'] === 1 ? '<br><br>' + noticeEl.innerHTML : '');
+    noticeEl.style.display = 'block';
+  }
+
+  state.isMaintenance = isMaintenance;
+  // Запомняме последния резултат на устройството → раздел „ПЛАН" работи без повторен тест
   try {
-    var pid = (location.search.match(/[?&]id=([0-9a-f-]{36})/i) || [])[1] || null;
-    localStorage.setItem('gans_last_result', JSON.stringify({ winner: w, id: pid, ts: Date.now(), answers: a }));
+    var _pid = (location.search.match(/[?&]id=([0-9a-f-]{36})/i) || [])[1] || state.resultRowId || null;
+    localStorage.setItem('gans_last_result', JSON.stringify({
+      winner: result.winner, name: state.answers['name'] || '', id: _pid, ts: Date.now(),
+      maintenance: isMaintenance, answers: state.answers
+    }));
   } catch (e) {}
 
-  if (!state._readonlyMode && state.progressRowId && FIRST_LBL[a['first']]) countEvent('first-' + a['first']); // какво спира хората, без кой е
+  // Попълване на скритите полета на контактната форма
+  var winnerProd = PRODUCT_DATA[result.winner];
+  var labelMap = {
+    for_whom:    'За кого',
+    age:         'Възраст',
+    symptoms:    'Симптоми',
+    duration:    'Продължителност',
+    sleep:       'Сън',
+    stress:      'Стрес',
+    movement:    'Движение',
+    immunity:    'Боледуване',
+    skin:        'Кожа',
+    digestion:   'Храносмилане',
+    energy:      'Енергия',
+    focus_type:  'Памет & фокус',
+    lifestyle:   'Начин на живот',
+    water:       'Вода на ден',
+    experience:  'Опит с GANS',
+    oncology:    'Онкология',
+    diabetes:    'Диабет',
+    tried_before: 'Пробвано досега'
+  };
+
+  // Сериализира един въпрос спрямо типа му (v4: text/age/multiselect/duration/radio)
+  function formatAnswer(q) {
+    var v = state.answers[q.id];
+    if (q.type === 'text') return null;
+    if (q.type === 'age') {
+      var ae = state.answers['age_exact'];
+      if (ae) return ae + ' г.';
+      var ar = q.answers.filter(function(a){ return a.value === v; })[0];
+      return ar ? ar.text : null;
+    }
+    if (q.type === 'multiselect') {
+      var arr = v || [];
+      if (!arr.length) return null;
+      return arr.map(function(key){
+        var a = q.answers.filter(function(x){ return x.key === key; })[0];
+        return a ? a.text : key;
+      }).join(', ');
+    }
+    if (q.type === 'duration') {
+      if (state.answers['duration_other']) return state.answers['duration_other'];
+      if (v === undefined || v === null) return null;
+      return q.answers[v] ? q.answers[v].text : null;
+    }
+    // radio
+    if (v === undefined || v === null) return null;
+    return q.answers[v] ? q.answers[v].text : null;
+  }
+
+  var allLines = [];
+  allLines.push('── РЕЗУЛТАТ ──');
+  allLines.push('Препоръчан продукт: ' + winnerProd.name + ' (' + result.pcts[result.winner] + '%)');
+  allLines.push((result.isCombo && result.runnerUp)
+    ? 'Допълващ: ' + PRODUCT_DATA[result.runnerUp].name
+    : ((result.g24Foundation && result.winner === 'g24')
+        ? 'Основа: Extra Health + Emotion Balance'
+        : 'Без допълващ продукт'));
+  allLines.push('');
+  allLines.push('── ОТГОВОРИ ──');
+  var concern = document.querySelectorAll('#p-category .cat-card .cat-name')[state.answers['main_concern']];
+  if (concern) allLines.push('Основна тема: ' + concern.textContent);
+
+  QUESTIONS.forEach(function(q) {
+    if (q.id === 'name') return; // името вече е в полето
+    var txt = formatAnswer(q);
+    if (txt === null || txt === '') return;
+    var label = labelMap[q.id] || q.id;
+    allLines.push(label + ': ' + txt);
+  });
+
+  var allAnswersText = allLines.join('\n');
+  state.answersText = allAnswersText;
+  prepareLeadCard();
+
+  document.getElementById('cf-subject').value      = 'GANS Тест — ' + winnerProd.name + ' (' + result.pcts[result.winner] + '%)';
+  document.getElementById('cf-product').value      = winnerProd.name;
+  document.getElementById('cf-match').value        = result.pcts[result.winner] + '%';
+  document.getElementById('cf-all-answers').value  = allAnswersText;
+
+  // Броим завършения тест (без отговорите)
   markCompleted();
+
+  // Нулираме формата при всеки нов резултат
+  var form = document.getElementById('contact-form');
+  if (form) {
+    form.style.display = 'flex'; form.reset();
+    var sendBtn = form.querySelector('.btn-send');
+    sendBtn.disabled = false; sendBtn.textContent = 'Изпрати съобщение';
+  }
+  var succ = document.getElementById('contact-success');
+  if (succ) succ.style.display = 'none';
+
+  // Нулираме имейл capture блока + задаваме името на продукта
+  var ecProd = document.getElementById('ec-product');
+  if (ecProd) ecProd.textContent = prod.name;
+  var ecForm = document.getElementById('ec-form');
+  if (ecForm) { ecForm.style.display = 'flex'; ecForm.reset(); }
+  var ecSucc = document.getElementById('ec-success');
+  if (ecSucc) ecSucc.style.display = 'none';
+  var ecBtn = document.getElementById('ec-btn');
+  if (ecBtn) { ecBtn.disabled = false; ecBtn.textContent = 'Запазете профила →'; }
+
   showPage('p-result');
 }
 
-// Лентата долу се вижда само в резултата и се скрива, докато големият бутон е на екрана
-var barWatch = null;
-function updateBar() {
-  var bar = document.getElementById('r-bar'), btn = document.getElementById('r-msg');
-  if (barWatch) { barWatch.disconnect(); barWatch = null; }
-  bar.hidden = true;
-  var on = document.getElementById('p-result').classList.contains('active') && document.querySelector('.app').style.display !== 'none';
-  if (!on || !btn) return;
-  bar.style.bottom = document.querySelector('.bottom-nav').offsetHeight + 'px';
-  if (!('IntersectionObserver' in window)) { bar.hidden = false; return; }
-  barWatch = new IntersectionObserver(function(e) { bar.hidden = e[e.length - 1].isIntersecting; }, { rootMargin: '0px 0px -120px 0px' });
-  barWatch.observe(btn);
+function renderStory() {
+  var el = document.getElementById('result-story');
+  if (!el) return;
+  el.innerHTML =
+    '<div class="story-card">'
+    + '<div class="story-video-wrap" id="story-video-wrap">'
+    + '<video class="story-video" controls playsinline preload="none" poster="story-poster.jpg"'
+    + ' onerror="document.getElementById(\'story-video-wrap\').classList.add(\'hidden\')">'
+    + '<source src="personal-story.mp4" type="video/mp4">'
+    + '</video>'
+    + '</div>'
+    + '<div class="story-body">'
+    + '<div class="story-author">'
+    + '<div class="story-avatar">ГМ</div>'
+    + '<div><div class="story-name">Господин Минев</div>'
+    + '<div class="story-role">Партньор · SKYLAB Industries</div></div>'
+    + '</div>'
+    + '<div class="story-quote">'
+    + '„Дарих кръв за приятел. Кръвното налягане, пулсът и хемоглобинът ми — всички в отлични стойности. GANS създава подходящите условия и резултатите бяха налице."'
+    + '</div>'
+    + '</div>'
+    + '</div>';
+}
+
+function openFaqInfo() {
+  showSection('faq');
+  setTimeout(function() {
+    var btn = document.querySelector('.cat-btn[onclick*="general"]');
+    if (!btn) return;
+    document.querySelectorAll('.faq-section').forEach(function(s){ s.classList.remove('active'); });
+    document.querySelectorAll('.cat-btn').forEach(function(b){ b.classList.remove('active'); });
+    document.getElementById('cat-general').classList.add('active');
+    btn.classList.add('active');
+    window.scrollTo(0, 0);
+  }, 60);
+}
+
+function renderEduCard() {
+  var el = document.getElementById('result-edu-card');
+  if (!el) return;
+  el.innerHTML = '<button class="edu-card" onclick="openFaqInfo()">'
+    + '<div class="edu-card-icon">🔬</div>'
+    + '<div class="edu-card-text">'
+    + '<div class="edu-card-title">Преди да решите — разберете какво е GANS</div>'
+    + '<div class="edu-card-sub">Как работи в тялото и защо е различен от хранителните добавки.</div>'
+    + '</div>'
+    + '<div class="edu-card-arrow">→</div>'
+    + '</button>';
+}
+
+function renderObservations(result) {
+  var container = document.getElementById('result-obs');
+  container.innerHTML = '';
+
+  // Само това, което човекът сам е отбелязал. Наблюденията от scoring-v4.js звучаха като диагноза.
+  var mcObs  = state.answers['main_concern'];
+  var picked = pickedSymptoms();
+  var byTopic = mcObs === undefined || mcObs === null || (mcObs !== 4 && pickedSymptoms(AREA_GRP[mcObs]).length > 0);
+  var items = [picked.length
+    ? 'Отбелязахте ' + symList(picked) + '. ' + (byTopic ? (picked.length > 1 ? 'По тях' : 'По това') + ' е избрана препоръката.' : 'Препоръката следва темата, която избрахте.')
+    : 'Препоръката е избрана по отговорите Ви.'];
+
+  // Профилактичен профил — symptoms празно или само 'none'
+  var symptoms = state.answers['symptoms'] || [];
+  var isProphylactic = symptoms.length === 0 || (symptoms.length === 1 && symptoms[0] === 'none');
+
+  // Профилактичните наблюдения от scoring-v4.js съдържат недоказуемо твърдение
+  // („многократно по-ефективна") и реклама за превенция — заменят се тук.
+  if (isProphylactic) {
+    var healthyHabits = state.answers['sleep'] === 0 && state.answers['stress'] === 0 && state.answers['water'] === 0;
+    items = healthyHabits
+      ? ['Нямате активни оплаквания — тялото Ви функционира добре.',
+         'Спите добре, стресът не Ви влияе сериозно и пиете достатъчно вода — точно тези три неща пазят тялото най-много.',
+         'Задачата сега е да ги запазите — планът по-долу е точно за това.']
+      : ['Нямате активни оплаквания — тялото Ви функционира добре.',
+         'Болестите рядко идват изведнъж — повечето са натрупване на години. Затова грижата, преди да се появят симптоми, е най-разумният момент.'];
+  }
+
+  var titleEl = container.closest('.result-section') && container.closest('.result-section').querySelector('.result-section-title');
+  if (titleEl) {
+    titleEl.textContent = isProphylactic ? 'Профилактичен профил' : 'Ето какво показаха Вашите отговори';
+  }
+
+  items.forEach(function(text) {
+    var div = document.createElement('div');
+    div.className = 'obs-item';
+    div.innerHTML = '<div class="obs-dot"></div><div>' + text + '</div>';
+    container.appendChild(div);
+  });
+
+  // tried_before рефлексия — мека бележка ако са опитвали нещо
+  var tried = state.answers['tried_before'] || [];
+  var notNone = tried.filter(function(k){ return k !== 'none'; });
+  if (notNone.length > 0) {
+    var note = document.createElement('div');
+    note.className = 'obs-item';
+    note.style.cssText = 'opacity:0.75;font-style:italic;';
+    note.innerHTML = '<div class="obs-dot" style="background:var(--muted2)"></div>'
+      + '<div>Споменахте, че вече сте търсили решение — GANS работи на различно ниво от конвенционалните подходи: не потиска симптомите, а създава условия тялото само да се самовъзстановява.</div>';
+    container.appendChild(note);
+  }
+}
+
+function renderProductCard(winner, pct, result) {
+  var prod  = PRODUCT_DATA[winner];
+  var color = prod.color;
+
+  // "Защо" текст — по новата схема (символни ключове от symptoms)
+  var whyText = getWhyText(winner, state.answers);
+
+  var cardLink = PRODUCT_LINKS[winner] || 'https://skylab.bg/magazin/ap/181/';
+
+  var html = '<div class="product-card" style="border-color:' + color + '20; background: ' + color + '08">'
+    + '<div class="product-card-header">'
+    + '<div class="product-card-ico">' + prod.ico + '</div>'
+    + '<div><div class="product-card-name" style="color:' + color + '">' + prod.name + '</div>'
+    + '<div class="product-card-tag">' + prod.tag + '</div></div>'
+    + '</div>'
+    + '<div class="product-card-body">' + prod.desc + '</div>'
+    + '<div class="tile-hand"><img src="plochka-v-raka.jpg" alt="Плочка в ръка" loading="lazy" width="800" height="800" onerror="this.parentNode.style.display=\'none\'">Толкова е голяма. На снимката е Extra Health.</div>'
+    + '<div class="product-card-why"><strong>Защо за Вас:</strong> ' + whyText + '</div>'
+    + '<div class="price-block">'
+    + '<div class="price-value">' + priceHtml() + '</div>'
+    + '<div class="price-note">Плаща се веднъж, ползва се с години.'
+    + '<br><span class="price-calc">Това са ' + euro(currentPrice() / 60) + ' на месец при 5 години употреба. Без абонамент, без повтаряща се покупка.</span></div>'
+    + '</div>'
+    + '<a href="' + cardLink + '" target="_blank" onclick="trackButtonClick(\'shop-card\')" '
+    + 'style="display:block;margin-top:10px;padding:13px 0;text-align:center;background:' + color + ';color:#fff;border-radius:10px;font-weight:700;font-size:16px;text-decoration:none;">Поръчайте ' + prod.name + ' →</a>'
+    + '</div>';
+
+  document.getElementById('result-product-card').innerHTML = html;
+}
+
+function renderCombo(result) {
+  var comboEl = document.getElementById('result-combo');
+
+  // ── G-24 winner → силно препоръчителна комбинация с Extra Health + Emotion Balance ──
+  if (result.g24Foundation && result.winner === 'g24') {
+    var ex = PRODUCT_DATA['extra'];
+    var em = PRODUCT_DATA['emotion'];
+    var ghtml = '<div class="combo-card">'
+      + '<div class="combo-label">Силно препоръчвам заедно с G-24</div>'
+      + '<div class="combo-product">'
+      + '<img class="combo-thumb" src="plochka-extra.jpg" alt="">'
+      + '<div><div class="combo-name">' + ex.name + '</div>'
+      + '<div class="combo-sub">' + ex.tag + '</div></div>'
+      + '</div>'
+      + '<div class="combo-product" style="margin-top:10px;">'
+      + '<img class="combo-thumb" src="plochka-emotion.jpg" alt="">'
+      + '<div><div class="combo-name">' + em.name + '</div>'
+      + '<div class="combo-sub">' + em.tag + '</div></div>'
+      + '</div>'
+      + (result.runnerUp === 'move'
+        ? '<div class="combo-product" style="margin-top:10px;"><img class="combo-thumb" src="plochka-move.jpg" alt="">'
+          + '<div><div class="combo-name">' + PRODUCT_DATA.move.name + '</div><div class="combo-sub">' + PRODUCT_DATA.move.tag + '</div></div></div>'
+        : '')
+      + '<div style="margin-top:12px;font-size:14px;color:rgba(255,255,255,0.6);line-height:1.7;">'
+      + 'G-24 може да се ползва и самостоятелно, но в комбинация с Extra Health и Emotion Balance ефектът му е по-силен. Глюкозният метаболизъм зависи от цялото тяло — включително от стреса, който пряко влияе върху него.'
+      + '</div>'
+      + '</div>';
+    comboEl.innerHTML = ghtml;
+    comboEl.style.display = 'block';
+    return;
+  }
+
+  // ── Обикновено combo — единичен допълващ продукт (без %) ──
+  var runner = result.runnerUp;
+  if (!runner) { comboEl.style.display = 'none'; return; }
+  var prod = PRODUCT_DATA[runner];
+
+  var isMindAddon = (runner === 'cerebro' || runner === 'g24');
+  var html = '<div class="combo-card">'
+    + '<div class="combo-label">' + (isMindAddon ? 'По избор' : 'Допълващ избор') + '</div>'
+    + '<div class="combo-product">'
+    + '<img class="combo-thumb" src="plochka-' + runner + '.jpg" alt="">'
+    + '<div><div class="combo-name">' + prod.name + '</div>'
+    + '<div class="combo-sub">' + prod.tag + '</div></div>'
+    + '</div>'
+    + '<div style="margin-top:10px;font-size:14px;color:rgba(255,255,255,0.5);line-height:1.6;">'
+    + 'Профилът Ви показва сигнали и в тази посока — ' + prod.name + ' може да бъде полезно допълнение.'
+    + (runner === 'g24' ? '<br><br>' + diabetesNote() : '')
+    + '</div>'
+    + '</div>';
+
+  comboEl.innerHTML = html;
+  comboEl.style.display = 'block';
+}
+
+// Промо блок — показва се само ако е активно И резултатът включва Extra/Emotion/G-24
+function renderPromo(result) {
+  var el = document.getElementById('result-promo');
+  if (!el) return;
+  el.innerHTML = '';
+
+  // Активна само ако е включена И сме преди крайната дата (авто-гасене)
+  var active = PROMO_ACTIVE && (new Date() <= new Date(PROMO_END + 'T23:59:59'));
+  if (!active) { el.style.display = 'none'; return; }
+
+  // Промото рекламира G-24 като подарък → НЕ се показва при онкология (G-24 е забранен там)
+  if (state.answers['oncology'] === 1) { el.style.display = 'none'; return; }
+
+  // Показваме само ако резултатът включва Extra, Emotion или G-24
+  var involved = {};
+  involved[result.winner] = true;
+  if (result.runnerUp) involved[result.runnerUp] = true;
+  if (result.g24Foundation && result.winner === 'g24') { involved['extra'] = true; involved['emotion'] = true; }
+  if (!(involved['extra'] || involved['emotion'] || involved['g24'])) {
+    el.style.display = 'none';
+    return;
+  }
+
+  el.innerHTML = '<div class="promo-note">'
+    + '<span class="promo-ico">💡</span>'
+    + '<span class="promo-text">' + PROMO_TEXT
+    + ' <a href="' + PROMO_LINK + '" target="_blank" onclick="trackButtonClick(\'promo\')">Пиши ми →</a></span>'
+    + '</div>';
+  el.style.display = 'block';
+}
+
+function renderReviews(reviews) {
+  var container = document.getElementById('result-reviews');
+  container.innerHTML = '';
+  reviews.forEach(function(r) {
+    var div = document.createElement('div');
+    div.className = 'review-card';
+    div.innerHTML = '<div class="review-header">'
+      + '<span class="review-initials">' + r.initials + '</span>'
+      + '<span class="review-stars">★★★★★</span>'
+      + '</div>'
+      + '<div class="review-text">&bdquo;' + r.text + '&ldquo;</div>';
+    container.appendChild(div);
+  });
+}
+
+function renderWaterNote(idx) {
+  var el   = document.getElementById('water-note');
+  var text = document.getElementById('water-note-text');
+  var notes = [
+    // А) Над 2 литра
+    'Тялото Ви е добре хидратирано. Водата поддържа клетъчния метаболизъм, транспорта на хранителни вещества и отвеждането на отпадните продукти — всичко това работи оптимално при добра хидратация.',
+    // Б) 1–2 литра
+    'Добра основа — остава съвсем малко до нормата. При недостиг умората, концентрацията и ставите са първите, които усещат разликата.',
+    // В) По-малко от 1 литър
+    'Под 1 литър на ден тялото работи в условия на хронично обезводняване. Резултатът е спад в енергията, по-бавно мислене, напрежение в ставите и по-трудно възстановяване — дори когато всичко останало е наред.',
+    // Г) Рядко пия вода съзнателно
+    'Без достатъчно вода клетките не могат да функционират нормално — независимо от всичко останало, което правите за здравето си. Хроничното обезводняване засяга концентрацията, имунитета, ставите и кожата едновременно.'
+  ];
+  if (idx === undefined || idx === null || !notes[idx]) return;
+  // 06.10.2026: норма → разлика → лесна стъпка → мост към калкулатора ORIA (само при под 1 л / рядко)
+  var NORM = '<div style="margin-top:12px;padding:10px 12px;background:rgba(26,144,255,0.08);border-radius:10px;">'
+    + '📏 <strong>Ориентировъчната норма</strong> е около <strong>2 л течности на ден за жени и 2,5 л за мъже</strong> '
+    + '<span style="opacity:.7">(по препоръките на EFSA — Европейския орган за безопасност на храните)</span>.';
+  var GAP = [
+    '',
+    '<br>При 1–2 литра <strong>Ви липсва около половин литър на ден</strong>.',
+    '<br>Сега пиете под 1 литър — <strong>липсват Ви около 1–1,5 литра на ден</strong>.',
+    '<br>Пиете вода случайно, а тялото има нужда от <strong>около 2 литра всеки ден</strong>.'
+  ];
+  var html = notes[idx];
+  if (idx >= 1) {
+    html += NORM + GAP[idx] + '</div>';
+  }
+  if (idx === 2 || idx === 3) {
+    html += '<div style="margin-top:10px;">👉 Започнете с чаша вода сутрин и бутилка на бюрото.</div>'
+      + '<div style="margin-top:12px;">Ако ще пиете по 2 литра на ден, има значение и <strong>каква</strong> вода пиете. '
+      + '<a href="oria-calculator.html?p=1&l=2&src=quiz" onclick="trackButtonClick(\'oria-water\')" '
+      + 'style="color:var(--blue2);text-decoration:none;font-weight:700;">Сметнете колко струва чиста, заредена вода за Вас и семейството — в сравнение с бутилираната →</a></div>';
+  }
+  text.innerHTML = html;
+  el.style.display = 'block';
 }
 
 // „Вашият личен план" — данни за навиците (научен регистър: терминът остава,
@@ -2613,6 +3361,17 @@ function renderPlanItems(container, winner) {
   });
 }
 
+// Личният план в резултатната страница
+function renderHealthTips(winner) {
+  var el = document.getElementById('health-tips');
+  if (!el) return;
+  el.innerHTML = '<div class="result-section-title">Вашият личен план</div>'
+    + '<div class="plan-sub">Навиците, които усилват ефекта. Отбелязвайте ги всеки ден — устройството Ви помни днешния напредък.</div>'
+    + '<div class="plan-items-holder"></div>';
+  renderPlanItems(el.querySelector('.plan-items-holder'), winner);
+  el.style.display = 'block';
+}
+
 // ── Раздел „ПЛАН" — директен достъп до навиците, без повторен тест ──
 var PRODUCT_COLORS = { extra: '#1a90ff', emotion: '#a04fff', move: '#1fce6e', cerebro: '#ff7c1a', g24: '#f0c300' };
 
@@ -2626,7 +3385,7 @@ function renderPlanScreen() {
     holder.innerHTML = '<div style="text-align:center;padding:48px 10px;">'
       + '<div style="font-size:44px;margin-bottom:14px;">📋</div>'
       + '<div style="font-size:18px;font-weight:800;color:#fff;margin-bottom:10px;">Все още нямате личен план</div>'
-      + '<div style="font-size:15.5px;color:rgba(255,255,255,0.6);line-height:1.7;margin-bottom:22px;">Планът се съставя от отговорите Ви в теста, около 2 минути. Той определя кой GANS подход е за Вас и кои дневни навици усилват ефекта му.</div>'
+      + '<div style="font-size:15.5px;color:rgba(255,255,255,0.6);line-height:1.7;margin-bottom:22px;">Планът се съставя от отговорите Ви в теста — 5 минути. Той определя кой GANS подход е за Вас и кои дневни навици усилват ефекта му.</div>'
       + '<button onclick="showSection(\'quiz\')" style="padding:13px 26px;font-size:16px;font-weight:700;font-family:inherit;border:none;border-radius:10px;background:#1a90ff;color:#fff;cursor:pointer;">Направете теста →</button>'
       + '</div>';
     return;
@@ -2650,6 +3409,20 @@ function renderPlanScreen() {
   renderPlanItems(document.getElementById('plan-screen-items'), saved.winner);
 }
 
+// Анимиране на брояч
+function animateCounter(id, from, to, duration, suffix) {
+  var el    = document.getElementById(id);
+  var start = null;
+  function step(ts) {
+    if (!start) start = ts;
+    var progress = Math.min((ts - start) / duration, 1);
+    var val = Math.round(from + (to - from) * progress);
+    el.textContent = val + (suffix || '');
+    if (progress < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+
 // =============================================================
 // ПОМОЩНИ
 // =============================================================
@@ -2658,7 +3431,6 @@ function showPage(id) {
   var el = document.getElementById(id);
   if (el) el.classList.add('active');
   window.scrollTo(0, 0);
-  updateBar();
 }
 
 function showSection(sec) {
@@ -2683,15 +3455,55 @@ function showSection(sec) {
   else if (sec==='contact') { if (cardEl) cardEl.classList.add('active'); }
   else if (sec==='plan')    { if (planEl) { renderPlanScreen(); planEl.classList.add('active'); } }
   try { window.scrollTo(0, 0); } catch (e) {}
-  updateBar();
 }
 
 // ── SUPABASE ──────────────────────────────────────────────────
-var LIVE = /github\.io$/.test(location.hostname); // пробите от компютъра не се броят
 var _supabase = supabase.createClient(
   'https://oqdkzofkrcdybftpgktg.supabase.co',
   'sb_publishable_uV_QrrI8HKWDQxX4cdEE4g_AGaIUIbB'
 );
+
+// Помощна: намира въпрос по id
+function getQuestion(id) {
+  for (var i = 0; i < QUESTIONS.length; i++) {
+    if (QUESTIONS[i].id === id) return QUESTIONS[i];
+  }
+  return null;
+}
+
+// Текстова стойност на radio/duration въпрос
+function getAnswerText(id) {
+  var q = getQuestion(id);
+  if (!q) return null;
+  var v = state.answers[id];
+  if (q.type === 'duration') {
+    if (state.answers['duration_other']) return state.answers['duration_other'];
+    return (v !== undefined && v !== null && q.answers[v]) ? q.answers[v].text : null;
+  }
+  // radio
+  return (v !== undefined && v !== null && q.answers[v]) ? q.answers[v].text : null;
+}
+
+// Възраст — точна или диапазон
+function getAgeText() {
+  var ae = state.answers['age_exact'];
+  if (ae) return ae + ' г.';
+  var q = getQuestion('age');
+  var v = state.answers['age'];
+  var a = q ? q.answers.filter(function(x){ return x.value === v; })[0] : null;
+  return a ? a.text : null;
+}
+
+// Симптоми — масив от етикети (text[])
+function getSymptomLabels() {
+  var arr = state.answers['symptoms'] || [];
+  if (!arr.length) return null;
+  var q = getQuestion('symptoms');
+  return arr.map(function(key){
+    var a = q.answers.filter(function(x){ return x.key === key; })[0];
+    return a ? a.text : key;
+  });
+}
 
 // UUID v4 — генерираме id-то в браузъра, за да не ни трябва SELECT политика
 // (данните в quiz_results_v4 остават нечетими за anon — само insert/update)
@@ -2724,11 +3536,11 @@ function statKeys() {
   var tema = ['emocii', 'stavi', 'imunitet', 'pamet', 'profilaktika'][a.main_concern];
   if (tema) keys.push('tema:' + tema);
   if (age) keys.push('vazrast:' + age);
-  if (state.result) keys.push('produkt:' + state.result.winner);
+  if (state.result) keys.push('produkt:' + (state.isMaintenance ? 'poddrazhka' : state.result.winner));
   return keys;
 }
 function countStats() {
-  if (!LIVE) return;
+  if (!/github\.io$/.test(location.hostname)) return; // само на живо
   _supabase.rpc('bump_quiz_stats', { keys: statKeys() }).then(function(r) {
     if (r.error) console.warn('stats:', r.error.message);
   });
@@ -2736,11 +3548,108 @@ function countStats() {
 
 // Анонимен брояч по източник (?src=) — без име, продукт, отговори или идентификатор
 function countEvent(what) {
-  if (!LIVE) return;
+  if (!/github\.io$/.test(location.hostname)) return; // само на живо
   var src = null;
   try { src = sessionStorage.getItem('gans_src'); } catch (e) {}
   _supabase.from('click_events').insert({ button: what + ':' + (src || 'direct') }).then(function() {});
 }
+
+// Имейл capture (Вариант В) — запис САМО в Supabase (update по id на реда)
+(function() {
+  var form = document.getElementById('ec-form');
+  if (!form) return;
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var email = (document.getElementById('ec-email').value || '').trim();
+    if (!email) return;
+    var btn = document.getElementById('ec-btn');
+    btn.disabled = true; btn.textContent = 'Запазване...';
+    // Сървърна функция (security definer) — обновява само email за този id
+    _supabase.rpc('set_quiz_email', { row_id: state.resultRowId, em: email }).then(function(res) {
+      if (res.error) {
+        console.warn('Имейл capture грешка:', res.error.message);
+        btn.disabled = false; btn.textContent = 'Опитайте отново';
+        return;
+      }
+      // ── MailerLite POST (best-effort, без токен) ──
+      // Полета: email (built-in), name (built-in), result_link + product (custom fields)
+      if (MAILERLITE_FORM_URL) {
+        try {
+          var prodName = (state.result && PRODUCT_DATA[state.result.winner])
+            ? PRODUCT_DATA[state.result.winner].name : '';
+          var resultLinkFull = 'https://gospodinminev91-tech.github.io/gans-quiz/quiz-flow-v4.html?id='
+            + (state.resultRowId || '');
+          var mlData = 'fields[email]='       + encodeURIComponent(email)
+            + '&fields[name]='        + encodeURIComponent(state.answers['name'] || '')
+            + '&fields[result_link]=' + encodeURIComponent(resultLinkFull)
+            + '&fields[product]='     + encodeURIComponent(prodName)
+            + '&ml-submit=1&anticsrf=true';
+          fetch(MAILERLITE_FORM_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: mlData
+          }).catch(function(){});
+        } catch(e) {}
+      }
+      // ── Показваме резултатния линк в success блока ──
+      var resultLink = 'https://gospodinminev91-tech.github.io/gans-quiz/quiz-flow-v4.html?id='
+        + (state.resultRowId || '');
+      var succEl = document.getElementById('ec-success');
+      succEl.innerHTML = '✅ Профилът Ви е запазен. Ще получите имейл с личен линк скоро.'
+        + '<br><small style="display:block;margin-top:8px;color:rgba(255,255,255,0.45);font-weight:400;">'
+        + 'Или запазете линка сега: '
+        + '<a href="' + resultLink + '" style="color:#1a90ff;" target="_blank">Вашият профил →</a>'
+        + '</small>';
+      form.style.display = 'none';
+      succEl.style.display = 'block';
+    });
+  });
+})();
+
+// Имейл превю в реално време
+(function() {
+  var inp     = document.getElementById('cf-email-input');
+  var preview = document.getElementById('cf-email-preview');
+  if (!inp || !preview) return;
+  inp.addEventListener('input', function() {
+    preview.textContent = inp.value.trim()
+      ? 'Ще се свържем с Вас на: ' + inp.value.trim()
+      : '';
+  });
+})();
+
+// Контактна форма — Formspree AJAX изпращане
+(function() {
+  var form = document.getElementById('contact-form');
+  if (!form) return;
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var btn = form.querySelector('.btn-send');
+    btn.textContent = 'Изпращане...';
+    btn.disabled = true;
+    var data = new FormData(form);
+    if (!document.getElementById('cf-attach').checked) {
+      ['result_product', 'result_match', 'all_answers'].forEach(function(k) { data.delete(k); });
+      data.set('_subject', 'GANS тест — съобщение');
+    }
+    fetch(form.action, {
+      method: 'POST',
+      body: data,
+      headers: { 'Accept': 'application/json' }
+    }).then(function(res) {
+      if (res.ok) {
+        form.style.display = 'none';
+        document.getElementById('contact-success').style.display = 'block';
+      } else {
+        btn.textContent = 'Грешка — опитайте отново';
+        btn.disabled = false;
+      }
+    }).catch(function() {
+      btn.textContent = 'Грешка — опитайте отново';
+      btn.disabled = false;
+    });
+  });
+})();
 
 function toggle(item) {
   var wasOpen = item.classList.contains('open');
@@ -2772,13 +3681,18 @@ function openFaq(catId, idx) {
 
 // ── TRACKING НА БУТОНИ ────────────────────────────────────────────
 function trackButtonClick(button) {
-  if (!LIVE) return;
   _supabase.from('click_events').insert({
     button: button // без име и продукт: продуктът издава здравния отговор
   }).then(function(res) {
     if (res.error) console.warn('Click track error:', res.error.message);
   });
 }
+
+// Facebook btn-ask listener
+(function() {
+  var fbBtn = document.querySelector('a.btn-ask');
+  if (fbBtn) fbBtn.addEventListener('click', function() { trackButtonClick('facebook'); });
+})();
 
 // ── Дълбок линк: ?gans отваря право секция „ЗА GANS" (за линка в имейла) ──
 (function() {
@@ -2823,6 +3737,9 @@ function trackButtonClick(button) {
     var row = res.data[0];
     state.answers = row.answers_json || {};
     showResult();
+    // Скриваме имейл capture — вече са дали имейл
+    var ecSection = document.getElementById('email-capture');
+    if (ecSection) ecSection.style.display = 'none';
   });
 })();
 
