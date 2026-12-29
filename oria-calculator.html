@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ORIA · Колко спестявам?</title>
-  <meta name="description" content="Въведи колко вода пие домакинството ти и виж реалната сметка с ORIA Water Dispenser — за 1, 3 и 5 години напред.">
-  <meta property="og:title" content="Колко спестяваш с ORIA? — направи си сметката">
-  <meta property="og:description" content="Въведи колко вода пие домакинството ти и виж реалната разлика — за 1, 3 и 5 години напред.">
-  <meta property="og:image" content="https://gospodinminev91-tech.github.io/gans-quiz/Oria%20Dispenser.png">
+  <title>ORIA · Колко спестявате?</title>
+  <meta name="description" content="Въведете колко вода пиете у дома и вижте сметката с ORIA за 1, 3 и 5 години напред.">
+  <meta property="og:title" content="Колко спестявате с ORIA? Направете си сметката">
+  <meta property="og:description" content="Въведете колко вода пиете у дома и вижте разликата за 1, 3 и 5 години напред.">
+  <meta property="og:image" content="https://gospodinminev91-tech.github.io/gans-quiz/oria-dispenser.jpg">
   <meta property="og:url" content="https://gospodinminev91-tech.github.io/gans-quiz/oria-calculator.html">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="bg_BG">
@@ -16,12 +16,12 @@
     body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:linear-gradient(160deg,#08111f 0%,#0d1f3c 60%,#08111f 100%);min-height:100vh;color:#fff;padding:24px 16px 60px}
     .container{max-width:500px;margin:0 auto}
     .header{text-align:center;margin-bottom:32px}
-    .badge{display:inline-block;background:rgba(26,144,255,.15);border:1px solid rgba(26,144,255,.35);color:#1a90ff;font-size:10px;font-weight:800;letter-spacing:2px;padding:5px 14px;border-radius:20px;margin-bottom:14px;text-transform:uppercase}
+    .badge{display:inline-block;background:rgba(26,144,255,.15);border:1px solid rgba(26,144,255,.35);color:#1a90ff;font-size:14px;font-weight:800;letter-spacing:0;padding:5px 14px;border-radius:20px;margin-bottom:14px;text-transform:none}
     .header h1{font-size:30px;font-weight:900;line-height:1.15;margin-bottom:10px}
     .header h1 .accent{color:#1a90ff}
-    .header p{font-size:15px;color:rgba(220,235,255,.65);line-height:1.55}
+    .header p{font-size:15px;color:rgba(220,235,255,.78);line-height:1.55}
     .card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:22px;margin-bottom:14px}
-    .card-title{font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:rgba(220,235,255,.45);margin-bottom:18px}
+    .card-title{font-size:14px;font-weight:800;letter-spacing:0;text-transform:none;color:rgba(220,235,255,.78);margin-bottom:18px}
     .slider-group{margin-bottom:20px}
     .slider-label-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
     .slider-label-row span{font-size:15px;color:rgba(220,235,255,.82)}
@@ -30,59 +30,59 @@
     input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;background:#1a90ff;border-radius:50%;cursor:pointer;box-shadow:0 0 10px rgba(26,144,255,.6)}
     input[type=range]::-moz-range-thumb{width:24px;height:24px;background:#1a90ff;border-radius:50%;border:none;cursor:pointer}
     .select-wrap{position:relative}
-    .select-wrap::after{content:'▾';position:absolute;right:14px;top:50%;transform:translateY(-50%);color:rgba(220,235,255,.5);pointer-events:none}
+    .select-wrap::after{content:'▾';position:absolute;right:14px;top:50%;transform:translateY(-50%);color:rgba(220,235,255,.78);pointer-events:none}
     select{width:100%;padding:13px 16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:11px;color:#fff;font-size:16px;outline:none;cursor:pointer;appearance:none;-webkit-appearance:none}
     select option{background:#0d1f3c;color:#fff}
     .manual-input-wrap{margin-top:12px;display:none}
     .manual-input-wrap.show{display:flex;align-items:center;gap:10px}
     .manual-label{font-size:14px;color:rgba(220,235,255,.7);flex:1}
     .manual-inp{width:100px;padding:10px 12px;background:rgba(255,255,255,.08);border:1px solid rgba(26,144,255,.4);border-radius:10px;color:#fff;font-size:16px;font-weight:700;text-align:right;outline:none}
-    .manual-unit{font-size:14px;color:rgba(220,235,255,.5)}
+    .manual-unit{font-size:14px;color:rgba(220,235,255,.78)}
     /* Т0 — Бутон "Промени цените" — по-видим */
     .adv-toggle{text-align:center;margin-bottom:12px}
-    .adv-toggle button{background:rgba(26,144,255,.08);border:1.5px dashed rgba(26,144,255,.5);color:rgba(220,235,255,.92);font-size:13px;font-weight:600;cursor:pointer;padding:12px 18px;border-radius:10px;width:100%;transition:background .2s;box-shadow:0 0 14px rgba(26,144,255,.08)}
+    .adv-toggle button{background:rgba(26,144,255,.08);border:1.5px dashed rgba(26,144,255,.5);color:rgba(220,235,255,.92);font-size:14px;font-weight:600;cursor:pointer;padding:12px 18px;border-radius:10px;width:100%;transition:background .2s;box-shadow:0 0 14px rgba(26,144,255,.08)}
     .adv-toggle button:hover{background:rgba(26,144,255,.14)}
     .adv-card{display:none}
     .adv-card.open{display:block}
     .price-row{display:flex;align-items:center;gap:8px;margin-bottom:11px}
-    .price-lbl{flex:1;font-size:14px;color:rgba(220,235,255,.68)}
+    .price-lbl{flex:1;font-size:14px;color:rgba(220,235,255,.78)}
     .price-inp{width:92px;padding:8px 10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:9px;color:#fff;font-size:16px;font-weight:700;text-align:right;outline:none}
-    .price-unit{font-size:12px;color:rgba(220,235,255,.4);width:18px}
-    .price-note{font-size:11px;color:rgba(220,235,255,.35);margin-top:-8px;margin-bottom:10px;padding-left:2px}
+    .price-unit{font-size:14px;color:rgba(220,235,255,.78);width:18px}
+    .price-note{font-size:14px;color:rgba(220,235,255,.78);margin-top:-8px;margin-bottom:10px;padding-left:2px}
     .divider{height:1px;background:rgba(255,255,255,.07);margin:16px 0}
     .monthly-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
     .m-box{border-radius:12px;padding:14px 12px;text-align:center;background:rgba(255,255,255,.05)}
     .m-box.oria{background:rgba(26,144,255,.12);border:1px solid rgba(26,144,255,.28)}
-    .m-lbl{font-size:9px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:rgba(220,235,255,.48);margin-bottom:7px}
+    .m-lbl{font-size:14px;font-weight:800;letter-spacing:0;text-transform:none;color:rgba(220,235,255,.78);margin-bottom:7px}
     .m-box.oria .m-lbl{color:rgba(26,144,255,.8)}
     .m-amt{font-size:30px;font-weight:900;color:#fff;line-height:1}
     .m-box.oria .m-amt{color:#1a90ff}
-    .m-unit{font-size:12px;color:rgba(220,235,255,.45);margin-top:4px}
-    .m-lv{font-size:12px;color:rgba(220,235,255,.38);margin-top:2px}
+    .m-unit{font-size:14px;color:rgba(220,235,255,.78);margin-top:4px}
+    .m-lv{font-size:14px;color:rgba(220,235,255,.78);margin-top:2px}
     .be-box{border-radius:13px;padding:15px 18px;text-align:center;margin-bottom:16px;background:rgba(31,206,110,.09);border:1px solid rgba(31,206,110,.28)}
     .be-box.negative{background:rgba(255,124,26,.09);border:1px solid rgba(255,124,26,.28)}
-    .be-lbl{font-size:9px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:rgba(31,206,110,.8);margin-bottom:5px}
+    .be-lbl{font-size:14px;font-weight:800;letter-spacing:0;text-transform:none;color:rgba(31,206,110,.8);margin-bottom:5px}
     .be-box.negative .be-lbl{color:rgba(255,124,26,.8)}
     .be-val{font-size:24px;font-weight:900;color:#1fce6e}
     .be-box.negative .be-val{color:#ff7c1a;font-size:18px}
-    .be-note{font-size:12px;color:rgba(220,235,255,.5);margin-top:5px}
-    .bars-title{font-size:12px;font-weight:700;color:rgba(220,235,255,.55);margin-bottom:16px}
+    .be-note{font-size:14px;color:rgba(220,235,255,.78);margin-top:5px}
+    .bars-title{font-size:14px;font-weight:700;color:rgba(220,235,255,.78);margin-bottom:16px}
     .year-block{margin-bottom:18px}
     .year-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
-    .year-label{font-size:12px;font-weight:700;color:rgba(220,235,255,.55);text-transform:uppercase;letter-spacing:1px}
-    .year-save{font-size:12px;font-weight:700}
+    .year-label{font-size:14px;font-weight:700;color:rgba(220,235,255,.78);text-transform:none;letter-spacing:1px}
+    .year-save{font-size:14px;font-weight:700}
     .bar-pair{display:flex;flex-direction:column;gap:5px}
     .bar-line{display:flex;align-items:center;gap:8px}
-    .bar-line-lbl{font-size:10px;color:rgba(220,235,255,.45);width:54px;flex-shrink:0;text-align:right}
+    .bar-line-lbl{font-size:14px;color:rgba(220,235,255,.78);width:54px;flex-shrink:0;text-align:right}
     .bar-track{flex:1;height:28px;background:rgba(255,255,255,.06);border-radius:6px;overflow:hidden}
-    .bar-fill{height:100%;border-radius:6px;display:flex;align-items:center;padding-left:10px;font-size:12px;font-weight:700;white-space:nowrap;transition:width .7s cubic-bezier(.4,0,.2,1)}
-    .bar-fill.without{background:rgba(255,255,255,.14);color:rgba(220,235,255,.65)}
+    .bar-fill{height:100%;border-radius:6px;display:flex;align-items:center;padding-left:10px;font-size:14px;font-weight:700;white-space:nowrap;transition:width .7s cubic-bezier(.4,0,.2,1)}
+    .bar-fill.without{background:rgba(255,255,255,.14);color:rgba(220,235,255,.78)}
     .bar-fill.with{background:linear-gradient(90deg,#1a90ff 0%,#1fce6e 100%);color:#fff}
     /* Т2 — Big savings — по-голям акцент */
     .big-savings{background:linear-gradient(135deg,rgba(26,144,255,.15),rgba(31,206,110,.15));border:1px solid rgba(31,206,110,.3);border-radius:16px;padding:26px 22px;text-align:center;margin-bottom:16px}
-    .big-lbl{font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:rgba(31,206,110,.9);margin-bottom:10px}
+    .big-lbl{font-size:14px;font-weight:800;letter-spacing:0;text-transform:none;color:rgba(31,206,110,.9);margin-bottom:10px}
     .big-amt{font-size:62px;font-weight:900;color:#1fce6e;line-height:1;margin-bottom:6px}
-    .big-sub{font-size:15px;color:rgba(220,235,255,.65)}
+    .big-sub{font-size:15px;color:rgba(220,235,255,.78)}
     .inst-hint{background:rgba(31,206,110,.08);border:1px solid rgba(31,206,110,.25);border-radius:13px;padding:15px 16px;font-size:14px;line-height:1.6;color:rgba(220,235,255,.85);margin-bottom:16px}
     .inst-hint strong{color:#1fce6e}
     .inst-hint button{background:none;border:none;color:#1a90ff;font-size:14px;font-weight:700;cursor:pointer;padding:6px 0 0;display:block;font-family:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
@@ -92,34 +92,34 @@
     .plastic-box{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.04);border-radius:13px;padding:15px;margin-bottom:14px}
     .plastic-icon{font-size:32px}
     .plastic-count{font-size:22px;font-weight:900;color:#fff}
-    .plastic-sub{font-size:12px;color:rgba(220,235,255,.5);margin-top:2px}
+    .plastic-sub{font-size:14px;color:rgba(220,235,255,.78);margin-top:2px}
     /* Т6 — Здравна бележка с toggle */
     .health-note{border-left:3px solid #1a90ff;background:rgba(26,144,255,.07);border-radius:0 11px 11px 0;padding:13px 14px;font-size:14px;color:rgba(220,235,255,.72);line-height:1.55;margin-bottom:8px}
     .health-note strong{color:#1a90ff}
     .story-quote{font-size:15px;line-height:1.65;color:rgba(220,235,255,.88);font-style:italic;border-left:3px solid #1a90ff;padding:4px 0 4px 14px;margin-bottom:12px}
-    .story-author{font-size:13px;color:rgba(220,235,255,.5)}
+    .story-author{font-size:14px;color:rgba(220,235,255,.78)}
     .why-text{font-size:14px;line-height:1.6;color:rgba(220,235,255,.75);margin-bottom:12px}
     .why-link{display:inline-block;color:#1a90ff;font-size:14px;font-weight:700;text-decoration:none}
-    .ask-link{display:block;text-align:center;font-size:14px;color:rgba(220,235,255,.6);margin:-4px 0 16px;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
+    .ask-link{display:block;text-align:center;font-size:14px;color:rgba(220,235,255,.78);margin:-4px 0 16px;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
     .share-btn{display:block;width:100%;padding:15px;background:rgba(31,206,110,.12);border:1px solid rgba(31,206,110,.4);color:#1fce6e;font-size:15px;font-weight:800;border-radius:13px;cursor:pointer;font-family:inherit;margin:0 0 16px;letter-spacing:.2px}
     .shared-banner{background:rgba(26,144,255,.1);border:1px solid rgba(26,144,255,.3);border-radius:13px;padding:14px 16px;font-size:14px;line-height:1.6;color:rgba(220,235,255,.9);margin-bottom:16px}
     .hydro-text{font-size:14px;line-height:1.6;color:rgba(220,235,255,.85);margin-bottom:10px}
-    .hydro-note{font-size:12px;color:rgba(220,235,255,.45);line-height:1.5;margin-bottom:12px}
+    .hydro-note{font-size:14px;color:rgba(220,235,255,.78);line-height:1.5;margin-bottom:12px}
     /* INSTALLMENTS */
     .inst-card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:22px;margin-bottom:14px}
-    .inst-intro{font-size:14px;color:rgba(220,235,255,.65);margin-bottom:14px;line-height:1.5}
+    .inst-intro{font-size:14px;color:rgba(220,235,255,.78);margin-bottom:14px;line-height:1.5}
     .inst-intro strong{color:#fff}
     .inst-table{width:100%;border-collapse:collapse;table-layout:fixed}
     .inst-table tr{border-bottom:1px solid rgba(255,255,255,.06)}
     .inst-table tr:last-child{border-bottom:none}
-    .inst-table td{padding:8px 4px;font-size:13px;vertical-align:middle;overflow:hidden}
-    .inst-period{color:rgba(220,235,255,.55);font-weight:600;width:60px}
+    .inst-table td{padding:8px 4px;font-size:14px;vertical-align:middle;overflow:hidden}
+    .inst-period{color:rgba(220,235,255,.78);font-weight:600;width:60px}
     .inst-amount{font-size:14px;font-weight:800;color:#fff;white-space:nowrap}
-    .inst-total{font-size:10px;color:rgba(220,235,255,.35);text-align:right;white-space:nowrap}
-    .inst-tag{display:inline-block;font-size:10px;font-weight:800;padding:2px 6px;border-radius:10px;letter-spacing:.2px;white-space:normal;word-break:break-word;max-width:90px;line-height:1.3;text-align:center}
+    .inst-total{font-size:14px;color:rgba(220,235,255,.78);text-align:right;white-space:nowrap}
+    .inst-tag{display:inline-block;font-size:14px;font-weight:800;padding:2px 6px;border-radius:10px;letter-spacing:.2px;white-space:normal;word-break:break-word;max-width:90px;line-height:1.3;text-align:center}
     .inst-tag.cheaper{background:rgba(31,206,110,.18);border:1px solid rgba(31,206,110,.3);color:#1fce6e}
     .inst-tag.similar{background:rgba(26,144,255,.18);border:1px solid rgba(26,144,255,.3);color:#1a90ff}
-    .inst-tag.higher{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);color:rgba(220,235,255,.38)}
+    .inst-tag.higher{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);color:rgba(220,235,255,.78)}
     /* GANS FORMULAS */
     .gans-card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:22px;margin-bottom:14px}
     .gans-intro{font-size:14px;color:rgba(220,235,255,.7);line-height:1.55;margin-bottom:16px}
@@ -130,18 +130,38 @@
     .gans-dot.extra{background:#1a90ff;box-shadow:0 0 8px rgba(26,144,255,.5)}
     .gans-dot.emotion{background:#a04fff;box-shadow:0 0 8px rgba(160,79,255,.5)}
     .gans-dot.move{background:#1fce6e;box-shadow:0 0 8px rgba(31,206,110,.5)}
-    .gans-name{font-size:13px;font-weight:800;margin-bottom:3px}
+    .gans-name{font-size:14px;font-weight:800;margin-bottom:3px}
     .gans-name.extra{color:#1a90ff}
     .gans-name.emotion{color:#a04fff}
     .gans-name.move{color:#1fce6e}
-    .gans-desc{font-size:13px;color:rgba(220,235,255,.6);line-height:1.5}
+    .gans-desc{font-size:14px;color:rgba(220,235,255,.78);line-height:1.5}
     .cta{display:block;width:100%;padding:17px;background:#1a90ff;color:#fff;font-size:16px;font-weight:800;text-align:center;border-radius:13px;text-decoration:none;letter-spacing:.3px;box-shadow:0 4px 20px rgba(26,144,255,.35);margin-bottom:10px}
     /* Т5 — Контактна секция — по-видима */
     .contact-card{background:rgba(26,144,255,.07);border:1px solid rgba(26,144,255,.2);border-radius:18px;padding:22px;margin-bottom:14px}
-    .contact-title{font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:rgba(220,235,255,.85);margin-bottom:16px}
-    .powered{text-align:center;font-size:11px;color:rgba(220,235,255,.25);margin-top:10px}
-    .powered a{color:rgba(220,235,255,.35);text-decoration:none}
+    .contact-title{font-size:14px;font-weight:800;letter-spacing:0;text-transform:none;color:rgba(220,235,255,.85);margin-bottom:16px}
+    .powered{text-align:center;font-size:14px;color:rgba(220,235,255,.78);margin-top:10px}
+    .powered a{color:rgba(220,235,255,.78);text-decoration:none}
     .hidden{display:none!important}
+      /* 29.12.2026 — по-едри надписи */
+    .card-title,.contact-title{font-size:18px;line-height:1.35;color:#fff}
+    .big-lbl{font-size:16px;color:#fff}
+    .m-lbl{min-height:38px;display:flex;align-items:center;justify-content:center;line-height:1.35}
+    .be-lbl{font-size:15px}
+    .bar-line-lbl{width:68px}
+    .slider-label-row span,.slider-val{font-size:16px}
+    .slider-val{white-space:nowrap}
+    .price-note{margin-top:0}
+    .price-now{font-size:15px;line-height:1.55;color:rgba(220,235,255,.85);text-align:center;margin:0 0 16px}
+    .year-header{flex-wrap:wrap;gap:4px}
+    .why-text,.hydro-text,.gans-intro,.health-note,.inst-intro,.inst-hint{font-size:16px}
+    .gans-name{font-size:16px} .gans-desc{font-size:15px}
+    .why-link,.inst-hint button,.cta-shop{font-size:16px}
+    .inst-period{width:66px;font-size:15px!important}
+    .inst-amount{font-size:16px!important;white-space:normal;line-height:1.35}
+    .inst-total{display:block;text-align:left;font-weight:400;margin-top:2px}
+    .inst-tag{max-width:none;padding:4px 10px;white-space:nowrap}
+    .inst-table td:last-child{width:96px;text-align:right}
+    .powered{line-height:1.6}
   </style>
 </head>
 <body>
@@ -149,18 +169,18 @@
 
   <div class="header">
     <div class="badge">💧 ORIA Water Dispenser</div>
-    <h1>Колко <span class="accent">спестявам</span><br>с ORIA?</h1>
-    <p>Въведи данните за дома си и виж реалната разлика —<br>за 1, 3 и 5 години напред.</p>
-    <img src="Oria Dispenser.png" alt="ORIA Water Dispenser" style="width:100%;max-width:320px;border-radius:16px;margin-top:20px;display:block;margin-left:auto;margin-right:auto;box-shadow:0 8px 32px rgba(26,144,255,.2)">
+    <h1>Колко <span class="accent">спестявате</span><br>с ORIA?</h1>
+    <p>Въведете колко вода пиете у дома и вижте разликата за 1, 3 и 5 години напред.</p>
+    <img src="oria-dispenser.jpg" alt="Диспенсър ORIA" width="1000" height="975" style="width:100%;height:auto;max-width:280px;border-radius:16px;margin-top:18px;display:block;margin-left:auto;margin-right:auto;box-shadow:0 8px 32px rgba(26,144,255,.2)">
   </div>
 
   <!-- Банер при отваряне през споделен линк -->
   <div class="shared-banner hidden" id="shared-banner">
-    👋 Твой близък ти изпрати сметката си за водата. Разгледай я — и направи своята, като промениш данните по-долу.
+    👋 Ваш близък Ви изпрати сметката си за водата. Разгледайте я и направете своята, като промените данните по-долу.
   </div>
 
   <div class="card">
-    <div class="card-title">Твоята ситуация</div>
+    <div class="card-title">Вашият дом</div>
     <div class="slider-group">
       <div class="slider-label-row">
         <span>Хора в домакинството</span>
@@ -170,24 +190,24 @@
     </div>
     <div class="slider-group">
       <div class="slider-label-row">
-        <span>Вода на ден / човек</span>
-        <span class="slider-val" id="liters-val">2.0 л</span>
+        <span>Вода на ден за един човек</span>
+        <span class="slider-val" id="liters-val">2 л</span>
       </div>
-      <input type="range" id="liters" min="0.5" max="10" step="0.5" value="2" oninput="onLiters(this.value);calc()">
+      <input type="range" id="liters" min="0.5" max="4" step="0.5" value="2" oninput="onLiters(this.value);calc()">
     </div>
     <div class="slider-group">
-      <div class="slider-label-row" style="margin-bottom:10px"><span>Как купуваш вода сега?</span></div>
+      <div class="slider-label-row" style="margin-bottom:10px"><span>Каква вода пиете сега?</span></div>
       <div class="select-wrap">
         <select id="method" onchange="onMethodChange();calc()">
           <option value="b15">Бутилирана вода 1.5 л</option>
-          <option value="b11">Туба 11 л (тежки за носене)</option>
+          <option value="b11">Туба 11 л</option>
           <option value="jug">Кана за вода</option>
           <option value="tap">Чешмяна вода</option>
-          <option value="manual">Въведи сам месечния си разход</option>
+          <option value="manual">Ще въведа месечния си разход</option>
         </select>
       </div>
       <div class="manual-input-wrap" id="manual-wrap">
-        <span class="manual-label">Харча за вода на месец</span>
+        <span class="manual-label">Плащам за вода на месец</span>
         <input class="manual-inp" type="number" id="manual-spend" value="40" min="0" step="1" oninput="calc()">
         <span class="manual-unit">€</span>
       </div>
@@ -195,18 +215,18 @@
   </div>
 
   <div class="adv-toggle">
-    <button onclick="toggleAdv()">⚙️ Промени цените (по подразбиране — актуални за България)</button>
+    <button onclick="toggleAdv()">⚙️ Променете цените в сметката</button>
   </div>
 
   <div class="card adv-card" id="adv-card">
     <div class="card-title">Цени за изчислението</div>
     <div class="price-row">
-      <span class="price-lbl">ORIA диспенсер (еднократно)</span>
-      <input class="price-inp" type="number" id="p-oria" value="784" min="0" oninput="calc()">
+      <span class="price-lbl">Диспенсър ORIA (еднократно)</span>
+      <input class="price-inp" type="number" id="p-oria" value="784" min="0" step="0.01" oninput="calc()">
       <span class="price-unit">€</span>
     </div>
     <div class="price-row">
-      <span class="price-lbl">Комплект филтри (ресурс 2000 л)</span>
+      <span class="price-lbl">Филтър (за около 2000 л)</span>
       <input class="price-inp" type="number" id="p-filter" value="30" min="0" oninput="calc()">
       <span class="price-unit">€</span>
     </div>
@@ -235,28 +255,26 @@
   </div>
 
   <div class="card">
-    <div class="card-title">Твоят резултат</div>
+    <div class="card-title">Вашата сметка</div>
     <div class="monthly-grid">
       <div class="m-box">
-        <div class="m-lbl">Плащаш сега</div>
+        <div class="m-lbl">Плащате сега</div>
         <div class="m-amt" id="r-now">—</div>
         <div class="m-unit">€ / месец</div>
-        <div class="m-lv" id="r-now-lv"></div>
       </div>
       <div class="m-box oria">
-        <div class="m-lbl">С ORIA (поддръжка)</div>
+        <div class="m-lbl">С ORIA (филтър и вода)</div>
         <div class="m-amt" id="r-oria">—</div>
         <div class="m-unit">€ / месец</div>
-        <div class="m-lv" id="r-oria-lv"></div>
       </div>
     </div>
     <div class="be-box" id="be-box">
-      <div class="be-lbl">ORIA се изплаща за</div>
+      <div class="be-lbl" id="be-lbl">ORIA се изплаща за</div>
       <div class="be-val" id="be-val">—</div>
       <div class="be-note" id="be-note"></div>
     </div>
     <div class="divider"></div>
-    <div class="bars-title">Общ разход — без ORIA срещу с ORIA</div>
+    <div class="bars-title">Общ разход без ORIA и с ORIA</div>
 
     <div class="year-block">
       <div class="year-header"><span class="year-label">1 година</span><span class="year-save" id="save-1y"></span></div>
@@ -284,23 +302,24 @@
 
     <!-- Т2 — Big savings с по-голям акцент -->
     <div class="big-savings">
-      <div class="big-lbl" id="big-lbl">🎯 Спестяваш за 5 години</div>
+      <div class="big-lbl" id="big-lbl">Спестявате за 5 години</div>
       <div class="big-amt" id="big-amt">—</div>
       <div class="big-sub" id="big-sub">€ чиста икономия</div>
     </div>
+    <p class="price-now" id="price-now"></p>
 
     <!-- Авто-акцент: вноска срещу текущ месечен разход -->
     <div class="inst-hint hidden" id="inst-hint">
       💳 <span id="inst-hint-text"></span>
-      <button onclick="openInstallments()">Виж всички варианти за изплащане →</button>
+      <button onclick="openInstallments()">Вижте всички вноски →</button>
     </div>
 
-    <!-- Главен изход = РАЗГОВОР (111 клика към магазина → 0 продажби; при уред за 1533 лв. се купува от човек) -->
-    <a class="cta-mid" href="https://m.me/100004993623972" target="_blank" onclick="trackClick('messenger-mid')">💬 Свържи се с мен — отговарям лично →</a>
-    <a class="cta-shop" href="https://skylab.bg/produkt/oria-water-dispenser/ap/181/" target="_blank" onclick="trackClick('shop-mid')">Или разгледай ORIA в магазина →</a>
+    <!-- Главен изход = РАЗГОВОР (111 клика към магазина → 0 продажби; такъв уред се купува от човек) -->
+    <a class="cta-mid" href="https://m.me/61578697514413" target="_blank" onclick="trackClick('messenger-mid')">💬 Пишете ми, отговарям лично →</a>
+    <a class="cta-shop" href="https://skylab.bg/produkt/oria-water-dispenser/ap/181/" target="_blank" onclick="trackClick('shop-mid')">Или вижте ORIA в магазина →</a>
 
     <!-- Споделяне на сметката (Web Share API / клипборд) -->
-    <button class="share-btn" id="share-btn" onclick="shareCalc()">📤 Сподели сметката с близък</button>
+    <button class="share-btn" id="share-btn" onclick="shareCalc()">📤 Изпратете сметката на близък</button>
 
     <div class="plastic-box hidden" id="plastic-box">
       <div class="plastic-icon">♻️</div>
@@ -312,24 +331,24 @@
     </div>
 
     <div class="health-note">
-      💡 <strong>Какво прави ORIA:</strong> 4-степенна обратна осмоза, която отстранява до <strong>99,99%</strong> от механичните замърсители, тежките метали, химикалите и микроорганизмите. Наливаш до 4 л чешмяна вода, получаваш 2,4 л пречистена. И чак след пречистването водата минава през трите ГАНС формули. Сметката в пари е само едната страна — за другата виж по-долу ↓
+      💡 <strong>Какво прави ORIA:</strong> Пречиства чешмяната вода с 4-степенна обратна осмоза. Отстранява механични замърсявания, тежки метали, химични остатъци и микроорганизми. След това водата минава през трите формули GANS.<br><br>Пълни се на ръка и не се свързва с водопровода. Резервоарът за чешмяна вода е 4 литра, а за готовата 2,4 литра.
     </div>
   </div>
 
   <!-- Хидратационна норма — полза независима от покупката -->
   <div class="card">
-    <div class="card-title">Колко вода трябва да пие домакинството ти?</div>
+    <div class="card-title">Колко вода е добре да пиете у дома?</div>
     <p class="hydro-text" id="hydro-text"></p>
-    <p class="hydro-note">Ориентировъчно, по препоръките на EFSA (Европейския орган за безопасност на храните): ~2 л течности на ден за жени и ~2,5 л за мъже. Индивидуалната нужда зависи от тегло, физическа активност и климат.</p>
-    <a class="why-link" href="quiz-flow-v4.html" target="_blank">Направи и здравния тест — какво показва твоят профил? →</a>
+    <p class="hydro-note">По препоръките на Европейския орган за безопасност на храните (EFSA): около 2 л течности на ден за жени и 2,5 л за мъже. Нуждата зависи от теглото, движението и времето навън.</p>
+    <a class="why-link" href="quiz-flow-v4.html" target="_blank">Направете и здравния тест →</a>
   </div>
 
   <!-- Защо ORIA, а не обикновен филтър -->
   <div class="card">
     <div class="card-title">Защо ORIA, а не обикновен филтър?</div>
-    <p class="why-text">Честен отговор: спестяването от сметката по-горе би ти го дал всеки добър филтър с обратна осмоза. Разликата е какво се случва с водата <strong style="color:#fff">след</strong> пречистването.</p>
-    <p class="why-text">Обикновеният филтър спира дотам — чиста вода. ORIA добавя GANS структуриране с трите формули по-долу. GANS не лекува — създава условия тялото да се самовъзстановява.</p>
-    <a class="why-link" href="quiz-flow-v4.html?gans" target="_blank">Какво е GANS? Виж пълното обяснение →</a>
+    <p class="why-text">Спестяването от сметката по-горе би Ви го дал всеки добър филтър с обратна осмоза. Разликата е какво се случва с водата <strong style="color:#fff">след</strong> пречистването.</p>
+    <p class="why-text">Обикновеният филтър спира дотам: чиста вода. При ORIA след него водата минава и през трите формули GANS. GANS не лекува, а създава условия тялото да се самовъзстановява.</p>
+    <a class="why-link" href="quiz-flow-v4.html?gans" target="_blank">Какво е GANS? Вижте обяснението →</a>
   </div>
 
   <!-- Трите GANS формули -->
@@ -361,50 +380,41 @@
 
   <!-- Т3 — Питаме ПЪРВО предпочитанието -->
   <div class="inst-card" id="pay-pref-card">
-    <div class="card-title">Как предпочиташ да вземеш ORIA?</div>
+    <div class="card-title">Как предпочитате да платите?</div>
     <div style="display:flex;gap:10px;margin-bottom:14px">
       <button id="btn-cash" onclick="setPayPref('cash')" style="flex:1;padding:14px;border-radius:10px;border:1px solid rgba(31,206,110,.4);background:rgba(31,206,110,.12);color:#1fce6e;font-size:15px;font-weight:700;cursor:pointer;">&#10003; Еднократно</button>
       <button id="btn-inst" onclick="setPayPref('installment')" style="flex:1;padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.05);color:rgba(220,235,255,.7);font-size:15px;font-weight:700;cursor:pointer;">На изплащане</button>
     </div>
-    <div id="inst-choose" style="display:none;font-size:14px;color:rgba(220,235,255,.65);line-height:1.6;padding:10px 14px;background:rgba(26,144,255,.07);border-radius:10px;border-left:3px solid #1a90ff">
-      Разгледай вариантите за изплащане директно в магазина &mdash;
-      <a href="https://skylab.bg/produkt/oria-water-dispenser/ap/181/" target="_blank" onclick="trackClick('shop-inst')" style="color:#1a90ff;font-weight:700;text-decoration:none;">виж тук &#8594;</a>
+    <div id="inst-choose" style="display:none;font-size:14px;color:rgba(220,235,255,.78);line-height:1.6;padding:10px 14px;background:rgba(26,144,255,.07);border-radius:10px;border-left:3px solid #1a90ff">
+      Вноските са чрез УниКредит Кънсюмър Файненсинг. Точната сума се вижда при поръчката в магазина:
+      <a href="https://skylab.bg/produkt/oria-water-dispenser/ap/181/" target="_blank" onclick="trackClick('shop-inst')" style="color:#1a90ff;font-weight:700;text-decoration:none;">вижте тук &#8594;</a>
     </div>
   </div>
 
   <!-- Т3 — Таблицата с вноски се показва САМО при избор "На изплащане" -->
   <div class="inst-card" id="inst-card-wrap" style="display:none">
     <div class="card-title">ORIA на изплащане</div>
-    <div class="inst-intro">Плащаш <strong id="inst-spend">—</strong> €/мес. за вода. Виж кои вноски са по-малки от това:</div>
+    <div class="inst-intro">Сега плащате <strong id="inst-spend">—</strong> € на месец за вода. Вижте кои вноски са по-малки от това:</div>
     <table class="inst-table"><tbody id="inst-tbody"></tbody></table>
   </div>
 
-  <a class="cta" href="https://m.me/100004993623972" target="_blank" id="cta-btn" onclick="trackClick('messenger')">💬 Питай ме за ORIA — отговарям лично →</a>
-  <a class="cta-shop" href="https://skylab.bg/produkt/oria-water-dispenser/ap/181/" target="_blank" onclick="trackClick('shop')">Или разгледай ORIA в магазина →</a>
+  <a class="cta" href="https://m.me/61578697514413" target="_blank" id="cta-btn" onclick="trackClick('messenger')">💬 Попитайте ме за ORIA →</a>
+  <a class="cta-shop" href="https://skylab.bg/produkt/oria-water-dispenser/ap/181/" target="_blank" onclick="trackClick('shop')">Или вижте ORIA в магазина →</a>
 
   <!-- Т5 — Контактна секция — по-видима -->
   <div class="contact-card" id="contact">
-    <div class="contact-title">Свържи се с мен</div>
-    <a href="https://m.me/100004993623972" target="_blank" onclick="trackClick('messenger-card')" style="display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:11px;background:rgba(26,144,255,.12);border:1px solid rgba(26,144,255,.3);text-decoration:none;margin-bottom:10px">
+    <div class="contact-title">Свържете се с мен</div>
+    <a href="https://m.me/61578697514413" target="_blank" onclick="trackClick('messenger-card')" style="display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:11px;background:rgba(26,144,255,.12);border:1px solid rgba(26,144,255,.3);text-decoration:none;margin-bottom:10px">
       <span style="font-size:20px">💬</span>
-      <div><div style="font-size:11px;color:rgba(160,200,255,.6);letter-spacing:1px">MESSENGER</div><div style="font-size:14px;font-weight:700;color:#fff">Отговарям лично — пиши ми</div></div>
+      <div><div style="font-size:14px;color:rgba(160,200,255,.78);letter-spacing:0">MESSENGER</div><div style="font-size:14px;font-weight:700;color:#fff">Пишете ми, отговарям лично</div></div>
     </a>
-    <a href="https://www.facebook.com/profile.php?id=61578697514413" target="_blank" onclick="trackFb()" style="display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:11px;background:rgba(24,119,242,.1);border:1px solid rgba(24,119,242,.2);text-decoration:none;margin-bottom:16px">
+    <a href="https://www.facebook.com/profile.php?id=61578697514413" target="_blank" onclick="trackFb()" style="display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:11px;background:rgba(24,119,242,.1);border:1px solid rgba(24,119,242,.2);text-decoration:none">
       <span style="font-size:20px">👤</span>
-      <div><div style="font-size:11px;color:rgba(160,200,255,.55);letter-spacing:1px">FACEBOOK</div><div style="font-size:13px;font-weight:700;color:#fff">Господин Минев</div></div>
+      <div><div style="font-size:14px;color:rgba(160,200,255,.78);letter-spacing:0">FACEBOOK</div><div style="font-size:14px;font-weight:700;color:#fff">Господин Минев</div></div>
     </a>
-    <div style="font-size:13px;color:rgba(220,235,255,.45);text-align:center;margin-bottom:14px">или ми изпрати съобщение оттук — сметката ти е попълнена вътре</div>
-    <form id="oria-contact-form" action="https://formspree.io/f/xeevbpba" method="POST">
-      <input type="hidden" name="_subject" value="Запитване за ORIA Water Dispenser">
-      <input type="text" name="name" placeholder="Твоето име" required style="width:100%;padding:12px 14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:10px;color:#fff;font-size:16px;outline:none;margin-bottom:10px;font-family:inherit">
-      <input type="email" name="email" placeholder="Имейл за отговор" required style="width:100%;padding:12px 14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:10px;color:#fff;font-size:16px;outline:none;margin-bottom:10px;font-family:inherit">
-      <textarea name="message" id="msg-box" placeholder="Твоето съобщение…" required rows="4" oninput="_msgTouched=true" style="width:100%;padding:12px 14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:10px;color:#fff;font-size:16px;outline:none;resize:none;font-family:inherit;margin-bottom:10px"></textarea>
-      <button type="submit" style="width:100%;padding:13px;background:rgba(26,144,255,.85);color:#fff;font-size:14px;font-weight:700;border:none;border-radius:10px;cursor:pointer;font-family:inherit">Изпрати съобщение</button>
-    </form>
-    <div id="oria-contact-success" style="display:none;text-align:center;padding:14px;color:#1fce6e;font-size:14px;font-weight:600">✅ Съобщението е изпратено! Ще се свържа с теб скоро.</div>
   </div>
 
-  <div class="powered">Изчислено от <a href="https://gospodinminev91-tech.github.io/gans-quiz/quiz-flow-v2.html">SKYLAB GANS</a></div>
+  <div class="powered">Господин Минев · Партньор на SKYLAB Industries · <a href="quiz-flow-v4.html">Здравен тест</a></div>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
@@ -421,6 +431,12 @@
   var _cheaperPlans = '';
   var _bestPlan = '';
   var _mwo = 0;
+
+  // Цена на ORIA + промоция (29.12.2026). Гаси се САМА след ORIA_SALE_END.
+  var ORIA_FULL=784, ORIA_SALE=627.2;
+  var ORIA_SALE_END='2027-01-04T00:00:00+02:00', ORIA_SALE_LABEL='до 3 януари';
+  function oriaSaleActive(){return Date.now()<new Date(ORIA_SALE_END).getTime()}
+  function oriaPrice(){return oriaSaleActive()?ORIA_SALE:ORIA_FULL}
   var _bottles5y = 0;
 
   // Отваря таблицата с вноски от авто-акцента
@@ -435,8 +451,8 @@
     var litDay = parseFloat($id('liters').value);
     var method = $id('method').value;
     var url = location.origin + location.pathname + '?p=' + people + '&l=' + litDay + '&m=' + method + (method === 'manual' ? '&s=' + (val('manual-spend') || 0) : '');
-    var txt = 'Направих си сметката: нашето домакинство дава ~' + Math.round(_mwo) + ' € (' + fmtLv(_mwo) + ' лв.) на месец за вода';
-    if (_bottles5y > 0) txt += ' — това са ' + _bottles5y.toLocaleString('bg-BG') + ' пластмасови бутилки за 5 години';
+    var txt = 'Направих си сметката: у нас даваме около ' + Math.round(_mwo) + ' € на месец за вода';
+    if (_bottles5y > 0) txt += '. Това са ' + _bottles5y.toLocaleString('bg-BG') + ' пластмасови бутилки за 5 години';
     txt += '. Виж колко излиза при вас: ' + url;
     trackClick('share');
     if (navigator.share) {
@@ -444,8 +460,8 @@
     } else if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(txt).then(function(){
         var b = $id('share-btn');
-        b.textContent = '✓ Копирано — постави го в съобщение до близък';
-        setTimeout(function(){ b.textContent = '📤 Сподели сметката с близък'; }, 4000);
+        b.textContent = '✓ Копирано. Поставете го в съобщение';
+        setTimeout(function(){ b.textContent = '📤 Изпратете сметката на близък'; }, 4000);
       }).catch(function(){ window.prompt('Копирай текста:', txt); });
     } else {
       window.prompt('Копирай текста:', txt);
@@ -504,6 +520,7 @@
     });
   }
 
+  // Вноски при редовна цена 784 €. При друга цена се смятат пропорционално (сверено с магазина на 29.12.2026).
   var INST=[
     {label:'3 мес.',monthly:272.30,months:3},
     {label:'6 мес.',monthly:140.36,months:6},
@@ -514,17 +531,15 @@
   ];
   var TAP=0.00128;
   var FILTER_L=2000;   // ресурс на комплект филтри, по спецификация на продуктовата страница
-  var _msgTouched=false;
 
   function $id(id){return document.getElementById(id)}
   function val(id){return parseFloat($id(id).value)||0}
   function setText(id,txt){$id(id).textContent=txt}
   function fmtE(n){n=Math.round(n);return n>=1000?n.toLocaleString('bg-BG'):n.toString()}
-  var LV=1.95583;
-  function fmtLv(n){return fmtE(n*LV)}
+  function fmt2(n){var x=n.toFixed(2).replace('.',',');return x.replace(',00','')}
 
   function onPeople(v){$id('people-val').textContent=v+(v==1?' човек':' души')}
-  function onLiters(v){$id('liters-val').textContent=parseFloat(v).toFixed(1)+' л'}
+  function onLiters(v){$id('liters-val').textContent=String(parseFloat(v)).replace('.',',')+' л'}
   function toggleAdv(){$id('adv-card').classList.toggle('open')}
 
   function onMethodChange(){
@@ -545,8 +560,8 @@
     var oriaMnt=val('p-filter')*sets;
     var oriaW=annLt*TAP;
     var oriaAnn=oriaMnt+oriaW;
-    var setsTxt=(Math.round(sets*10)/10).toString().replace('.',',');
-    $id('filter-note').innerHTML='При тази консумация — ~'+setsTxt+' комплекта годишно (~'+Math.round(oriaMnt)+' € / '+fmtLv(oriaMnt)+' лв.). Ресурсът 2000 л е по спецификация на производителя. <strong>Skylab още не е обявил цена на консумативите</strong> — 30 € е ориентировъчно допускане, смени го, щом излезе точната цена.';
+    var fMonths=Math.round(FILTER_L/(people*litDay)/30.4);
+    setText('filter-note','При Вашата консумация един филтър стига за около '+(fMonths>=24?String(Math.round(fMonths/12*10)/10).replace('.',',')+' години':fMonths+(fMonths===1?' месец':' месеца'))+'.');
 
     var annual=0,showPlastic=false,bVol=0;
     if(method==='b15'){annual=Math.ceil(annLt/1.5)*val('p-b15');showPlastic=true;bVol=1.5}
@@ -563,19 +578,19 @@
     _mwo=mwo;
     setText('r-now',Math.round(mwo));
     setText('r-oria',Math.round(oriaAnn/12));
-    setText('r-now-lv','≈ '+fmtLv(mwo)+' лв.');
-    setText('r-oria-lv','≈ '+fmtLv(oriaAnn/12)+' лв.');
 
     var beBox=$id('be-box'),diff=annual-oriaAnn;
     if(diff>0){
       beBox.className='be-box';
       var beMo=(oriaP/diff)*12;
-      setText('be-val',beMo<24?Math.ceil(beMo)+' месеца':(beMo/12).toFixed(1).replace('.',',')+' години');
-      setText('be-note','след което всяка капка е чиста икономия');
+      setText('be-val',beMo<24?Math.ceil(beMo)+(Math.ceil(beMo)===1?' месец':' месеца'):(beMo/12).toFixed(1).replace('.',',')+' години');
+      setText('be-lbl','ORIA се изплаща за');
+      setText('be-note','След това плащате само филтъра и чешмяната вода.');
     } else {
       beBox.className='be-box negative';
-      setText('be-val','Изплащането е дългосрочно');
-      setText('be-note','При евтина вода ORIA е инвестиция в качеството на водата, не в спестяване');
+      setText('be-lbl','При тази вода');
+      setText('be-val','ORIA не спестява пари');
+      setText('be-note','Водата Ви сега е по-евтина. Тук ORIA е избор за качеството на водата, не за сметката.');
     }
 
     var refMax=Math.max(wo(1),wi(1),wo(3),wi(3),wo(5),wi(5));
@@ -586,7 +601,7 @@
       $id('bo'+y).style.width=(wiY/refMax*100)+'%';$id('bo'+y).textContent=fmtE(wiY)+' €';
       var el=$id('save-'+y+'y');
       if(saveY>0){el.textContent='▲ '+fmtE(saveY)+' € спестени';el.style.color='#1fce6e'}
-      else if(saveY<0){el.textContent='▼ '+fmtE(Math.abs(saveY))+' € разлика';el.style.color='rgba(255,124,26,.8)'}
+      else if(saveY<0){el.textContent='▼ '+fmtE(Math.abs(saveY))+' € повече';el.style.color='rgba(255,124,26,.8)'}
       else{el.textContent='= Изравнено';el.style.color='rgba(220,235,255,.5)'}
     });
 
@@ -594,12 +609,16 @@
     _saving5=s5;
     var ba=$id('big-amt');
     if(s5>0){
-      setText('big-lbl','🎯 Спестяваш за 5 години');
-      ba.textContent=fmtE(s5);ba.style.color='#1fce6e';setText('big-sub','€ чиста икономия ('+fmtLv(s5)+' лв.)');
+      setText('big-lbl','Спестявате за 5 години');
+      ba.textContent=fmtE(s5);ba.style.color='#1fce6e';setText('big-sub','€ чиста икономия');
     } else {
-      setText('big-lbl','💡 Инвестиция над текущия разход (5 год.)');
-      ba.textContent=fmtE(Math.abs(s5));ba.style.color='#ff7c1a';setText('big-sub','€ над текущия ти разход ('+fmtLv(Math.abs(s5))+' лв.)');
+      setText('big-lbl','За 5 години ORIA излиза по-скъпо с');
+      ba.textContent=fmtE(Math.abs(s5));ba.style.color='#ff7c1a';setText('big-sub','€ спрямо това, което плащате сега');
     }
+
+    setText('price-now',Math.abs(oriaP-oriaPrice())<0.005
+      ? (oriaSaleActive()?'Цената на ORIA в сметката е '+fmt2(ORIA_SALE)+' € '+ORIA_SALE_LABEL+'. След това е '+fmt2(ORIA_FULL)+' €.':'Цената на ORIA в сметката е '+fmt2(ORIA_FULL)+' €.')
+      : 'Цената на ORIA в сметката е '+fmt2(oriaP)+' €, въведена от Вас.');
 
     var pb=$id('plastic-box');
     if(showPlastic){
@@ -618,11 +637,11 @@
     // Хидратационна норма (EFSA: ~2–2,5 л/ден за възрастен)
     var normLow=people*2,normHigh=people*2.5;
     var fmtL=function(n){return (n%1?n.toFixed(1):n.toString()).replace('.',',')};
-    var hh=' л общо за '+people+(people==1?' човек':' души');
+    var hh=' л общо на ден за '+people+(people==1?' човек':' души');
     var ht;
-    if(litDay<2) ht='При '+fmtL(litDay)+' л на човек дневно домакинството ти е <strong style="color:#ff7c1a">под ориентировъчната норма</strong> ('+fmtL(normLow)+'–'+fmtL(normHigh)+hh+'). Не си изключение — 3 от 4 души, направили здравния ни тест, пият под нормата.';
-    else if(litDay<=2.5) ht='При '+fmtL(litDay)+' л на човек дневно сте <strong style="color:#1fce6e">в ориентировъчната норма</strong> ('+fmtL(normLow)+'–'+fmtL(normHigh)+hh+'). Тялото работи с вода — дръж това ниво.';
-    else ht='При '+fmtL(litDay)+' л на човек дневно сте <strong style="color:#1fce6e">над ориентировъчната норма</strong> ('+fmtL(normLow)+'–'+fmtL(normHigh)+hh+') — чудесно при активно ежедневие и топли дни.';
+    if(litDay<2) ht='При '+fmtL(litDay)+' л на човек дневно сте <strong style="color:#ff7c1a">под ориентировъчната норма</strong> ('+fmtL(normLow)+'–'+fmtL(normHigh)+hh+'). Не сте изключение: 3 от 4 души, направили здравния ни тест, пият под нормата.';
+    else if(litDay<=2.5) ht='При '+fmtL(litDay)+' л на човек дневно сте <strong style="color:#1fce6e">в ориентировъчната норма</strong> ('+fmtL(normLow)+'–'+fmtL(normHigh)+hh+'). Продължавайте така.';
+    else ht='При '+fmtL(litDay)+' л на човек дневно сте <strong style="color:#1fce6e">над ориентировъчната норма</strong> ('+fmtL(normLow)+'–'+fmtL(normHigh)+hh+'). Това е добре при повече движение и в топли дни.';
     $id('hydro-text').innerHTML=ht;
 
     $id('row-b15').style.display=(method==='b15')?'flex':'none';
@@ -633,40 +652,34 @@
     setText('inst-spend',Math.round(mwo));
     var tbody=$id('inst-tbody');tbody.innerHTML='';
     var _cheapArr=[];
-    INST.forEach(function(inst){
-      var total=(inst.monthly*inst.months).toFixed(2);
+    var plans=INST.map(function(i){return {label:i.label,months:i.months,monthly:Math.round(i.monthly*oriaPrice()/ORIA_FULL*100)/100}});
+    plans.forEach(function(inst){
+      var total=fmt2(inst.monthly*inst.months);
       var cls,tag;
-      if(inst.monthly<mwo*0.95){cls='cheaper';tag='✓ По-малко от текущото';_cheapArr.push(inst.label)}
-      else if(inst.monthly<=mwo*1.1){cls='similar';tag='≈ Близо до текущото'}
-      else{cls='higher';tag='+'+Math.round(inst.monthly-mwo)+' € над текущото'}
+      if(inst.monthly<mwo*0.95){cls='cheaper';tag='По-ниска';_cheapArr.push(inst.label)}
+      else if(inst.monthly<=mwo*1.1){cls='similar';tag='Близка'}
+      else{cls='higher';tag='+'+Math.round(inst.monthly-mwo)+' €'}
       var tr=document.createElement('tr');
       tr.innerHTML='<td class="inst-period">'+inst.label+'</td>'+
-        '<td class="inst-amount">'+inst.monthly.toFixed(2)+' €<span class="inst-total"> /мес.</span></td>'+
-        '<td class="inst-total">общо '+total+' €</td>'+
+        '<td class="inst-amount">'+fmt2(inst.monthly)+' € на месец<span class="inst-total">общо '+total+' €</span></td>'+
         '<td><span class="inst-tag '+cls+'">'+tag+'</span></td>';
       tbody.appendChild(tr);
     });
     _cheaperPlans=_cheapArr.join(', ');
     _bestPlan=_cheapArr.length>0?_cheapArr[0]:'';
 
-    // Запитването тръгва с числата на човека — Господин отговаря конкретно, не на празно „здравейте"
-    if(!_msgTouched){
-      var mBox=$id('msg-box');
-      if(mBox) mBox.value='Здравейте! Направих сметката за водата: '+people+(people==1?' човек':' души')+
-        ', '+Math.round(mwo)+' € на месец в момента. Интересува ме ORIA — може ли повече информация?';
-    }
-
     // Авто-акцент: най-кратката вноска, по-малка от текущия месечен разход
     var hint=$id('inst-hint'),firstCheap=null;
-    for(var i=0;i<INST.length;i++){if(INST[i].monthly<mwo*0.95){firstCheap=INST[i];break}}
+    for(var i=0;i<plans.length;i++){if(plans[i].monthly<mwo*0.95){firstCheap=plans[i];break}}
     if(firstCheap){
-      $id('inst-hint-text').innerHTML='Вноска от <strong>'+firstCheap.monthly.toFixed(2)+' € ('+fmtLv(firstCheap.monthly)+' лв.)</strong> на месец за '+firstCheap.label+' е по-малка от '+Math.round(mwo)+' €, които харчиш сега за вода — взимаш ORIA, без да вдигаш месечния си разход.';
+      $id('inst-hint-text').innerHTML='Вноска от <strong>'+fmt2(firstCheap.monthly)+' € на месец</strong> за '+firstCheap.months+' месеца е по-малка от '+Math.round(mwo)+' €, които плащате сега за вода. Общо с лихвата: '+fmt2(firstCheap.monthly*firstCheap.months)+' €.';
       hint.classList.remove('hidden');
     } else {
       hint.classList.add('hidden');
     }
   }
 
+  $id('p-oria').value=oriaPrice();
   onPeople(2);onLiters(2);calc();
 
   // Отваряне през споделен линк (?p=&l=&m=) — зарежда сметката на близкия
@@ -677,7 +690,7 @@
       if(!q.has('p'))return;
       var p=parseInt(q.get('p')),l=parseFloat(q.get('l')),m=q.get('m');
       if(p>=1&&p<=10){$id('people').value=p;onPeople(p);}
-      if(l>=0.5&&l<=10){$id('liters').value=l;onLiters(l);}
+      if(l>=0.5&&l<=10){l=Math.min(l,4);$id('liters').value=l;onLiters(l);}
       if(['b15','b11','jug','tap','manual'].indexOf(m)>-1){$id('method').value=m;onMethodChange();}
       if(m==='manual'&&q.has('s')){var s=parseFloat(q.get('s'));if(s>=0)$id('manual-spend').value=s;}
       calc();
@@ -707,44 +720,6 @@
     }catch(e){}
   })();
 
-  // Formspree AJAX за ORIA контактна форма
-  (function() {
-    var form = document.getElementById('oria-contact-form');
-    if (!form) return;
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      var btn = form.querySelector('button[type=submit]');
-      btn.textContent = 'Изпращане...';
-      btn.disabled = true;
-      fetch(form.action, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { 'Accept': 'application/json' }
-      }).then(function(r) {
-        if (r.ok) {
-          form.style.display = 'none';
-          document.getElementById('oria-contact-success').style.display = 'block';
-          _sb.from('oria_clicks').insert({
-            button:'contact-form',
-            people:parseInt($id('people').value),
-            liters:parseFloat($id('liters').value),
-            method:$id('method').value,
-            monthly_without:Math.round(_mwo),
-            saving_5y:Math.round(_saving5),
-            payment_pref:_payPref
-          }).then(function(res){
-            if(res.error)console.warn('Form track error:',res.error.message);
-          });
-        } else {
-          btn.textContent = 'Грешка — опитайте отново';
-          btn.disabled = false;
-        }
-      }).catch(function() {
-        btn.textContent = 'Грешка — опитайте отново';
-        btn.disabled = false;
-      });
-    });
-  })();
 </script>
 </body>
 </html>
