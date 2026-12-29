@@ -437,6 +437,23 @@ body {
 .tile-box img { display: block; width: 210px; height: 210px; object-fit: cover; border-radius: 16px; margin: 0 auto 12px; }
 .tile-hand { margin: 0 0 12px; font-size: 14px; color: var(--muted2); text-align: center; }
 .tile-hand img { display: block; width: 230px; max-width: 100%; height: auto; border-radius: 12px; margin: 0 auto 6px; }
+/* Другите продукти с трите формули (29.12.2026) */
+.forms-row { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid var(--border); color: var(--text); text-decoration: none; }
+.forms-row img { width: 76px; height: 76px; border-radius: 10px; object-fit: cover; flex-shrink: 0; }
+.forms-txt { flex: 1; min-width: 0; }
+.forms-name { display: block; font-size: 16px; font-weight: 700; line-height: 1.35; }
+.forms-sub { display: block; font-size: 15px; color: var(--muted2); line-height: 1.45; margin-top: 2px; }
+.forms-price { display: block; font-size: 16px; font-weight: 700; color: var(--grn2); margin-top: 4px; }
+.forms-price .price-old { font-size: 15px; margin-left: 4px; }
+.forms-price.out { color: var(--muted2); font-weight: 600; }
+.forms-arrow { font-size: 20px; color: var(--grn2); flex-shrink: 0; }
+/* Кратка пауза между въпросите (29.12.2026) */
+.pause-box { text-align: center; padding: 36px 0 28px; }
+.pause-ico { font-size: 56px; line-height: 1; margin-bottom: 18px; }
+.pause-label { font-size: 15px; font-weight: 700; color: var(--grn2); margin-bottom: 10px; }
+.pause-title { font-size: 22px; font-weight: 800; line-height: 1.4; margin-bottom: 14px; outline: none; }
+.pause-text { font-size: 17px; line-height: 1.6; color: rgba(255,255,255,0.85); margin-bottom: 14px; }
+.pause-src { font-size: 14px; line-height: 1.5; color: var(--muted); }
 .combo-dot   { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
 .combo-name  { font-size: 16px; font-weight: 700; }
 .combo-sub   { font-size: 14px; color: var(--muted2); margin-top: 2px; }
@@ -886,6 +903,19 @@ body {
     </button>
   </div>
 
+  <!-- ══ ПАУЗА — любопитен факт между въпросите (29.12.2026) ══ -->
+  <div class="page" id="p-pause">
+    <button class="btn-back" onclick="pauseBack()">← Назад</button>
+    <div class="pause-box">
+      <div class="pause-ico" id="pause-ico" aria-hidden="true"></div>
+      <div class="pause-label">Кратка пауза</div>
+      <div class="pause-title" id="pause-title" tabindex="-1"></div>
+      <div class="pause-text" id="pause-text"></div>
+      <div class="pause-src" id="pause-src"></div>
+    </div>
+    <button class="btn-next" onclick="showPage('p-quiz')">Продължете →</button>
+  </div>
+
   <!-- ══ PRE-RESULT ══ -->
   <div class="page" id="p-preresult">
     <div class="pre-page">
@@ -972,6 +1002,9 @@ body {
 
     <!-- Combo карта -->
     <div id="result-combo" style="display:none"></div>
+
+    <!-- Трите основни формули и в друг вид: бутилка, дрехи, диспенсър, магнити (29.12.2026) -->
+    <div id="result-forms" style="display:none"></div>
 
     <!-- ══ ПРОМО блок (превключваем чрез PROMO_ACTIVE) ══ -->
     <style>
@@ -2139,6 +2172,77 @@ function renderQuickBuy(winner, hide) {
   el.style.display = 'block';
 }
 
+// ── ДРУГИТЕ ПРОДУКТИ С ТРИТЕ ФОРМУЛИ (29.12.2026) ──
+// Цените минават сами на редовните след SALE_END. stock: false → пише „в момента изчерпани", без линк.
+var OTHER_FORMS = [
+  { key: 'bottle', img: 'produkt-butilka.jpg', name: 'Бутилка ORIA', sub: 'За вода навън', sale: '60–72 €', full: '75–90 €',
+    link: 'https://skylab.bg/produkt/oria-glass-bottle/ap/181/', stock: true },
+  { key: 'clothes', img: 'produkt-drehi.jpg', name: 'Тениска или комплект OMNIUM', sub: 'За носене, дамски и мъжки', sale: 'от 56 €', full: 'от 70 €',
+    link: 'https://skylab.bg/produkt-kategoriya/gans-clothes/ap/181/', stock: true },
+  { key: 'dispenser', img: 'produkt-dispenser.jpg', name: 'Диспенсър ORIA', sub: 'Пречиства и зарежда водата у дома', sale: '627,20 €', full: '784 €',
+    link: 'https://skylab.bg/produkt/oria-water-dispenser/ap/181/', stock: true },
+  { key: 'magnets', img: 'produkt-magniti.jpg', name: 'Магнити за бойлер', sub: 'За водата при къпане', sale: '57,60 €', full: '72 €',
+    link: 'https://skylab.bg/produkt/gans-magnets/ap/181/', stock: false } // изчерпани на 29.12.2026
+];
+
+// Скрито в същите случаи като бързата поръчка: „Тяло в добра форма", дете, онкологичен отговор „Да"
+function renderOtherForms(result, hide) {
+  var el = document.getElementById('result-forms');
+  if (!el) return;
+  el.innerHTML = '';
+  el.style.display = 'none';
+  if (hide) return;
+  var mind = [result.winner, result.runnerUp].filter(function(k) { return k === 'cerebro' || k === 'g24'; })[0];
+  var rows = OTHER_FORMS.map(function(p) {
+    var price = !p.stock
+      ? '<span class="forms-price out">В момента изчерпани</span>'
+      : '<span class="forms-price">' + (saleActive() ? p.sale + ' <span class="price-old">' + p.full + '</span>' : p.full) + '</span>';
+    var inner = '<img src="' + p.img + '" alt="" loading="lazy" width="76" height="76" onerror="this.style.display=\'none\'">'
+      + '<span class="forms-txt"><span class="forms-name">' + p.name + '</span><span class="forms-sub">' + p.sub + '</span>' + price + '</span>';
+    return p.stock
+      ? '<a class="forms-row" href="' + p.link + '" target="_blank" onclick="trackButtonClick(\'shop-' + p.key + '\')">' + inner + '<span class="forms-arrow" aria-hidden="true">→</span></a>'
+      : '<div class="forms-row">' + inner + '</div>';
+  }).join('');
+  el.innerHTML = '<div class="combo-card">'
+    + '<div style="font-size:18px;font-weight:800;line-height:1.35;margin-bottom:8px;">Трите основни формули и в друг вид</div>'
+    + '<div style="font-size:15px;line-height:1.6;color:rgba(255,255,255,0.8);margin-bottom:12px;">Extra Health, Emotion Balance и Move Complex са вградени заедно в:</div>'
+    + rows
+    + (saleActive() ? '<div class="price-note" style="padding-top:10px;border-top:1px solid var(--border);">Промоционални цени ' + SALE_LABEL + '.</div>' : '')
+    + (mind ? '<div class="price-note" style="margin-top:8px;">' + PRODUCT_DATA[mind].name + ' не е вътре в тези продукти. Тя е само като плочка.</div>' : '')
+    + '</div>';
+  el.style.display = 'block';
+}
+
+// ── ПАУЗИ МЕЖДУ ВЪПРОСИТЕ (29.12.2026) ──
+// Излизат СЛЕД въпроса по темата, за да не подсказват отговора. Всяка — веднъж на тест. Без продукт.
+var PAUSES = {
+  stress: { ico: '🌬️', title: 'Знаете ли, че при бавно дишане кръвното може леко да спадне веднага?',
+    text: 'Опитайте три пъти: вдишайте за 4 секунди, издишайте за 6.',
+    src: 'Обзор на 31 проучвания, сп. Mindfulness, 2024' },
+  digestion: { ico: '🧠', title: 'Знаете ли, че в червата има над 100 милиона нервни клетки?',
+    text: 'Затова ги наричат „вторият мозък“.',
+    src: 'Проучване в сп. Neurogastroenterology & Motility, 2022' },
+  water: { ico: '💧', title: 'Знаете ли, че с възрастта жаждата отслабва?',
+    text: 'Тялото може да има нужда от вода, преди да сте я усетили.',
+    src: 'Обзор в сп. Mechanisms of Ageing and Development, 2014' }
+};
+function showPause(answeredId) {
+  var p = PAUSES[answeredId];
+  if (!p || (state.pausesSeen && state.pausesSeen[answeredId])) return;
+  state.pausesSeen = state.pausesSeen || {};
+  state.pausesSeen[answeredId] = true;
+  document.getElementById('pause-ico').textContent   = p.ico;
+  document.getElementById('pause-title').textContent = p.title;
+  document.getElementById('pause-text').textContent  = p.text;
+  document.getElementById('pause-src').textContent   = 'Източник: ' + p.src;
+  showPage('p-pause');
+  document.getElementById('pause-title').focus({ preventScroll: true });
+}
+function pauseBack() {
+  goBack();
+  showPage('p-quiz');
+}
+
 // ── MailerLite — embedded form action URL (GANS Quiz Form)
 // БЕЗ API токен — само action URL от embedded form кода.
 var MAILERLITE_FORM_URL = 'https://assets.mailerlite.com/jsonp/2397851/forms/189102795837671243/subscribe';
@@ -2240,6 +2344,7 @@ function startQuiz() {
   try { _src = sessionStorage.getItem('gans_src'); } catch (e) {}
   if (_src) state.answers.src = _src;
   state.history      = [];
+  state.pausesSeen   = {};
   state.result       = null;
   state.progressRowId = null;
   document.querySelectorAll('#p-category .cat-card').forEach(function(c) { c.classList.remove('selected'); });
@@ -2527,6 +2632,7 @@ function renderQuestion() {
 // НАВИГАЦИЯ (без TR екрани)
 // =============================================================
 function goNext() {
+  var answeredId = QUESTIONS[state.qIndex].id;
   state.history.push(state.qIndex);
   state.qIndex++;
 
@@ -2548,6 +2654,7 @@ function goNext() {
     showPreResult();
   } else {
     renderQuestion();
+    showPause(answeredId); // следващият въпрос вече е готов под паузата
   }
 }
 
@@ -2727,6 +2834,7 @@ function showResult() {
   var ageNum  = parseInt(state.answers['age_exact'], 10);
   var isChild = state.answers['for_whom'] === 3 || (!isNaN(ageNum) ? ageNum < 18 : state.answers['age'] === 'under18');
   renderQuickBuy(result.winner, isMaintenance || isChild || state.answers['oncology'] === 1);
+  renderOtherForms(result, isMaintenance || isChild || state.answers['oncology'] === 1);
   if (isMaintenance) {
     nameEl.textContent = 'Тяло в добра форма';
     nameEl.style.color = '#1fce6e';
